@@ -34,9 +34,9 @@ Perintah terpisah:
 - `npm run test:content` — uji validasi Python.
 - `npm test` — uji unit JavaScript (Learning Engine, Tryout Engine, Offline Pack Manager, Worker API).
 
-## Deploy ke Cloudflare Workers + D1
+## Deploy ke Cloudflare Pages + Functions + D1
 
-Aplikasi dideploy dari direktori `./dist` (hanya aset runtime bersih, tanpa file skrip/test/source) dengan `run_worker_first: ["/api/*"]`.
+Aplikasi dideploy dari direktori `./dist` (hanya aset runtime bersih, tanpa file skrip/test/source) dengan Pages Function `functions/api/[[path]].js` yang meneruskan `/api/*` ke `workers/src/index.js` + D1 (`ruang-belajar-db`).
 
 ```bash
 npm run db:migrate:remote

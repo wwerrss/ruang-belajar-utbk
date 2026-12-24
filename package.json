@@ -13,9 +13,9 @@
     "build:drills": "py scripts/generate-parametric-bank.py",
     "build": "py scripts/build-question-index.py && py scripts/build-dist.py",
     "check": "py scripts/validate-content.py && py scripts/build-question-index.py && py scripts/build-dist.py && py -m unittest discover -s tests/content -v && npm test",
-    "dev:worker": "npx wrangler dev",
+    "dev:worker": "npx wrangler pages dev ./dist",
     "db:migrate:local": "npx wrangler d1 migrations apply ruang-belajar-db --local",
     "db:migrate:remote": "npx wrangler d1 migrations apply ruang-belajar-db --remote",
-    "deploy": "npm run build && npx wrangler deploy"
+    "deploy": "npm run build && npx wrangler pages deploy --project-name=ruang-belajar-utbk"
   }
 }
