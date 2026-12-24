@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'ruang-belajar-mvp-v13';
+const SHELL_CACHE = 'ruang-belajar-mvp-v14';
 const PACK_CACHE = 'ruang-belajar-packs-v2';
 const CORE_ASSETS = [
   './',
