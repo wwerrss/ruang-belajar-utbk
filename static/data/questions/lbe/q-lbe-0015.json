@@ -1,0 +1,68 @@
+{
+  "id": "q-lbe-0015",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 5,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Modern cities rarely pause to measure noise the way they measure air quality, yet persistent traffic hum subtly shapes cardiovascular health, sleep continuity, and classroom concentration. (2) Acoustic ecology researchers argue that soundscapes deserve deliberate architectural planning rather than being treated as an unavoidable byproduct of growth. (3) Simple interventions—such as porous asphalt that dampens tire resonance, staggered courtyard facades, and dense evergreen hedges—have lowered perceived street noise by 4 to 7 decibels in pilot districts.\n\n(4) Critics contend that retrofitting older avenues is costly and cannot rival the scale of electrifying entire transit fleets. (5) Advocates reply that noise-mitigating design complements cleaner vehicles because tire-on-road friction, not engine roar, dominates acoustic output once cars exceed roughly 40 km/h. (6) Treating silence as shared civic infrastructure, therefore, requires pairing vehicle upgrades with smarter street geometry."
+  },
+  "prompt": "Based on the passage, decide whether each statement is **Supported** or **Not Supported**.",
+  "answer_key": {
+    "s1": "Supported",
+    "s2": "Not Supported",
+    "s3": "Supported"
+  },
+  "hints": [
+    "Cek angka 4–7 dB (kalimat 3), batas 40 km/h (kalimat 5), dan dampak kesehatan (kalimat 1).",
+    "Prinsip kunci: Pengecekan bukti langsung dari bacaan bahasa Inggris."
+  ],
+  "explanation": {
+    "concept": "Pengecekan bukti langsung dari bacaan bahasa Inggris.",
+    "steps": [
+      "s1: Supported (kalimat 3). s2: Not Supported (di atas 40 km/h gesekan ban dominan). s3: Supported (kalimat 1)."
+    ],
+    "statement_feedback": {
+      "s1": "Tercantum langsung di kalimat (3).",
+      "s2": "Bertentangan dengan kalimat (5).",
+      "s3": "Tercantum langsung di kalimat (1)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Supported",
+    "Not Supported"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Pilot interventions lowered perceived street noise by 4 to 7 decibels."
+    },
+    {
+      "id": "s2",
+      "text": "Engine noise remains the main source of sound for cars traveling at 80 km/h."
+    },
+    {
+      "id": "s3",
+      "text": "Traffic noise can affect both sleep continuity and classroom focus."
+    }
+  ]
+}

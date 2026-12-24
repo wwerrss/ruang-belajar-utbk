@@ -1,0 +1,89 @@
+{
+  "id": "q-lbi-0013",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 3,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi",
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text_table",
+    "content": "(1) Padang lamun di perairan pesisir dangkal sering luput dari perhatian dibandingkan hutan bakau atau terumbu karang, padahal ekosistem ini menyimpan cadangan karbon biru dalam sedimen dasar laut selama ratusan tahun. (2) Menurut kajian ekologi pesisir Nusantara tahun 2025, satu hektare padang lamun sehat mampu mengikat karbon organik di sedimen dengan laju tinggi sekaligus meredam energi gelombang sebelum menghantam pantai. (3) Sayangnya, pembangunan dermaga tanpa analisis arus serta sedimentasi dari limbah daratan membuat tutupan lamun di sejumlah teluk menyusut drastis dalam satu dekade terakhir.\n\n(4) Program rehabilitasi di tiga teluk percontohan mulai menunjukkan pemulihan bertahap setelah masyarakat pesisir menanam ulang tunas lamun bersama pembatasan jangkar kapal wisata. (5) Namun, pemulihan tutupan lamun tidak otomatis mengembalikan seluruh keanekaragaman biota dalam waktu singkat, karena ikan karang dan penyu hijau membutuhkan struktur akar serta kerapatan tajuk yang stabil. (6) Oleh sebab itu, pemerintah daerah sebaiknya menggabungkan perlindungan wilayah yang masih utuh dengan pengendalian limbah dari hulu, alih-alih semata-mata mengandalkan penanaman ulang.",
+    "table": {
+      "headers": [
+        "Lokasi Teluk",
+        "Luas Lamun 2021 (ha)",
+        "Luas Lamun 2025 (ha)",
+        "Laju Serap Karbon (ton C/ha/thn)",
+        "Status Perlindungan"
+      ],
+      "rows": [
+        [
+          "Teluk Biru",
+          "120",
+          "144",
+          "1,8",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Damar",
+          "200",
+          "170",
+          "1,5",
+          "Penanaman ulang saja"
+        ],
+        [
+          "Teluk Rimbun",
+          "80",
+          "92",
+          "2,0",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Senja",
+          "150",
+          "120",
+          "1,2",
+          "Tanpa intervensi"
+        ]
+      ]
+    }
+  },
+  "prompt": "Berapa ton karbon per tahun **selisih** total serapan karbon tahun 2025 antara Teluk Rimbun dan Teluk Senja? (Tuliskan angkanya saja.)",
+  "answer_key": "40",
+  "hints": [
+    "Hitung serapan Teluk Rimbun 2025: 92 ha × 2,0 ton C/ha/thn.",
+    "Hitung serapan Teluk Senja 2025: 120 ha × 1,2 ton C/ha/thn, lalu kurangkan."
+  ],
+  "explanation": {
+    "concept": "Total serapan = Luas lahan × Laju serap per hektare per tahun.",
+    "steps": [
+      "Teluk Rimbun (2025): 92 × 2,0 = 184 ton C/thn.",
+      "Teluk Senja (2025): 120 × 1,2 = 144 ton C/thn.",
+      "Selisih: 184 - 144 = 40 ton C/thn."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 40",
+  "acceptable_answers": [
+    "40",
+    "40.0",
+    "40,0"
+  ]
+}

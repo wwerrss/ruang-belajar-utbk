@@ -1,0 +1,71 @@
+{
+  "id": "q-pk-0021",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 11,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui bilangan real $x$ memenuhi $0 < x < 1$.\n- Kuantitas $P = x^2$\n- Kuantitas $Q = x^3$"
+  },
+  "prompt": "Manakah hubungan yang benar antara kuantitas $P$ dan $Q$?",
+  "answer_key": "A",
+  "hints": [
+    "Uji nilai pecahan sederhana seperti $x = \\frac{1}{2}$ dan $x = \\frac{1}{10}$.",
+    "Perhatikan selisih $P - Q = x^2(1 - x)$."
+  ],
+  "explanation": {
+    "concept": "Untuk $0 < x < 1$, semakin tinggi pangkat positifnya, nilai bilangan semakin kecil.",
+    "steps": [
+      "$P - Q = x^2 - x^3 = x^2(1 - x)$.",
+      "Karena $0 < x < 1$, maka $x^2 > 0$ dan $1 - x > 0$, sehingga $P - Q > 0 \\Rightarrow P > Q$ (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Keliru menganggap pangkat lebih besar selalu menghasilkan nilai lebih besar (hanya berlaku untuk $x > 1$).",
+      "C": "Hanya sama jika $x = 0$ atau $x = 1$, bukan pada interval terbuka $(0,1)$.",
+      "D": "Tanda $P - Q$ pasti positif di seluruh $(0,1)$.",
+      "E": "Keduanya jelas bilangan real."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "perbandingan_pq",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kuantitas P lebih besar daripada Q"
+    },
+    {
+      "id": "B",
+      "text": "Kuantitas Q lebih besar daripada P"
+    },
+    {
+      "id": "C",
+      "text": "Kuantitas P sama dengan Q"
+    },
+    {
+      "id": "D",
+      "text": "Informasi yang diberikan tidak cukup untuk memutuskan salah satu dari tiga pilihan di atas"
+    },
+    {
+      "id": "E",
+      "text": "Hubungan P dan Q tidak dapat dinyatakan dalam bilangan real"
+    }
+  ]
+}

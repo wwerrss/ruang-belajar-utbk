@@ -1,0 +1,75 @@
+{
+  "id": "q-lbi-0032",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 22,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Banyak pelajar meyakini bahwa memangkas waktu tidur demi mengulang materi semalam suntuk akan mendongkrak nilai ujian keesokan harinya. (2) Namun, temuan neurosains kognitif menunjukkan hal yang berbeda: selama fase tidur dalam (deep sleep) dan tidur REM, otak secara aktif menata ulang serta memperkuat koneksi sinapsis yang terbentuk saat belajar pada siang hari. (3) Proses ini disebut konsolidasi memori, yang memindahkan informasi dari penyimpanan jangka pendek di hipokampus menuju jaringan jangka panjang di korteks otak.\n\n(4) Dalam sebuah uji laboratorium kecil terhadap 48 siswa SMA, kelompok yang tidur 7–8 jam setelah mempelajari daftar kosakata baru mampu mengingat rata-rata 82% kata pada pagi hari, sementara kelompok yang hanya tidur 4 jam mengingat 59%. (5) Kendati demikian, para peneliti menegaskan bahwa durasi tidur saja tidak menjelaskan seluruh perbedaan prestasi akademik, karena kebiasaan belajar terjadwal, tingkat stres, dan asupan nutrisi turut berperan. (6) Mengingat jam masuk sekolah yang terlalu pagi kerap berbenturan dengan ritme biologis remaja yang cenderung mengantuk lebih larut, diskusi kebijakan pendidikan mulai menimbang perlunya penyesuaian jadwal belajar pagi."
+  },
+  "prompt": "Pernyataan mana sajakah yang **paling melemahkan** anggapan bahwa nilai ujian tinggi siswa kelompok tidur 7–8 jam **semata-mata** disebabkan oleh durasi tidur? (Pilih semua yang benar.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C"
+  ],
+  "hints": [
+    "Rujuk kalimat (4) dan (5) mengenai keterbatasan uji laboratorium dan faktor pengganggu (variabel perancu).",
+    "Faktor lain yang juga memengaruhi prestasi akan melemahkan klaim 'semata-mata karena tidur'."
+  ],
+  "explanation": {
+    "concept": "Klaim sebab-akibat tunggal dilemahkan oleh variabel perancu dan keterbatasan ukuran sampel.",
+    "steps": [
+      "A dan B menghadirkan variabel perancu (belajar terjadwal, stres, nutrisi) yang disebut pula di kalimat (5).",
+      "C memperlihatkan keterbatasan generalisasi dari sampel kecil (48 siswa)."
+    ],
+    "option_feedback": {
+      "A": "Benar, memunculkan variabel belajar terjadwal sebagai penjelasan alternatif.",
+      "B": "Benar, stres dan nutrisi dapat memengaruhi daya ingat selain durasi tidur.",
+      "C": "Benar, sampel 48 siswa masih kecil untuk klaim menyeluruh.",
+      "D": "Tidak relevan dengan perbedaan antar kedua kelompok jika soal sama.",
+      "E": "Fakta fisiologis umum tidur, tidak melemahkan hasil eksperimen."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Kelompok tidur 7–8 jam ternyata rutin belajar terjadwal jauh hari sebelum ujian dibandingkan kelompok 4 jam."
+    },
+    {
+      "id": "B",
+      "text": "Tingkat stres dan pola nutrisi kedua kelompok tidak disetarakan saat uji dilakukan."
+    },
+    {
+      "id": "C",
+      "text": "Jumlah sampel hanya 48 siswa SMA di satu laboratorium kecil."
+    },
+    {
+      "id": "D",
+      "text": "Kosakata yang diujikan dicetak dengan huruf berukuran lebih besar daripada biasanya."
+    },
+    {
+      "id": "E",
+      "text": "Fase tidur REM terjadi setelah siswa tertidur selama beberapa siklus."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0017",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 7,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Selama dua tahun terakhir, Kota Lembah Sari mengoperasikan layanan bus pengumpan (feeder) berukuran sedang yang menghubungkan kawasan permukiman pinggiran dengan koridor angkutan utama. (2) Tarif terintegrasi sebesar Rp5.000 berlaku selama 90 menit untuk satu kali pindah armada, sehingga pekerja dan pelajar tidak perlu membayar ulang di halte transit. (3) Survei kepuasan terhadap 600 pengguna rutin menunjukkan 78% responden merasa biaya perjalanan bulanan turun, terutama bagi rumah tangga berpenghasilan menengah ke bawah.\n\n(4) Meski demikian, tingkat keterisian armada di luar jam sibuk masih rendah, yakni berkisar 28%–35%. (5) Kelompok warga lanjut usia juga mengeluhkan trotoar menuju halte yang sempit, bergelombang, dan minim bangku teduh. (6) Seorang pengamat tata kota berpendapat bahwa pengadaan bus baru saja belum cukup menarik pengguna kendaraan pribadi tanpa perbaikan akses pejalan kaki dan kepastian jarak kedatangan antarbus maksimal 10 menit."
+  },
+  "prompt": "Kelemahan metodologis atau informasi yang **tidak lengkap** dari survei kepuasan pada kalimat (3) untuk menyimpulkan bahwa seluruh warga Kota Lembah Sari puas adalah ....",
+  "answer_key": "E",
+  "hints": [
+    "Perhatikan siapa yang dijadikan responden pada kalimat (3).",
+    "Apakah orang yang jarang atau belum memakai bus ikut disurvei?"
+  ],
+  "explanation": {
+    "concept": "Bias seleksi sampel terjadi bila kesimpulan populasi ditarik hanya dari responden pengguna aktif layanan.",
+    "steps": [
+      "Kalimat (3) menyebut '600 pengguna rutin'. Kelompok bukan pengguna (mis. pengguna kendaraan pribadi atau lansia yang kesulitan akses trotoar) belum tercakup.",
+      "Oleh sebab itu, survei tersebut tidak bisa digeneralisasi ke seluruh warga kota (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Durasi tiket bukan kelemahan metodologis sampel survei.",
+      "B": "Keterisian luar jam sibuk hanya 28%–35%, bukan 78%.",
+      "C": "Asal daerah pengamat tidak disebutkan dan tidak relevan dengan sampel survei.",
+      "D": "Biaya operasional bahan bakar tidak dibahas dalam teks maupun survei kepuasan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "masa berlaku tiket hanya 90 menit, bukan 120 menit"
+    },
+    {
+      "id": "B",
+      "text": "keterisian armada di luar jam sibuk selalu mencapai 78%"
+    },
+    {
+      "id": "C",
+      "text": "pengamat tata kota berasal dari luar Kota Lembah Sari"
+    },
+    {
+      "id": "D",
+      "text": "tarif Rp5.000 terlalu murah untuk menutupi biaya bahan bakar bus"
+    },
+    {
+      "id": "E",
+      "text": "sampel survei hanya mengambil 600 pengguna rutin bus, sehingga tidak mewakili warga yang tidak naik bus"
+    }
+  ]
+}

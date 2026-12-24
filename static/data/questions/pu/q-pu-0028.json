@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0028",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 18,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Aturan beasiswa riset menetapkan: pelamar dinyatakan **lolos tahap wawancara jika dan hanya jika** memiliki proposal lengkap, surat rekomendasi dosen, **dan** nilai IPK minimal 3,25. Diketahui Bintang adalah pelamar yang **gagal** di tahap wawancara."
+  },
+  "prompt": "Manakah pernyataan yang **PASTI salah** mengenai Bintang?",
+  "answer_key": "D",
+  "hints": [
+    "Karena memakai 'jika dan hanya jika', memenuhi ketiga syarat otomatis membuat pelamar lolos wawancara.",
+    "Prinsip kunci: Pada bikondisional $(P \\land Q \\land R) \\leftrightarrow L$, jika $\\neg L$ terjadi maka tidak mungkin ketiga syarat $P, Q, R$ terpenuhi serentak."
+  ],
+  "explanation": {
+    "concept": "Pada bikondisional $(P \\land Q \\land R) \\leftrightarrow L$, jika $\\neg L$ terjadi maka tidak mungkin ketiga syarat $P, Q, R$ terpenuhi serentak.",
+    "steps": [
+      "Jika Bintang memiliki proposal lengkap, surat rekomendasi, dan IPK 3,50 ($\\geq 3,25$), ia pasti lolos. Ini bertentangan dengan fakta ia gagal (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Mungkin benar karena IPK kurang dari 3,25.",
+      "B": "Mungkin benar karena gagal di syarat proposal.",
+      "C": "Mungkin benar sebagai penyebab kegagalan.",
+      "E": "Mungkin benar karena gagal di syarat IPK."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Bintang memiliki IPK 3,10."
+    },
+    {
+      "id": "B",
+      "text": "Bintang belum menyelesaikan proposal lengkap."
+    },
+    {
+      "id": "C",
+      "text": "Bintang tidak memiliki surat rekomendasi dosen."
+    },
+    {
+      "id": "D",
+      "text": "Bintang memiliki proposal lengkap, surat rekomendasi dosen, dan IPK 3,50."
+    },
+    {
+      "id": "E",
+      "text": "Bintang memiliki proposal lengkap, tetapi IPK-nya 3,00."
+    }
+  ]
+}

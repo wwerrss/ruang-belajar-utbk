@@ -1,0 +1,103 @@
+{
+  "id": "q-pu-0029",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 19,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Perhatikan tabel hasil panen empat desa berikut.",
+    "table": {
+      "headers": [
+        "Desa",
+        "Luas Lahan (ha)",
+        "Total Panen (ton)",
+        "Biaya Pupuk (juta Rp)"
+      ],
+      "rows": [
+        [
+          "Desa Mawar",
+          "3",
+          "18",
+          "12"
+        ],
+        [
+          "Desa Melati",
+          "4",
+          "28",
+          "18"
+        ],
+        [
+          "Desa Kenanga",
+          "6",
+          "30",
+          "24"
+        ],
+        [
+          "Desa Cempaka",
+          "3",
+          "24",
+          "15"
+        ]
+      ]
+    }
+  },
+  "prompt": "Desa manakah yang memiliki **produktivitas** (ton panen per hektare) **tertinggi**?",
+  "answer_key": "E",
+  "hints": [
+    "Bagi Total Panen dengan Luas Lahan untuk setiap desa.",
+    "Prinsip kunci: Produktivitas = Total hasil ÷ Luas lahan."
+  ],
+  "explanation": {
+    "concept": "Produktivitas = Total hasil ÷ Luas lahan.",
+    "steps": [
+      "Mawar: $18/3=6$; Melati: $28/4=7$; Kenanga: $30/6=5$; Cempaka: $24/3=8$ ton/ha (tertinggi: Desa Cempaka, Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "$28/4 = 7$ ton/ha.",
+      "B": "$30/6 = 5$ ton/ha (terendah).",
+      "C": "Mawar (6) berbeda dari Kenanga (5).",
+      "D": "$18/3 = 6$ ton/ha."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Desa Melati"
+    },
+    {
+      "id": "B",
+      "text": "Desa Kenanga"
+    },
+    {
+      "id": "C",
+      "text": "Mawar dan Kenanga sama tinggi"
+    },
+    {
+      "id": "D",
+      "text": "Desa Mawar"
+    },
+    {
+      "id": "E",
+      "text": "Desa Cempaka"
+    }
+  ]
+}

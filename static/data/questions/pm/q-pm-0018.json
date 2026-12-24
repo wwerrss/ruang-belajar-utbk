@@ -1,0 +1,71 @@
+{
+  "id": "q-pm-0018",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 8,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_svg",
+    "content": "Sebuah taman komunitas berbentuk persegi panjang berukuran $12\\text{ m} \\times 8\\text{ m}$ memiliki kolam ikan persegi panjang di tengahnya berukuran $8\\text{ m} \\times 4\\text{ m}$ dengan kedalaman merata $1,5\\text{ m}$. Area abu-abu di sekeliling kolam akan dipasangi keramik persegi berukuran $40\\text{ cm} \\times 40\\text{ cm}$.",
+    "svg": "<svg viewBox=\"0 0 280 180\" role=\"img\" aria-label=\"Taman 12m kali 8m dengan kolam 8m kali 4m di tengah\" style=\"max-width:300px;height:auto;\"><rect width=\"280\" height=\"180\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"35\" y=\"25\" width=\"210\" height=\"120\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"70\" y=\"55\" width=\"140\" height=\"60\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><text x=\"140\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0c4a6e\" font-weight=\"700\">Kolam 8m × 4m</text><text x=\"140\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\">12 m</text><text x=\"20\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\">8 m</text></svg>"
+  },
+  "prompt": "Pengurus ingin memasang pagar mengelilingi batas **luar** taman dengan menyisakan satu bukaan pintu selebar **2 m**. Panjang pagar yang diperlukan adalah ....",
+  "answer_key": "E",
+  "hints": [
+    "Hitung keliling taman $2(12+8)$ lalu kurangkan lebar pintu 2 m.",
+    "Prinsip kunci: Panjang pagar = Keliling persegi panjang − lebar bukaan."
+  ],
+  "explanation": {
+    "concept": "Panjang pagar = Keliling persegi panjang − lebar bukaan.",
+    "steps": [
+      "Keliling = $2(12+8) = 40$ m.",
+      "Panjang pagar = $40 - 2 = 38$ m (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Malah menambah lebar pintu.",
+      "B": "Lupa mengalikan 2 pada keliling ($20+2$).",
+      "C": "Keliling penuh tanpa bukaan pintu.",
+      "D": "Mengurangi dua kali pintu."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "42 m"
+    },
+    {
+      "id": "B",
+      "text": "22 m"
+    },
+    {
+      "id": "C",
+      "text": "40 m"
+    },
+    {
+      "id": "D",
+      "text": "36 m"
+    },
+    {
+      "id": "E",
+      "text": "38 m"
+    }
+  ]
+}

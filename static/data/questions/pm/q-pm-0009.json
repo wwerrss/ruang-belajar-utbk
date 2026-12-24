@@ -1,0 +1,46 @@
+{
+  "id": "q-pm-0009",
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "dasar",
+  "sub_type": "isian_singkat",
+  "stimulus": {
+    "type": "text",
+    "content": "Dua kereta api berangkat secara bersamaan pada pukul 08.00 dari Stasiun A dan Stasiun B yang berjarak 240 km pada jalur rel sejajar yang saling berlawanan arah. Kereta dari Stasiun A melaju dengan kecepatan tetap 70 km/jam, sedangkan kereta dari Stasiun B melaju dengan kecepatan tetap 50 km/jam."
+  },
+  "prompt": "Berapa MENIT setelah berangkat kedua kereta api tersebut akan berpapasan? (Tuliskan angka bulat dalam satuan menit)",
+  "answer_key": "120",
+  "acceptable_answers": [
+    "120"
+  ],
+  "input_placeholder": "Ketik waktu dalam menit, mis. 90",
+  "hints": [
+    "Karena bergerak saling mendekat, kecepatan total penyusutan jarak adalah jumlah kedua kecepatan ($70 + 50 = 120\\text{ km/jam}$).",
+    "Hitung waktu dalam jam terlebih dahulu ($t = \\text{jarak} / v_{\\text{gab}}$), lalu konversikan ke MENIT (jangan tertukar satuan!)."
+  ],
+  "explanation": {
+    "concept": "Gerak berpapasan dengan kecepatan relatif serta konversi satuan jam ke menit.",
+    "steps": [
+      "Kecepatan relatif saling mendekat = $70 + 50 = 120\\text{ km/jam}$.",
+      "Waktu berpapasan = $240 \\div 120 = 2$ jam.",
+      "Konversi ke menit sesuai permintaan soal = $2 \\times 60 = 120$ menit."
+    ],
+    "option_feedback": {}
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

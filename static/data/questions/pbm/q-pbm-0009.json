@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0009",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca",
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan kalimat berikut: 'Panitia bukan menyediakan konsumsi berat ... makanan ringan sehat bagi seluruh peserta lokakarya.'"
+  },
+  "prompt": "Perbaikan kata pengingkaran dan konjungsi korelatif yang PALING TEPAT untuk kalimat tersebut adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Membiarkan 'bukan' dan mengisi rumpang dengan 'tetapi'"
+    },
+    {
+      "id": "B",
+      "text": "Mengubah 'bukan' menjadi 'tidak' dan mengisi rumpang dengan 'tetapi'"
+    },
+    {
+      "id": "C",
+      "text": "Mengubah 'bukan' menjadi 'tidak' dan mengisi rumpang dengan 'melainkan'"
+    },
+    {
+      "id": "D",
+      "text": "Membiarkan 'bukan' dan mengisi rumpang dengan 'melainkan'"
+    },
+    {
+      "id": "E",
+      "text": "Mengubah 'bukan' menjadi 'bukanlah' dan mengisi rumpang dengan 'sedangkan'"
+    }
+  ],
+  "answer_key": "D",
+  "hints": [
+    "Pasangan korelatif baku adalah 'tidak ..., tetapi ...' dan 'bukan ..., melainkan ...'.",
+    "Perhatikan kata yang dikontraskan: 'konsumsi berat' vs 'makanan ringan sehat' (frasa nomina)."
+  ],
+  "explanation": {
+    "concept": "Pasangan konjungsi korelatif dan kata ingkar baku.",
+    "steps": [
+      "Yang dikontraskan adalah dua frasa nomina: 'konsumsi berat' vs 'makanan ringan sehat'.",
+      "Pasangan korelatif baku untuk nomina adalah 'bukan ..., melainkan ...' (opsi D).",
+      "Pasangan 'tidak ..., melainkan ...' atau 'bukan ..., tetapi ...' menyalahi kaidah pasangan korelatif baku."
+    ],
+    "option_feedback": {
+      "A": "'Bukan' tidak berpasangan baku dengan 'tetapi'.",
+      "B": "'Tidak menyediakan' berarti panitia sama sekali tidak menyediakan konsumsi.",
+      "C": "'Tidak' tidak berpasangan baku dengan 'melainkan'.",
+      "E": "'Sedangkan' bukan pasangan korelatif dari 'bukan'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

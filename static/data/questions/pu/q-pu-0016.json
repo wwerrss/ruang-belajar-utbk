@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0016",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 6,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Diberikan premis:\n1. Jika listrik padam atau server penuh, aplikasi tidak dapat diakses.\n2. Aplikasi sedang dapat diakses.\n3. Jika genset aktif, listrik sedang padam."
+  },
+  "prompt": "Simpulan yang **PASTI benar** adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Dari (1) dan (2), gunakan modus tollens + De Morgan: listrik tidak padam DAN server tidak penuh.",
+    "Lalu terapkan modus tollens pada (3)."
+  ],
+  "explanation": {
+    "concept": "Rangkaian modus tollens + hukum De Morgan menurunkan tiga fakta negatif sekaligus.",
+    "steps": [
+      "(2) Aplikasi dapat diakses $\\Rightarrow \\neg(\\text{padam} \\lor \\text{penuh}) \\Rightarrow$ listrik tidak padam AND server tidak penuh.",
+      "Dari (3) genset aktif $\\to$ listrik padam, karena listrik tidak padam maka genset tidak aktif (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Genset aktif justru menyiratkan listrik padam.",
+      "C": "Server tidak penuh.",
+      "D": "Listrik tidak padam.",
+      "E": "Status genset justru pasti tidak aktif lewat premis (3)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Listrik tidak padam, server tidak penuh, dan genset tidak aktif."
+    },
+    {
+      "id": "B",
+      "text": "Genset aktif karena server tidak penuh."
+    },
+    {
+      "id": "C",
+      "text": "Server penuh tetapi genset tidak aktif."
+    },
+    {
+      "id": "D",
+      "text": "Listrik padam dan server tidak penuh."
+    },
+    {
+      "id": "E",
+      "text": "Tidak dapat disimpulkan apakah genset aktif."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "q-pbm-0015",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 5,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di perpustakaan daerah Kabupaten Arjuna menyimpan ratusan naskah kuno berbahan daun lontar yang berasal dari abad ke-18. (2) Naskah-naskah tersebut di simpan di dalam lemari kayu jati agar terhindar dari kelembapan dan serangga perusak. (3) Setiap bulan, petugas melakukan pembersihan menyeluruh, pencatatan kondisi, dan mereka juga memindai halaman yang rapuh. (4) Kegiatan digitalisasi ini bertujuan agar supaya generasi muda dapat mengakses warisan tulisan tanpa merusak fisik naskah asli. (5) Harga kertas modern di pasaran terus meningkat sepanjang kuartal ketiga tahun ini."
+  },
+  "prompt": "Nomor kalimat manakah dalam paragraf tersebut yang merupakan **kalimat sumbang** (tidak padu dengan gagasan utama)? (Tuliskan angkanya saja.)",
+  "answer_key": "5",
+  "hints": [
+    "Kalimat (1)–(4) seluruhnya membahas pelestarian dan digitalisasi naskah lontar.",
+    "Prinsip kunci: Kalimat sumbang menyimpang dari topik utama paragraf sehingga merusak kepaduan (koherensi)."
+  ],
+  "explanation": {
+    "concept": "Kalimat sumbang menyimpang dari topik utama paragraf sehingga merusak kepaduan (koherensi).",
+    "steps": [
+      "Kalimat (5) membahas kenaikan harga kertas modern di pasaran, tidak berkaitan dengan pelestarian naskah lontar di perpustakaan daerah."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 5",
+  "acceptable_answers": [
+    "5",
+    "(5)"
+  ]
+}

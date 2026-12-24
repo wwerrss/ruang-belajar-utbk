@@ -1,0 +1,92 @@
+{
+  "id": "q-pm-0011",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 1,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_table",
+    "content": "PDAM Tirta Sejuk memberlakukan tarif air bulanan progresif dengan biaya admin tetap sebesar **Rp15.000** seperti tercantum pada tabel berikut.",
+    "table": {
+      "headers": [
+        "Golongan Pemakaian",
+        "Tarif per m³"
+      ],
+      "rows": [
+        [
+          "1 – 10 m³ pertama",
+          "Rp3.000"
+        ],
+        [
+          "11 – 20 m³ berikutnya",
+          "Rp5.000"
+        ],
+        [
+          "Di atas 20 m³",
+          "Rp8.000"
+        ]
+      ]
+    }
+  },
+  "prompt": "Berapa total tagihan air rumah tangga yang menggunakan **18 m³** air dalam sebulan?",
+  "answer_key": "A",
+  "hints": [
+    "Pecah 18 m³ menjadi 10 m³ pertama + 8 m³ berikutnya, lalu tambahkan biaya admin Rp15.000.",
+    "Prinsip kunci: Tarif progresif dihitung per lapisan kuota pemakaian, bukan seluruhnya memakai tarif lapisan tertinggi."
+  ],
+  "explanation": {
+    "concept": "Tarif progresif dihitung per lapisan kuota pemakaian, bukan seluruhnya memakai tarif lapisan tertinggi.",
+    "steps": [
+      "Admin: Rp15.000.",
+      "10 m³ pertama: $10 \\times 3.000 = 30.000$.",
+      "8 m³ berikutnya: $8 \\times 5.000 = 40.000$.",
+      "Total: $15.000 + 30.000 + 40.000 = \\text{Rp}85.000$ (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Salah hitung kuota kedua.",
+      "C": "Salah mengira 18 m³ seluruhnya Rp3.000/m³.",
+      "D": "Mengalikan seluruh 18 m³ dengan Rp5.000 + admin.",
+      "E": "Salah menjumlah lapisan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Rp85.000"
+    },
+    {
+      "id": "B",
+      "text": "Rp90.000"
+    },
+    {
+      "id": "C",
+      "text": "Rp69.000"
+    },
+    {
+      "id": "D",
+      "text": "Rp105.000"
+    },
+    {
+      "id": "E",
+      "text": "Rp75.000"
+    }
+  ]
+}

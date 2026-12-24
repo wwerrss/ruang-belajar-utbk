@@ -1,0 +1,49 @@
+{
+  "id": "q-pu-0019",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 9,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Lima siswa—Arif (A), Bima (B), Citra (C), Dini (D), dan Eka (E)—duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan dengan syarat:\n- Dini duduk tepat di kursi nomor 2.\n- Bima duduk tepat di sebelah kanan Eka.\n- Eka tidak duduk di kursi nomor 1.\n- Arif duduk di sebelah kiri Citra (tidak harus bersebelahan).\n- Eka duduk di sebelah kiri Citra."
+  },
+  "prompt": "Siapakah yang duduk tepat di **kursi nomor 4**? (Tuliskan satu huruf nama: A/B/C/D/E atau nama depan.)",
+  "answer_key": "B",
+  "hints": [
+    "Kursi 2 sudah diisi D. Pasangan berurutan (E, B) harus menempati dua kursi bersebelahan dari {1, 3, 4, 5}.",
+    "Uji posisi (E,B) = (3,4) atau (4,5) dan pastikan A di kiri C."
+  ],
+  "explanation": {
+    "concept": "Penalaran analitik urutan mengeliminasi kemungkinan lewat kombinasi syarat posisi.",
+    "steps": [
+      "Dengan D di kursi 2, pasangan berurutan (E, B) hanya mungkin di (3, 4) atau (4, 5).",
+      "Karena E di kiri C, kursi 5 harus ditempati C (tidak mungkin B). Maka (E, B) wajib di (3, 4).",
+      "Kursi 1 ditempati A (kiri C). Urutan lengkap: A – D – E – B – C, sehingga kursi nomor 4 adalah **B (Bima)**."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: B atau Bima",
+  "acceptable_answers": [
+    "B",
+    "Bima",
+    "bima"
+  ]
+}

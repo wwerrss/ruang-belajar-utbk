@@ -1,0 +1,67 @@
+{
+  "id": "q-pbm-0004",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan kalimat berikut: 'Peneliti muda itu melakukan observasi lapangan di kawasan gambut yang melibatkan warga setempat.'"
+  },
+  "prompt": "Manakah kalimat berikut yang memiliki pola S–P–O–K–Pel PALING SERUPA dengan kalimat di atas?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Setiap awal bulan, koperasi sekolah membagikan laporan keuangan kepada anggota."
+    },
+    {
+      "id": "B",
+      "text": "Tim arsitek merancang perpustakaan desa di lahan bekas gudang yang memanfaatkan pencahayaan alami."
+    },
+    {
+      "id": "C",
+      "text": "Taman kota tersebut adalah ruang terbuka hijau yang sangat teduh."
+    },
+    {
+      "id": "D",
+      "text": "Para relawan bekerja sama membangun jembatan darurat."
+    },
+    {
+      "id": "E",
+      "text": "Di pesisir utara, nelayan tradisional memperbaiki jaring ikan."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Pecah kalimat soal: 'Peneliti muda itu' (S) + 'melakukan' (P) + 'observasi lapangan' (O) + 'di kawasan gambut' (K) + 'yang melibatkan warga setempat' (Pel).",
+    "Cari kalimat yang juga dimulai oleh S–P–O, diikuti keterangan tempat (di ...), lalu pelengkap/klausa penjelas (yang ...)."
+  ],
+  "explanation": {
+    "concept": "Kesejajaran struktur kalimat berpola S–P–O–K–Pel.",
+    "steps": [
+      "Kalimat soal: S (Peneliti muda itu) – P (melakukan) – O (observasi lapangan) – K (di kawasan gambut) – Pel (yang melibatkan warga setempat).",
+      "Opsi B: S (Tim arsitek) – P (merancang) – O (perpustakaan desa) – K (di lahan bekas gudang) – Pel (yang memanfaatkan pencahayaan alami)."
+    ],
+    "option_feedback": {
+      "A": "Diawali Keterangan waktu (K–S–P–O–K).",
+      "C": "Kalimat kopula berpola S–P–Pel.",
+      "D": "Hanya berpola S–P–O tanpa Keterangan tempat dan Pelengkap.",
+      "E": "Diawali Keterangan tempat (K–S–P–O)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

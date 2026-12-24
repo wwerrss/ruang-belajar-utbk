@@ -1,0 +1,103 @@
+{
+  "id": "q-lbe-0029",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 19,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Artificial light at night (ALAN) helps pedestrians feel secure, yet ecologists warn that bright streetlamps disorient nocturnal pollinators such as moths and certain beetles. Drawn away from blossoms toward lamp fixtures, these insects expend vital energy and face higher predation rates. In a controlled field study across four meadow plots, researchers compared nocturnal plant visits and seed production under different lighting regimes.",
+    "table": {
+      "headers": [
+        "Plot Condition",
+        "Avg. Pollinator Visits / Night",
+        "Fruit Set Rate (%)"
+      ],
+      "rows": [
+        [
+          "Dark control (no lamp)",
+          "42",
+          "68"
+        ],
+        [
+          "Amber shielded lamp (low blue)",
+          "35",
+          "61"
+        ],
+        [
+          "White unshielded LED (high blue)",
+          "19",
+          "44"
+        ],
+        [
+          "Part-night LED (off after midnight)",
+          "31",
+          "57"
+        ]
+      ]
+    }
+  },
+  "prompt": "Which policy recommendations are **best supported** by the combined evidence? (Select all that apply.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C"
+  ],
+  "hints": [
+    "Pilih solusi yang menaikkan kunjungan penyerbuk mendekati kontrol gelap (42 kunjungan, 68% fruit set).",
+    "Prinsip kunci: Rekomendasi kebijakan harus sejalan langsung dengan tren bukti empiris tabel."
+  ],
+  "explanation": {
+    "concept": "Rekomendasi kebijakan harus sejalan langsung dengan tren bukti empiris tabel.",
+    "steps": [
+      "Amber (35/61%), Part-night (31/57%), dan area gelap (42/68%) jauh melampaui white unshielded LED (19/44%) → A, B, C."
+    ],
+    "option_feedback": {
+      "A": "Menaikkan kunjungan dari 19 menjadi 35.",
+      "B": "Menaikkan kunjungan dari 19 menjadi 31.",
+      "C": "Kontrol gelap mencatat hasil tertinggi (42 kunjungan, 68%).",
+      "D": "Justru menurunkan produksi buah.",
+      "E": "Merusak ekosistem."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Replace unshielded high-blue white LEDs near meadows with amber shielded fixtures."
+    },
+    {
+      "id": "B",
+      "text": "Adopt part-night dimming/shutoff schedules where pedestrian traffic ceases after midnight."
+    },
+    {
+      "id": "C",
+      "text": "Preserve completely unlit habitat corridors where feasible."
+    },
+    {
+      "id": "D",
+      "text": "Install brighter white unshielded floodlights to boost seed production."
+    },
+    {
+      "id": "E",
+      "text": "Remove all plants from meadows near roads so moths stop flying."
+    }
+  ]
+}

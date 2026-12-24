@@ -1,0 +1,97 @@
+{
+  "id": "q-lbe-0028",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 18,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Artificial light at night (ALAN) helps pedestrians feel secure, yet ecologists warn that bright streetlamps disorient nocturnal pollinators such as moths and certain beetles. Drawn away from blossoms toward lamp fixtures, these insects expend vital energy and face higher predation rates. In a controlled field study across four meadow plots, researchers compared nocturnal plant visits and seed production under different lighting regimes.",
+    "table": {
+      "headers": [
+        "Plot Condition",
+        "Avg. Pollinator Visits / Night",
+        "Fruit Set Rate (%)"
+      ],
+      "rows": [
+        [
+          "Dark control (no lamp)",
+          "42",
+          "68"
+        ],
+        [
+          "Amber shielded lamp (low blue)",
+          "35",
+          "61"
+        ],
+        [
+          "White unshielded LED (high blue)",
+          "19",
+          "44"
+        ],
+        [
+          "Part-night LED (off after midnight)",
+          "31",
+          "57"
+        ]
+      ]
+    }
+  },
+  "prompt": "Evaluate each statement against the passage and table (**True** or **False**).",
+  "answer_key": {
+    "s1": "True",
+    "s2": "False",
+    "s3": "True"
+  },
+  "hints": [
+    "Bandingkan Part-night (31, 57%) vs White LED (19, 44%) dan Amber (35, 61%) vs Dark (42, 68%).",
+    "Prinsip kunci: Menguji kesesuaian klaim kuantitatif dan kualitatif dengan teks sains bertabel."
+  ],
+  "explanation": {
+    "concept": "Menguji kesesuaian klaim kuantitatif dan kualitatif dengan teks sains bertabel.",
+    "steps": [
+      "s1: True (31>19 dan 57%>44%). s2: False (masih di bawah kontrol gelap 42 dan 68%). s3: True (kalimat kedua)."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, ada kenaikan nyata.",
+      "s2": "Salah, masih berselisih 7 kunjungan dan 7 poin persen.",
+      "s3": "Disebutkan langsung: 'face higher predation rates'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "True",
+    "False"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Switching off LED lamps after midnight improved both pollinator visits and fruit set compared with white unshielded LEDs left on all night."
+    },
+    {
+      "id": "s2",
+      "text": "Amber shielded lamps fully eliminated the gap with dark control plots."
+    },
+    {
+      "id": "s3",
+      "text": "Artificial light increases predation risk by distracting nocturnal insects toward lamps."
+    }
+  ]
+}

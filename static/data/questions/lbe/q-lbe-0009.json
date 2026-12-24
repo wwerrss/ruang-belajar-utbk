@@ -1,0 +1,68 @@
+{
+  "id": "q-lbe-0009",
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Artificial nighttime lighting in skyscrapers can disorient nocturnal migratory birds, drawing them off course and increasing fatal window collisions. Several major cities have launched 'Lights Out' campaigns during peak spring and autumn migration weeks, encouraging building managers to dim decorative exterior lights after midnight. Early monitoring shows that turning off nonessential facade lights cuts bird collisions substantially while also trimming commercial electricity bills."
+  },
+  "prompt": "Select ALL statements that are ACCURATELY supported by the passage!",
+  "options": [
+    {
+      "id": "A",
+      "text": "Dimming nonessential skyscraper lighting during migration periods delivers both ecological and financial benefits."
+    },
+    {
+      "id": "B",
+      "text": "Lights Out campaigns require all residential homes to stay completely dark year-round."
+    },
+    {
+      "id": "C",
+      "text": "Bright artificial lights on tall buildings can interfere with the navigation of night-migrating birds."
+    },
+    {
+      "id": "D",
+      "text": "Bird window collisions only happen during winter months."
+    }
+  ],
+  "answer_key": [
+    "A",
+    "C"
+  ],
+  "hints": [
+    "Look at the final sentence: it mentions both reduced bird collisions and lower electricity bills.",
+    "Check the scope of 'Lights Out' campaigns (building managers, peak spring/autumn migration weeks, decorative exterior lights)."
+  ],
+  "explanation": {
+    "concept": "Identifying multi-point textual evidence and rejecting scope distortions.",
+    "steps": [
+      "A is supported: 'cuts bird collisions substantially' (ecological) and 'trimming commercial electricity bills' (financial).",
+      "B is wrong: aimed at commercial building managers during peak spring/autumn weeks, not all residential homes year-round.",
+      "C is supported: Sentence 1 explains artificial lighting disorients nocturnal migratory birds.",
+      "D is wrong: peak campaigns target spring and autumn, not 'only winter'."
+    ],
+    "option_feedback": {
+      "A": "Supported by the last sentence ('cuts bird collisions' + 'trimming electricity bills').",
+      "B": "Distorts target buildings, light types, and time schedule.",
+      "C": "Supported directly by Sentence 1 ('disorient nocturnal migratory birds').",
+      "D": "Contradicts peak spring and autumn migration weeks."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

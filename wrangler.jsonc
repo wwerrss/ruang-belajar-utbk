@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ruang-belajar-utbk",
+  "main": "workers/src/index.js",
+  "compatibility_date": "2026-12-23",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ruang-belajar-db",
+      "database_id": "db20e5a3-74a8-40bd-987c-8f5a3dfae7cd",
+      "migrations_dir": "db/migrations"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "production",
+    "MAX_SYNC_BYTES": "524288"
+  }
+}

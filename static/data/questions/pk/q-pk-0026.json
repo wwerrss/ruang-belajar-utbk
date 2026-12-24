@@ -1,0 +1,72 @@
+{
+  "id": "q-pk-0026",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 16,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Berapakah **luas** sebuah persegi panjang?\n\n(1) Keliling persegi panjang tersebut adalah $34$ cm.\n(2) Panjang diagonal persegi panjang tersebut adalah $13$ cm."
+  },
+  "prompt": "Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+  "answer_key": "C",
+  "hints": [
+    "Nyatakan panjang $p$ dan lebar $l$: keliling memberi $p+l=17$, diagonal memberi $p^2+l^2=169$.",
+    "Gunakan $(p+l)^2 - (p^2+l^2) = 2pl$."
+  ],
+  "explanation": {
+    "concept": "Luas $pl$ dapat ditemukan secara unik tanpa harus memisahkan $p$ dan $l$ menggunakan identitas kuadrat jumlah.",
+    "steps": [
+      "(1) saja: $p+l=17$ memiliki banyak pasangan $(1,16), (5,12)$ dengan luas berbeda (tidak cukup).",
+      "(2) saja: $p^2+l^2=169$ juga tidak mengunci luas tunggal (tidak cukup).",
+      "(1) dan (2) bersama: $2pl = 17^2 - 169 = 289 - 169 = 120 \\Rightarrow pl = 60\\text{ cm}^2$ (cukup, Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Banyak persegi panjang berkeliling 34 cm dengan luas berbeda.",
+      "B": "Diagonal 13 cm bisa dimiliki oleh berbagai ukuran panjang dan lebar.",
+      "D": "Masing-masing pernyataan tunggal belum cukup.",
+      "E": "Gabungan keduanya langsung menghasilkan luas tepat 60 cm²."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "kecukupan_data",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
+    },
+    {
+      "id": "B",
+      "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup."
+    },
+    {
+      "id": "C",
+      "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+    },
+    {
+      "id": "D",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup."
+    },
+    {
+      "id": "E",
+      "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    }
+  ]
+}

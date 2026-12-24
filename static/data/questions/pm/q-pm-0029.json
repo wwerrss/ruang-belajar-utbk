@@ -1,0 +1,98 @@
+{
+  "id": "q-pm-0029",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 19,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Sebuah survei kebugaran terhadap **150 siswa** SMA memetakan kebiasaan olahraga dan hasil tes kebugaran jasmani seperti pada tabel kontingensi berikut.",
+    "table": {
+      "headers": [
+        "Kebiasaan",
+        "Bugar",
+        "Kurang Bugar",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Olahraga Rutin",
+          "60",
+          "20",
+          "80"
+        ],
+        [
+          "Jarang Olahraga",
+          "30",
+          "40",
+          "70"
+        ],
+        [
+          "Total",
+          "90",
+          "60",
+          "150"
+        ]
+      ]
+    }
+  },
+  "prompt": "Tentukan nilai kebenaran setiap pernyataan berdasarkan tabel survei (**Benar** atau **Salah**).",
+  "answer_key": {
+    "s1": "Salah",
+    "s2": "Benar",
+    "s3": "Salah"
+  },
+  "hints": [
+    "Rutin bugar: $60/80 = 75\\%$; Jarang bugar: $30/70 \\approx 42,9\\%$. Bandingkan rasionya ($75/42,9 \\approx 1,75 < 2$).",
+    "Prinsip kunci: Interpretasi rasio proporsi dan peluang bersyarat dari tabel kontingensi."
+  ],
+  "explanation": {
+    "concept": "Interpretasi rasio proporsi dan peluang bersyarat dari tabel kontingensi.",
+    "steps": [
+      "s1: $75\\% < 2 \\times 42,9\\% = 85,7\\%$. Salah.",
+      "s2: $60/90 = 2/3$. Benar.",
+      "s3: Kurang bugar 60 < Bugar 90. Salah."
+    ],
+    "statement_feedback": {
+      "s1": "Salah, 75% bukan 2 kali lipat dari 42,9% (hanya sekitar 1,75×).",
+      "s2": "Benar, 60 dari 90 siswa bugar berolahraga rutin.",
+      "s3": "Salah, siswa bugar (90) lebih banyak."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Persentase siswa bugar pada kelompok olahraga rutin lebih tinggi 2 kali lipat dibandingkan kelompok jarang olahraga."
+    },
+    {
+      "id": "s2",
+      "text": "Dua pertiga ($2/3$) dari seluruh siswa yang bugar merupakan siswa yang berolahraga rutin."
+    },
+    {
+      "id": "s3",
+      "text": "Jumlah siswa yang kurang bugar lebih besar daripada jumlah siswa yang bugar."
+    }
+  ]
+}

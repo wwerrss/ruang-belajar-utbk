@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0040",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 30,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Di sudut bengkel jam tua itu, jarum-jarum waktu tidak pernah tergesa. Aris, tukang jam yang rambutnya mulai memutih seperti serbuk kapur, selalu menunggu matahari miring ke barat sebelum menyalakan lampu meja. Pada sore itu, seorang remaja bernama Naya datang membawa jam saku kakeknya yang berhenti berdetak sejak musim hujan tahun lalu.\n\n\"Bapak bisa membuat ini berjalan lagi?\" tanya Naya, suaranya nyaris tenggelam oleh derak pegas.\nAris tidak langsung menjawab. Ia memasang kaca pembesar di mata kanannya, lalu mendengarkan keheningan di dalam kotak kuningan itu seakan sedang membaca detak jantung yang lelah.\n\n\"Roda giginya tidak patah,\" kata Aris akhirnya, \"hanya berkarat oleh debu dan terlalu lama disimpan dalam laci yang lembap. Yang rusak bukan waktunya, Nak, melainkan rasa takut kita membuka kembali benda yang menyimpan kenangan.\"\n\nNaya terdiam. Selama ini ia menyimpan jam itu dalam kotak beludru karena khawatir jarumnya patah bila disentuh. Ketika Aris memutar kunci kecil di sisi jam dan bunyi tik-tak pertama akhirnya terdengar, Naya menyadari bahwa merawat kenangan bukan berarti membekukannya di ruang gelap, melainkan berani membiarkannya terus berjalan."
+  },
+  "prompt": "Tentukan apakah karakteristik tokoh dan latar berikut **Benar** atau **Salah** berdasarkan kutipan cerpen.",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Salah",
+    "s3": "Benar"
+  },
+  "hints": [
+    "Periksa latar waktu pada paragraf pertama ('matahari miring ke barat', 'pada sore itu').",
+    "Perhatikan ketenangan sikap Aris saat memeriksa jam."
+  ],
+  "explanation": {
+    "concept": "Evaluasi karakterisasi dan latar cerita bertumpu pada bukti perilaku tokoh serta penanda waktu.",
+    "steps": [
+      "s1: Benar ('menunggu matahari miring ke barat... Pada sore itu').",
+      "s2: Salah, Aris tenang, tidak tergesa, dan berbicara lembut penuh kebijaksanaan.",
+      "s3: Benar, Naya menyadari makna baru merawat kenangan di paragraf terakhir."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, latar waktu sore hari dinyatakan jelas.",
+      "s2": "Salah, Aris bersikap tenang dan penuh kehati-hatian.",
+      "s3": "Benar, terjadi perubahan kesadaran batin pada Naya di akhir teks."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Suasana pertemuan Aris dan Naya berlangsung pada sore hari menjelang matahari terbenam."
+    },
+    {
+      "id": "s2",
+      "text": "Aris digambarkan sebagai tokoh yang terburu-buru dan langsung menuduh Naya merusak jam."
+    },
+    {
+      "id": "s3",
+      "text": "Naya mengalami perubahan pemahaman tentang makna merawat kenangan di akhir kutipan."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "q-pk-0005",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Sebuah kotak berisi 4 bola merah, 3 bola biru, dan 5 bola hijau yang identik ukurannya. Satu bola diambil secara acak dari dalam kotak."
+  },
+  "prompt": "Berapakah peluang terambilnya bola yang BUKAN berwarna merah?",
+  "options": [
+    {
+      "id": "A",
+      "text": "1/3"
+    },
+    {
+      "id": "B",
+      "text": "1/2"
+    },
+    {
+      "id": "C",
+      "text": "7/12"
+    },
+    {
+      "id": "D",
+      "text": "2/3"
+    },
+    {
+      "id": "E",
+      "text": "3/4"
+    }
+  ],
+  "answer_key": "D",
+  "hints": [
+    "Hitung total seluruh bola di dalam kotak (ruang sampel n(S)).",
+    "Bola bukan merah berarti bola biru + bola hijau = 3 + 5 = 8. Lalu sederhanakan pecahan 8/12."
+  ],
+  "explanation": {
+    "concept": "Peluang kejadian komplemen: P(bukan A) = 1 − P(A) = n(bukan A) / n(S).",
+    "steps": [
+      "Total bola n(S) = 4 + 3 + 5 = 12.",
+      "Jumlah bola bukan merah = 3 + 5 = 8.",
+      "Peluang = 8/12 = 2/3."
+    ],
+    "option_feedback": {
+      "A": "1/3 adalah peluang terambilnya bola merah (4/12).",
+      "B": "1/2 = 6/12, tidak sesuai jumlah bola biru + hijau.",
+      "C": "7/12 adalah jumlah bola merah + biru, bukan biru + hijau.",
+      "E": "3/4 = 9/12, keliru menghitung jumlah bola bukan merah."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

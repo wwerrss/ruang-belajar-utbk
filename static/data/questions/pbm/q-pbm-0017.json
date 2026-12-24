@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0017",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 7,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pada tahun 2025, tim peneliti dari universitas negeri merancang sensor kualitas udara berbiaya rendah yang mampu memantau partikel debu halus di persimpangan kota. (2) Alat itu dipasang dibeberapa titik rawan kemacetan, seperti kawasan pasar, terminal, dan area sekolah. (3) Data hasil pengukuran dikirimkan secara otomatis ke layar informasi publik sehingga warga dapat mengetahui kondisi udara harian. (4) Meskipun alat tersebut masih dalam tahap uji coba hasil awalnya cukup menjanjikan untuk mendukung kebijakan penghijauan. (5) Oleh karena itu, pemerintah kota berencana memperluas jaringan sensor tersebut pada tahun depan."
+  },
+  "prompt": "Tanda baca yang **perlu ditambahkan** pada kalimat (4) agar sesuai dengan kaidah EYD V adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Anak kalimat pengandaian/pertentangan ('Meskipun ...') yang mendahului induk kalimat harus dipisahkan dengan tanda koma.",
+    "Prinsip kunci: EYD V: tanda koma digunakan untuk memisahkan anak kalimat dari induk kalimat jika anak kalimat mendahului induk kalimat."
+  ],
+  "explanation": {
+    "concept": "EYD V: tanda koma digunakan untuk memisahkan anak kalimat dari induk kalimat jika anak kalimat mendahului induk kalimat.",
+    "steps": [
+      "Anak kalimat: *Meskipun alat tersebut masih dalam tahap uji coba*. Induk kalimat: *hasil awalnya cukup menjanjikan...*. Jadi koma wajib diletakkan setelah *uji coba* (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Koma tidak diletakkan tepat setelah konjungsi intrakalimat *meskipun*.",
+      "C": "Tidak ada perincian setelah *awal*.",
+      "D": "Kalimat ini bersifat deklaratif/informatif, bukan seruan.",
+      "E": "Tidak memisahkan dua klausa setara."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "tanda koma setelah kata *uji coba*"
+    },
+    {
+      "id": "B",
+      "text": "tanda koma setelah kata *Meskipun*"
+    },
+    {
+      "id": "C",
+      "text": "tanda titik dua setelah kata *awal*"
+    },
+    {
+      "id": "D",
+      "text": "tanda seru di akhir kalimat"
+    },
+    {
+      "id": "E",
+      "text": "tanda titik koma setelah kata *masih*"
+    }
+  ]
+}

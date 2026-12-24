@@ -1,0 +1,109 @@
+{
+  "id": "q-lbi-0015",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 5,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text_table",
+    "content": "(1) Padang lamun di perairan pesisir dangkal sering luput dari perhatian dibandingkan hutan bakau atau terumbu karang, padahal ekosistem ini menyimpan cadangan karbon biru dalam sedimen dasar laut selama ratusan tahun. (2) Menurut kajian ekologi pesisir Nusantara tahun 2025, satu hektare padang lamun sehat mampu mengikat karbon organik di sedimen dengan laju tinggi sekaligus meredam energi gelombang sebelum menghantam pantai. (3) Sayangnya, pembangunan dermaga tanpa analisis arus serta sedimentasi dari limbah daratan membuat tutupan lamun di sejumlah teluk menyusut drastis dalam satu dekade terakhir.\n\n(4) Program rehabilitasi di tiga teluk percontohan mulai menunjukkan pemulihan bertahap setelah masyarakat pesisir menanam ulang tunas lamun bersama pembatasan jangkar kapal wisata. (5) Namun, pemulihan tutupan lamun tidak otomatis mengembalikan seluruh keanekaragaman biota dalam waktu singkat, karena ikan karang dan penyu hijau membutuhkan struktur akar serta kerapatan tajuk yang stabil. (6) Oleh sebab itu, pemerintah daerah sebaiknya menggabungkan perlindungan wilayah yang masih utuh dengan pengendalian limbah dari hulu, alih-alih semata-mata mengandalkan penanaman ulang.",
+    "table": {
+      "headers": [
+        "Lokasi Teluk",
+        "Luas Lamun 2021 (ha)",
+        "Luas Lamun 2025 (ha)",
+        "Laju Serap Karbon (ton C/ha/thn)",
+        "Status Perlindungan"
+      ],
+      "rows": [
+        [
+          "Teluk Biru",
+          "120",
+          "144",
+          "1,8",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Damar",
+          "200",
+          "170",
+          "1,5",
+          "Penanaman ulang saja"
+        ],
+        [
+          "Teluk Rimbun",
+          "80",
+          "92",
+          "2,0",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Senja",
+          "150",
+          "120",
+          "1,2",
+          "Tanpa intervensi"
+        ]
+      ]
+    }
+  },
+  "prompt": "Mengapa data Teluk Damar dalam tabel memperkuat argumen kalimat (6)?",
+  "answer_key": "C",
+  "hints": [
+    "Bandingkan status perlindungan Teluk Damar dengan rekomendasi di kalimat (6).",
+    "Amati apakah penanaman ulang saja cukup menahan penurunan luas."
+  ],
+  "explanation": {
+    "concept": "Bukti yang memperkuat argumen menunjukkan kecocokan antara kasus empiris dan klaim utama.",
+    "steps": [
+      "Kalimat (6) menyatakan tidak cukup mengandalkan penanaman ulang semata.",
+      "Pada tabel, Teluk Damar hanya mengandalkan penanaman ulang dan tetap turun 30 ha (-15%), memperkuat klaim tersebut (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Laju Teluk Damar (1,5) berbeda dari Teluk Senja (1,2).",
+      "B": "Total serapan Teluk Damar (255,0) lebih kecil dari Teluk Biru (259,2).",
+      "D": "Teluk Senja tanpa intervensi justru menyusut 20%.",
+      "E": "Tabel tidak menyatakan Teluk Damar bebas limbah atau dermaga."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Karena laju serap karbon Teluk Damar sama persis dengan Teluk Senja."
+    },
+    {
+      "id": "B",
+      "text": "Karena Teluk Damar memiliki luas awal terbesar sehingga serapan karbonnya tetap paling tinggi."
+    },
+    {
+      "id": "C",
+      "text": "Karena meskipun dilakukan penanaman ulang saja, luas lamun Teluk Damar tetap menyusut dari 200 ha menjadi 170 ha."
+    },
+    {
+      "id": "D",
+      "text": "Karena semua teluk tanpa intervensi mengalami kenaikan luas lamun."
+    },
+    {
+      "id": "E",
+      "text": "Karena Teluk Damar sudah bebas dari limbah daratan dan dermaga baru."
+    }
+  ]
+}

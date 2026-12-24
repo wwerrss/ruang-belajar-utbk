@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0019",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 9,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Selama dua tahun terakhir, Kota Lembah Sari mengoperasikan layanan bus pengumpan (feeder) berukuran sedang yang menghubungkan kawasan permukiman pinggiran dengan koridor angkutan utama. (2) Tarif terintegrasi sebesar Rp5.000 berlaku selama 90 menit untuk satu kali pindah armada, sehingga pekerja dan pelajar tidak perlu membayar ulang di halte transit. (3) Survei kepuasan terhadap 600 pengguna rutin menunjukkan 78% responden merasa biaya perjalanan bulanan turun, terutama bagi rumah tangga berpenghasilan menengah ke bawah.\n\n(4) Meski demikian, tingkat keterisian armada di luar jam sibuk masih rendah, yakni berkisar 28%–35%. (5) Kelompok warga lanjut usia juga mengeluhkan trotoar menuju halte yang sempit, bergelombang, dan minim bangku teduh. (6) Seorang pengamat tata kota berpendapat bahwa pengadaan bus baru saja belum cukup menarik pengguna kendaraan pribadi tanpa perbaikan akses pejalan kaki dan kepastian jarak kedatangan antarbus maksimal 10 menit."
+  },
+  "prompt": "Hubungan isi antara paragraf pertama dan paragraf kedua teks tersebut adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Perhatikan kata hubung pembuka paragraf kedua: 'Meski demikian...'.",
+    "Bandingkan nada paragraf 1 (capaian positif) dengan paragraf 2 (kendala dan saran)."
+  ],
+  "explanation": {
+    "concept": "Konjungsi 'meski demikian' menandai hubungan pertentangan atau evaluasi keterbatasan atas paragraf sebelumnya.",
+    "steps": [
+      "Paragraf 1 memuat manfaat tarif terintegrasi dan hasil survei positif.",
+      "Paragraf 2 memaparkan keterisian rendah di luar jam sibuk, keluhan trotoar, dan keterbatasan strategi pengadaan bus saja (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Daftar rute tiap kecamatan tidak tercantum.",
+      "C": "Tidak ada uraian sejarah pendirian layanan.",
+      "D": "Tarif Rp5.000 tidak disanggah atau dinyatakan gagal.",
+      "E": "Paragraf kedua justru menyoroti kekurangan, bukan keberhasilan total."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "paragraf kedua menyajikan catatan kritis dan kendala yang masih menghambat optimalisasi layanan pada paragraf pertama"
+    },
+    {
+      "id": "B",
+      "text": "paragraf kedua menjelaskan rincian rute bus pengumpan di setiap kecamatan"
+    },
+    {
+      "id": "C",
+      "text": "paragraf kedua mengisahkan sejarah pendirian layanan bus pengumpan"
+    },
+    {
+      "id": "D",
+      "text": "paragraf kedua menyanggah keberadaan tarif terintegrasi Rp5.000"
+    },
+    {
+      "id": "E",
+      "text": "paragraf kedua menguraikan bukti tambahan yang menegaskan keberhasilan total paragraf pertama"
+    }
+  ]
+}

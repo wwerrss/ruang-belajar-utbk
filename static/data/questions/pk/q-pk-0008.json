@@ -1,0 +1,47 @@
+{
+  "id": "q-pk-0008",
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "isian_singkat",
+  "stimulus": {
+    "type": "svg",
+    "content": "Pada gambar berikut, garis $l_1$ sejajar dengan garis $l_2$ ($l_1 \\parallel l_2$) dan dipotong oleh garis transversal $t$. Diketahui besar sudut dalam sepihak berturut-turut adalah $(2x + 20)^\\circ$ dan $(3x - 10)^\\circ$.",
+    "svg": "<svg viewBox='0 0 340 175' role='img' aria-label='Dua garis sejajar l1 dan l2 dipotong transversal dengan sudut dalam sepihak 2x+20 dan 3x-10' style='max-width:360px;width:100%;height:auto;display:block;margin:8px auto;'><line x1='24' y1='48' x2='316' y2='48' stroke='currentColor' stroke-width='2.5'/><line x1='24' y1='128' x2='316' y2='128' stroke='currentColor' stroke-width='2.5'/><line x1='76' y1='14' x2='202' y2='160' stroke='#235c4e' stroke-width='2.5'/><text x='30' y='40' fill='currentColor' font-size='13' font-weight='700'>l1</text><text x='30' y='120' fill='currentColor' font-size='13' font-weight='700'>l2</text><text x='132' y='72' fill='currentColor' font-size='13' font-weight='700'>(2x + 20)°</text><text x='194' y='118' fill='currentColor' font-size='13' font-weight='700'>(3x - 10)°</text></svg>"
+  },
+  "prompt": "Berapakah nilai $x$? (Tuliskan angka bulat saja)",
+  "answer_key": "34",
+  "acceptable_answers": [
+    "34"
+  ],
+  "input_placeholder": "Ketik nilai x (angka bulat)",
+  "hints": [
+    "Ingat sifat dua sudut dalam sepihak pada dua garis sejajar yang dipotong garis transversal: jumlahnya adalah $180^\\circ$.",
+    "Susun persamaan $(2x + 20) + (3x - 10) = 180$ lalu selesaikan untuk $x$."
+  ],
+  "explanation": {
+    "concept": "Sudut dalam sepihak pada garis sejajar berjumlah $180^\\circ$.",
+    "steps": [
+      "Sudut dalam sepihak saling berpelurus: $(2x + 20) + (3x - 10) = 180$.",
+      "Sederhanakan: $5x + 10 = 180$.",
+      "Kurangkan 10: $5x = 170 \\Rightarrow x = 34$."
+    ],
+    "option_feedback": {}
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

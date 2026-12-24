@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0013",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 3,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di perpustakaan daerah Kabupaten Arjuna menyimpan ratusan naskah kuno berbahan daun lontar yang berasal dari abad ke-18. (2) Naskah-naskah tersebut di simpan di dalam lemari kayu jati agar terhindar dari kelembapan dan serangga perusak. (3) Setiap bulan, petugas melakukan pembersihan menyeluruh, pencatatan kondisi, dan mereka juga memindai halaman yang rapuh. (4) Kegiatan digitalisasi ini bertujuan agar supaya generasi muda dapat mengakses warisan tulisan tanpa merusak fisik naskah asli. (5) Harga kertas modern di pasaran terus meningkat sepanjang kuartal ketiga tahun ini."
+  },
+  "prompt": "Agar memenuhi prinsip **kesejajaran (paralelisme)** bentuk kata pada perincian, perbaikan paling tepat pada kalimat (3) adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Perhatikan bentuk dua unsur pertama perincian: *pembersihan* (nomina peN-...-an) dan *pencatatan* (nomina peN-...-an).",
+    "Prinsip kunci: Paralelisme mengharuskan seluruh unsur perincian memakai kelas kata atau pola imbuhan yang sejajar."
+  ],
+  "explanation": {
+    "concept": "Paralelisme mengharuskan seluruh unsur perincian memakai kelas kata atau pola imbuhan yang sejajar.",
+    "steps": [
+      "Pola sejajar: *pembersihan*, *pencatatan*, dan *pemindaian* halaman yang rapuh (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Membuat frasa tidak sejajar dengan nomina *pembersihan*.",
+      "B": "Merusak kesejajaran dengan dua unsur lainnya.",
+      "D": "Koma Oxford pada tiga perincian dianjurkan EYD V untuk kejelasan.",
+      "E": "Menambahkan preposisi tidak menyelesaikan ketidaksejajaran."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "mengubah *pencatatan* menjadi *untuk mencatat*"
+    },
+    {
+      "id": "B",
+      "text": "mengubah *pembersihan* menjadi *membersihkan mereka*"
+    },
+    {
+      "id": "C",
+      "text": "mengubah *dan mereka juga memindai* menjadi *dan pemindaian*"
+    },
+    {
+      "id": "D",
+      "text": "menghapus koma sebelum *dan*"
+    },
+    {
+      "id": "E",
+      "text": "mengganti *Setiap bulan* menjadi *Di setiap bulan*"
+    }
+  ]
+}

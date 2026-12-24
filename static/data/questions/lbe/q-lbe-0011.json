@@ -1,0 +1,69 @@
+{
+  "id": "q-lbe-0011",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 1,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Modern cities rarely pause to measure noise the way they measure air quality, yet persistent traffic hum subtly shapes cardiovascular health, sleep continuity, and classroom concentration. (2) Acoustic ecology researchers argue that soundscapes deserve deliberate architectural planning rather than being treated as an unavoidable byproduct of growth. (3) Simple interventions—such as porous asphalt that dampens tire resonance, staggered courtyard facades, and dense evergreen hedges—have lowered perceived street noise by 4 to 7 decibels in pilot districts.\n\n(4) Critics contend that retrofitting older avenues is costly and cannot rival the scale of electrifying entire transit fleets. (5) Advocates reply that noise-mitigating design complements cleaner vehicles because tire-on-road friction, not engine roar, dominates acoustic output once cars exceed roughly 40 km/h. (6) Treating silence as shared civic infrastructure, therefore, requires pairing vehicle upgrades with smarter street geometry."
+  },
+  "prompt": "What is the main idea of the passage?",
+  "answer_key": "A",
+  "hints": [
+    "Perhatikan kalimat (2) dan simpulan akhir di kalimat (6).",
+    "Prinsip kunci: Gagasan utama merangkum klaim sentral kedua paragraf secara seimbang."
+  ],
+  "explanation": {
+    "concept": "Gagasan utama merangkum klaim sentral kedua paragraf secara seimbang.",
+    "steps": [
+      "Paragraf 1 menjelaskan urgensi perencanaan akustik; paragraf 2 menyimpulkan perlunya memadukan upgrade kendaraan dan desain geometri jalan (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Kata ekstrem 'always' dan klaim kota baru tidak dibahas.",
+      "C": "Bertentangan dengan kalimat (5): gesekan ban tetap dominan di atas 40 km/jam.",
+      "D": "Perbandingan biaya tanaman vs sensor udara tidak ada.",
+      "E": "Tidak ada saran pemindahan sekolah."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Urban noise requires deliberate street design alongside cleaner vehicles rather than being ignored."
+    },
+    {
+      "id": "B",
+      "text": "Retrofitting older avenues always costs more than building new cities."
+    },
+    {
+      "id": "C",
+      "text": "Electric buses eliminate all noise pollution on urban highways."
+    },
+    {
+      "id": "D",
+      "text": "Evergreen hedges are cheaper than air quality monitoring stations."
+    },
+    {
+      "id": "E",
+      "text": "Classrooms should relocate away from every city center immediately."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0026",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 16,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Gerakan sekolah bebas plastik sekali pakai mulai diterapkan secara bertahap di sejumlah SMA di Kota Senja. (2) Para siswa dianjurkan membawa botol minum sendiri dan menggunakan wadah makan guna ulang saat membeli jajanan di kantin. (3) [...] upaya tersebut menekan volume sampah harian sekolah hingga hampir setengahnya dalam satu semester. (4) Kantin sekolah turut menyediakan stasiun isi ulang air minum gratis yang dapat dipakai setiap jam istirahat. (5) Kebiasaan kecil yang dilakukan secara konsisten di lingkungan belajar diyakini membentuk kesadaran ekologis jangka panjang."
+  },
+  "prompt": "Kata hubung (konjungsi) paling tepat untuk mengisi bagian rumpang **[...]** pada awal kalimat (3) adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Bandingkan tindakan pada kalimat (2) (membawa botol & wadah guna ulang) dengan hasil pada kalimat (3) (menekan volume sampah).",
+    "Prinsip kunci: Konjungsi antarkalimat *Akibatnya,* menandai dampak logis dari tindakan pada kalimat sebelumnya."
+  ],
+  "explanation": {
+    "concept": "Konjungsi antarkalimat *Akibatnya,* menandai dampak logis dari tindakan pada kalimat sebelumnya.",
+    "steps": [
+      "Membawa wadah guna ulang → menurunkan volume sampah harian. Hubungan sebab-akibat → *Akibatnya,* (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Menyatakan pertentangan.",
+      "B": "Menyatakan kenyataan berlawanan.",
+      "D": "Konjungsi intrakalimat, bukan awal kalimat yang berdiri sendiri tanpa induk kalimat lain.",
+      "E": "Menyatakan kebalikan, tidak cocok."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Meskipun demikian,"
+    },
+    {
+      "id": "B",
+      "text": "Padahal,"
+    },
+    {
+      "id": "C",
+      "text": "Akibatnya,"
+    },
+    {
+      "id": "D",
+      "text": "Walaupun,"
+    },
+    {
+      "id": "E",
+      "text": "Sebaliknya,"
+    }
+  ]
+}

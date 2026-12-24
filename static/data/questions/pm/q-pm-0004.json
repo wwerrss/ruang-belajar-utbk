@@ -1,0 +1,67 @@
+{
+  "id": "q-pm-0004",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Sebuah perpustakaan daerah mencatat jumlah buku yang dipinjam selama dua tahun: pada 2024 tercatat 4.000 peminjaman, lalu pada 2025 meningkat menjadi 5.000 peminjaman. Pada 2026, pustakawan menargetkan kenaikan persentase yang SAMA seperti kenaikan dari 2024 ke 2025."
+  },
+  "prompt": "Berapakah target jumlah peminjaman buku pada tahun 2026?",
+  "options": [
+    {
+      "id": "A",
+      "text": "6.000 peminjaman"
+    },
+    {
+      "id": "B",
+      "text": "6.250 peminjaman"
+    },
+    {
+      "id": "C",
+      "text": "6.500 peminjaman"
+    },
+    {
+      "id": "D",
+      "text": "6.750 peminjaman"
+    },
+    {
+      "id": "E",
+      "text": "7.000 peminjaman"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Hitung persentase kenaikan dari 2024 ke 2025: (5.000 − 4.000) / 4.000 × 100% = 25%.",
+    "Ingat: kenaikan persentase yang SAMA (25%) diterapkan terhadap basis tahun 2025 (5.000), bukan sekadar ditambah 1.000!"
+  ],
+  "explanation": {
+    "concept": "Pertumbuhan persentase majemuk vs pertambahan absolut tetap.",
+    "steps": [
+      "Persentase kenaikan 2024 → 2025 = (1.000 / 4.000) × 100% = 25%.",
+      "Target 2026 = 5.000 + (25% × 5.000) = 5.000 + 1.250 = 6.250 peminjaman."
+    ],
+    "option_feedback": {
+      "A": "6.000 menganggap kenaikan absolut tetap +1.000, padahal soal meminta kenaikan persentase yang sama.",
+      "C": "6.500 berarti kenaikan 30%, bukan 25%.",
+      "D": "6.750 berarti kenaikan 35%.",
+      "E": "7.000 berarti kenaikan 40%."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

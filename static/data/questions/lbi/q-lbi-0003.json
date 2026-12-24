@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0003",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Menurut laporan tahunan Dinas Lingkungan Hidup, volume sampah plastik di kota pesisir meningkat 12% sepanjang tahun lalu. (2) Sebagian besar sampah tersebut berasal dari kemasan sekali pakai di pusat kuliner. (3) Sudah seharusnya pemerintah kota segera menerapkan insentif bagi pedagang yang memakai wadah guna ulang agar masalah ini tidak makin parah."
+  },
+  "prompt": "Kalimat manakah yang merupakan OPINI penulis dalam bacaan tersebut?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kalimat (1) saja"
+    },
+    {
+      "id": "B",
+      "text": "Kalimat (2) saja"
+    },
+    {
+      "id": "C",
+      "text": "Kalimat (3) saja"
+    },
+    {
+      "id": "D",
+      "text": "Kalimat (1) dan (2)"
+    },
+    {
+      "id": "E",
+      "text": "Semua kalimat adalah fakta"
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Bedakan fakta (data terukur dari laporan/sumber) dengan opini (saran, penilaian subjektif, kata 'seharusnya').",
+    "Periksa kalimat mana yang memuat saran normatif."
+  ],
+  "explanation": {
+    "concept": "Membedakan kalimat fakta berbasis data dari kalimat opini/rekomendasi penulis.",
+    "steps": [
+      "Kalimat (1) dan (2) menyampaikan temuan data dari laporan Dinas Lingkungan Hidup (fakta).",
+      "Kalimat (3) mengandung penanda opini/anjuran 'Sudah seharusnya...'."
+    ],
+    "option_feedback": {
+      "A": "Kalimat (1) adalah fakta data berbasis laporan resmi.",
+      "B": "Kalimat (2) merinci sumber sampah berdasarkan temuan laporan.",
+      "D": "Keduanya adalah paparan fakta, bukan opini.",
+      "E": "Kalimat (3) jelas berupa saran/opini normatif."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

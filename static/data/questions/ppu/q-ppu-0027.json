@@ -1,0 +1,74 @@
+{
+  "id": "q-ppu-0027",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 17,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di wilayah kepulauan terpencil, jaringan koperasi nelayan berperan sebagai penopang ekonomi keluarga. (2) Koperasi membeli hasil tangkapan anggota dengan harga transparan sehingga nelayan terhindar dari permainan tengkulak yang merugikan. (3) Selain itu, **tiga perahu fiber** bantuan bersama meningkatkan jangkauan tangkap secara aman saat ombak sedang bersahabat. (4) Keuntungan tahunan koperasi disisihkan sebagian untuk dana darurat perbaikan mesin perahu dan beasiswa anak nelayan. (5) Model solidaritas ekonomi semacam ini memperlihatkan bahwa kemandirian masyarakat dapat tumbuh dari kerja kolektif."
+  },
+  "prompt": "Pilih **semua** pernyataan yang **secara akurat** menggambarkan gagasan paragraf tersebut! (Pilih semua yang benar.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C"
+  ],
+  "hints": [
+    "Waspadai klaim ekstrem 'meniadakan sama sekali' atau larangan yang tidak ada.",
+    "Prinsip kunci: Inferensi sah sesuai seluruh isi kalimat tanpa distorsi absolut."
+  ],
+  "explanation": {
+    "concept": "Inferensi sah sesuai seluruh isi kalimat tanpa distorsi absolut.",
+    "steps": [
+      "A sesuai kalimat (2), B sesuai kalimat (4), dan C sesuai kalimat (5)."
+    ],
+    "option_feedback": {
+      "A": "Sesuai kalimat (2) soal harga transparan.",
+      "B": "Sesuai kalimat (4): perbaikan mesin dan beasiswa.",
+      "C": "Sesuai simpulan kalimat (5).",
+      "D": "Salah, kalimat (3) menyebut 'saat ombak sedang bersahabat'.",
+      "E": "Tidak pernah ada larangan tersebut."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Koperasi memperkuat posisi tawar harga hasil tangkapan nelayan."
+    },
+    {
+      "id": "B",
+      "text": "Keuntungan koperasi kembali dimanfaatkan untuk kebutuhan produktif dan pendidikan anggota."
+    },
+    {
+      "id": "C",
+      "text": "Teks menunjukkan solidaritas ekonomi dapat tumbuh melalui kerja kolektif."
+    },
+    {
+      "id": "D",
+      "text": "Bantuan perahu fiber meniadakan sama sekali risiko cuaca buruk di laut."
+    },
+    {
+      "id": "E",
+      "text": "Nelayan dilarang menjual hasil tangkapan bila ombak sedang tenang."
+    }
+  ]
+}

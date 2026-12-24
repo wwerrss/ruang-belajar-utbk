@@ -1,0 +1,97 @@
+{
+  "id": "q-pm-0028",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 18,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Sebuah survei kebugaran terhadap **150 siswa** SMA memetakan kebiasaan olahraga dan hasil tes kebugaran jasmani seperti pada tabel kontingensi berikut.",
+    "table": {
+      "headers": [
+        "Kebiasaan",
+        "Bugar",
+        "Kurang Bugar",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Olahraga Rutin",
+          "60",
+          "20",
+          "80"
+        ],
+        [
+          "Jarang Olahraga",
+          "30",
+          "40",
+          "70"
+        ],
+        [
+          "Total",
+          "90",
+          "60",
+          "150"
+        ]
+      ]
+    }
+  },
+  "prompt": "Jika dipilih satu siswa secara acak dari **seluruh** 150 siswa, peluang terpilihnya siswa yang **jarang olahraga dan kurang bugar** adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Ambil irisan baris 'Jarang Olahraga' dan kolom 'Kurang Bugar' (40), lalu bagi 150.",
+    "Prinsip kunci: Peluang gabungan dibagi terhadap total ruang sampel keseluruhan (150)."
+  ],
+  "explanation": {
+    "concept": "Peluang gabungan dibagi terhadap total ruang sampel keseluruhan (150).",
+    "steps": [
+      "$\\frac{40}{150} = \\frac{4}{15}$ (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Ini peluang bersyarat $40/60$.",
+      "B": "Peluang untuk sel $60/150$ atau total kurang bugar.",
+      "D": "Ini peluang bersyarat $40/70$.",
+      "E": "Peluang untuk sel $20/150$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "$\\frac{2}{3}$"
+    },
+    {
+      "id": "B",
+      "text": "$\\frac{2}{5}$"
+    },
+    {
+      "id": "C",
+      "text": "$\\frac{4}{15}$"
+    },
+    {
+      "id": "D",
+      "text": "$\\frac{4}{7}$"
+    },
+    {
+      "id": "E",
+      "text": "$\\frac{2}{15}$"
+    }
+  ]
+}

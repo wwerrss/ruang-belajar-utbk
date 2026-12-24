@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0025",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 15,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Koperasi pengrajin rotan di Desa Sukamaju berhasil menembus pasar luar negeri melalui strategi penjualan daring yang terkelola rapi. (2) Ketua koperasi, Dr. Hendra Wijaya, menegaskan bahwa mutu anyaman dan ketepatan waktu pengiriman menjadi kunci kepercayaan pembeli. (3) Selain itu para perajin rutin mengikuti pelatihan desain produk ramah lingkungan setiap dua bulan sekali. (4) Para pengrajin sekarang lebih fokus pada produk rumah tangga, misalnya: keranjang pakaian, kap lampu, dan alas piring. (5) Pendapatan rata-rata anggota meningkat sebesar 25 persen dibandingkan tahun sebelumnya."
+  },
+  "prompt": "Manakah **penggabungan** paling efektif antara kalimat (1) dan kalimat (5)?",
+  "answer_key": "B",
+  "hints": [
+    "Hubungan antara 'berhasil menembus pasar luar negeri' dan 'pendapatan meningkat 25%' adalah sebab-akibat.",
+    "Prinsip kunci: Penggabungan dua kalimat harus memakai konjungsi yang mencerminkan relasi logis sebenarnya (sebab-akibat → *sehingga*)."
+  ],
+  "explanation": {
+    "concept": "Penggabungan dua kalimat harus memakai konjungsi yang mencerminkan relasi logis sebenarnya (sebab-akibat → *sehingga*).",
+    "steps": [
+      "Konjungsi *sehingga* tepat menautkan keberhasilan ekspor daring dengan akibat kenaikan pendapatan (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Terbalik sebab dan akibatnya.",
+      "C": "*Meskipun* menyatakan pertentangan, tidak cocok dengan dua fakta positif berurutan.",
+      "D": "Konjungsi ganda *karena akan tetapi* tidak logis dan tidak gramatikal.",
+      "E": "*Tetapi* menyatakan perlawanan, salah relasi logis."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Pendapatan meningkat 25 persen supaya koperasi menembus pasar luar negeri."
+    },
+    {
+      "id": "B",
+      "text": "Koperasi pengrajin rotan di Desa Sukamaju berhasil menembus pasar luar negeri melalui penjualan daring sehingga pendapatan rata-rata anggota meningkat sebesar 25 persen dibandingkan tahun sebelumnya."
+    },
+    {
+      "id": "C",
+      "text": "Meskipun pendapatan rata-rata anggota meningkat 25 persen, koperasi berhasil menembus pasar luar negeri."
+    },
+    {
+      "id": "D",
+      "text": "Koperasi pengrajin rotan di Desa Sukamaju berhasil menembus pasar luar negeri melalui penjualan daring karena akan tetapi pendapatan rata-rata anggota meningkat sebesar 25 persen."
+    },
+    {
+      "id": "E",
+      "text": "Koperasi menembus pasar luar negeri tetapi pendapatan anggota meningkat 25 persen."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0039",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 29,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Di sudut bengkel jam tua itu, jarum-jarum waktu tidak pernah tergesa. Aris, tukang jam yang rambutnya mulai memutih seperti serbuk kapur, selalu menunggu matahari miring ke barat sebelum menyalakan lampu meja. Pada sore itu, seorang remaja bernama Naya datang membawa jam saku kakeknya yang berhenti berdetak sejak musim hujan tahun lalu.\n\n\"Bapak bisa membuat ini berjalan lagi?\" tanya Naya, suaranya nyaris tenggelam oleh derak pegas.\nAris tidak langsung menjawab. Ia memasang kaca pembesar di mata kanannya, lalu mendengarkan keheningan di dalam kotak kuningan itu seakan sedang membaca detak jantung yang lelah.\n\n\"Roda giginya tidak patah,\" kata Aris akhirnya, \"hanya berkarat oleh debu dan terlalu lama disimpan dalam laci yang lembap. Yang rusak bukan waktunya, Nak, melainkan rasa takut kita membuka kembali benda yang menyimpan kenangan.\"\n\nNaya terdiam. Selama ini ia menyimpan jam itu dalam kotak beludru karena khawatir jarumnya patah bila disentuh. Ketika Aris memutar kunci kecil di sisi jam dan bunyi tik-tak pertama akhirnya terdengar, Naya menyadari bahwa merawat kenangan bukan berarti membekukannya di ruang gelap, melainkan berani membiarkannya terus berjalan."
+  },
+  "prompt": "Sudut pandang yang digunakan pengarang dalam kutipan cerpen tersebut adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Perhatikan kata ganti yang dipakai narator untuk menyebut Aris dan Naya.",
+    "Apakah narator mampu menjelaskan pikiran/kesadaran batin Naya di paragraf terakhir?"
+  ],
+  "explanation": {
+    "concept": "Orang ketiga serba tahu memakai nama tokoh/'ia' dan dapat menggambarkan isi pikiran atau perasaan tokoh.",
+    "steps": [
+      "Narator menyebut tokoh dengan nama (Aris, Naya) dan 'ia', serta mengungkap kekhawatiran dan kesadaran batin Naya → sudut pandang orang ketiga serba tahu (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Kata 'aku' tidak digunakan sebagai narator dalam kutipan cerita tersebut.",
+      "B": "Narator tidak ikut menjadi tokoh di dalam cerita.",
+      "D": "Tidak memakai 'kau' sebagai sudut pandang penceritaan.",
+      "E": "Narasi konsisten memakai sudut pandang orang ketiga."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "orang pertama pelaku utama ('aku')"
+    },
+    {
+      "id": "B",
+      "text": "orang pertama pelaku sampingan"
+    },
+    {
+      "id": "C",
+      "text": "orang ketiga serba tahu"
+    },
+    {
+      "id": "D",
+      "text": "orang kedua ('kau')"
+    },
+    {
+      "id": "E",
+      "text": "campuran orang pertama dan kedua"
+    }
+  ]
+}

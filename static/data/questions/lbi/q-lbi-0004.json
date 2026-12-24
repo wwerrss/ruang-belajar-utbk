@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0004",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Kementerian Pendidikan meluncurkan program perpustakaan keliling berbasis perahu untuk menjangkau 18 desa kepulauan terpencil. Setiap perahu membawa 600 buku bacaan anak dan remaja serta singgah dua kali sebulan di tiap dermaga desa. Program ini diharapkan memperluas akses bacaan bermutu bagi siswa sekolah dasar hingga menengah."
+  },
+  "prompt": "Pertanyaan manakah yang jawabannya TIDAK TERDAPAT dalam bacaan tersebut?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Berapa desa kepulauan yang menjadi sasaran program perpustakaan keliling?"
+    },
+    {
+      "id": "B",
+      "text": "Berapa jumlah buku yang dibawa oleh setiap perahu?"
+    },
+    {
+      "id": "C",
+      "text": "Seberapa sering perahu perpustakaan singgah di tiap dermaga desa?"
+    },
+    {
+      "id": "D",
+      "text": "Siapa kelompok sasaran pembaca yang diharapkan terbantu oleh program ini?"
+    },
+    {
+      "id": "E",
+      "text": "Berapa besar anggaran operasional tahunan untuk pengadaan perahu tersebut?"
+    }
+  ],
+  "answer_key": "E",
+  "hints": [
+    "Cocokkan satu per satu opsi A–E dengan informasi tersurat di dalam teks singkat tersebut.",
+    "Angka 18 desa, 600 buku, dan dua kali sebulan semuanya ada di teks. Informasi mana yang tidak pernah disinggung?"
+  ],
+  "explanation": {
+    "concept": "Verifikasi ketercukupan informasi tersurat pada teks bacaan.",
+    "steps": [
+      "A dijawab '18 desa kepulauan'; B dijawab '600 buku'; C dijawab 'dua kali sebulan'; D dijawab 'siswa sekolah dasar hingga menengah'.",
+      "Anggaran operasional tahunan (opsi E) tidak pernah disebutkan sama sekali dalam teks."
+    ],
+    "option_feedback": {
+      "A": "Tersurat pada kalimat pertama (18 desa kepulauan).",
+      "B": "Tersurat pada kalimat kedua (600 buku).",
+      "C": "Tersurat pada kalimat kedua (dua kali sebulan).",
+      "D": "Tersurat pada kalimat ketiga (siswa SD hingga menengah)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0021",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 11,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan barisan bilangan berikut:\n$$3, \\; 7, \\; 13, \\; 21, \\; 31, \\; \\ldots$$"
+  },
+  "prompt": "Bilangan berikutnya pada barisan tersebut adalah ....",
+  "answer_key": "D",
+  "hints": [
+    "Hitung selisih antar suku berurutan: $+4, +6, +8, +10$.",
+    "Prinsip kunci: Barisan aritmetika tingkat dua memiliki selisih tingkat pertama yang berubah secara teratur ($+2$)."
+  ],
+  "explanation": {
+    "concept": "Barisan aritmetika tingkat dua memiliki selisih tingkat pertama yang berubah secara teratur ($+2$).",
+    "steps": [
+      "Selisih berikutnya adalah $10 + 2 = 12$.",
+      "$31 + 12 = 43$ (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Menambah $+14$.",
+      "B": "Menambah $+16$.",
+      "C": "Hanya menambah $+10$ (lupa kenaikan beda).",
+      "E": "Hanya menambah $+8$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "45"
+    },
+    {
+      "id": "B",
+      "text": "47"
+    },
+    {
+      "id": "C",
+      "text": "41"
+    },
+    {
+      "id": "D",
+      "text": "43"
+    },
+    {
+      "id": "E",
+      "text": "39"
+    }
+  ]
+}

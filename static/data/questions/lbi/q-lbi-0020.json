@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0020",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 10,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Selama dua tahun terakhir, Kota Lembah Sari mengoperasikan layanan bus pengumpan (feeder) berukuran sedang yang menghubungkan kawasan permukiman pinggiran dengan koridor angkutan utama. (2) Tarif terintegrasi sebesar Rp5.000 berlaku selama 90 menit untuk satu kali pindah armada, sehingga pekerja dan pelajar tidak perlu membayar ulang di halte transit. (3) Survei kepuasan terhadap 600 pengguna rutin menunjukkan 78% responden merasa biaya perjalanan bulanan turun, terutama bagi rumah tangga berpenghasilan menengah ke bawah.\n\n(4) Meski demikian, tingkat keterisian armada di luar jam sibuk masih rendah, yakni berkisar 28%–35%. (5) Kelompok warga lanjut usia juga mengeluhkan trotoar menuju halte yang sempit, bergelombang, dan minim bangku teduh. (6) Seorang pengamat tata kota berpendapat bahwa pengadaan bus baru saja belum cukup menarik pengguna kendaraan pribadi tanpa perbaikan akses pejalan kaki dan kepastian jarak kedatangan antarbus maksimal 10 menit."
+  },
+  "prompt": "Berdasarkan teks, jumlah responden survei pada kalimat (3) yang **tidak** melaporkan penurunan biaya perjalanan bulanan paling banyak sekitar ....",
+  "answer_key": "B",
+  "hints": [
+    "78% dari 600 responden merasa biaya turun, berarti sisanya 22%.",
+    "Hitung 22% × 600."
+  ],
+  "explanation": {
+    "concept": "Komplemen persentase dari sampel: (100% - 78%) × 600.",
+    "steps": [
+      "Persentase selain yang merasa turun = 100% - 78% = 22%.",
+      "Jumlah responden = 0,22 × 600 = 132 orang (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "110 bukan hasil perhitungan 22% × 600.",
+      "C": "468 adalah jumlah 78% yang justru merasa biaya turun.",
+      "D": "78 adalah angka persentase responden yang merasa turun, bukan jumlah sisa.",
+      "E": "220 merupakan 22 × 10, bukan 22% × 600."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "110 orang"
+    },
+    {
+      "id": "B",
+      "text": "132 orang"
+    },
+    {
+      "id": "C",
+      "text": "468 orang"
+    },
+    {
+      "id": "D",
+      "text": "78 orang"
+    },
+    {
+      "id": "E",
+      "text": "220 orang"
+    }
+  ]
+}

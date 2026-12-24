@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0012",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 2,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Akar-akar persamaan kuadrat $x^2 - 7x + 10 = 0$ adalah $p$ dan $q$."
+  },
+  "prompt": "Nilai dari $p^2 + q^2$ adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Gunakan rumus Vieta: $p + q = -b/a = 7$ dan $pq = c/a = 10$.",
+    "Ingat identitas $p^2 + q^2 = (p + q)^2 - 2pq$."
+  ],
+  "explanation": {
+    "concept": "Identitas simetri akar kuadrat memanfaatkan teorema Vieta tanpa perlu memfaktorkan.",
+    "steps": [
+      "$p + q = 7$ dan $pq = 10$.",
+      "$p^2 + q^2 = 7^2 - 2(10) = 49 - 20 = 29$ (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Nilai $(p+q)^2$, belum dikurangi $2pq$.",
+      "C": "Mengurangi $pq$ sekali saja ($49 - 10 = 39$).",
+      "D": "Hanya mengkuadratkan satu akar ($5^2$).",
+      "E": "Lupa mengalikan 2 atau salah hitung $49 - 30$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "29"
+    },
+    {
+      "id": "B",
+      "text": "49"
+    },
+    {
+      "id": "C",
+      "text": "39"
+    },
+    {
+      "id": "D",
+      "text": "25"
+    },
+    {
+      "id": "E",
+      "text": "19"
+    }
+  ]
+}

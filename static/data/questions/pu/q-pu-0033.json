@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0033",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 23,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Sebanyak 240 paket buku dibagi untuk tiga perpustakaan (A, B, C) dengan perbandingan $2 : 3 : 5$."
+  },
+  "prompt": "Selisih jumlah paket buku yang diterima perpustakaan C dan A adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Jumlah angka perbandingan = $2+3+5=10$.",
+    "Selisih bagian C dan A = $5 - 2 = 3$ bagian."
+  ],
+  "explanation": {
+    "concept": "Nilai selisih proporsi = $\\frac{\\text{selisih rasio}}{\\text{jumlah rasio}} \\times \\text{total}$.",
+    "steps": [
+      "$1$ bagian = $240/10 = 24$ paket.",
+      "Selisih C − A = $3 \\times 24 = 72$ paket (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Jumlah paket perpustakaan A ($2 \\times 24$).",
+      "B": "Bukan hasil $3 \\times 24$.",
+      "D": "Selisih yang tidak sesuai rasio.",
+      "E": "Jumlah paket perpustakaan C ($5 \\times 24$)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "48 paket"
+    },
+    {
+      "id": "B",
+      "text": "60 paket"
+    },
+    {
+      "id": "C",
+      "text": "72 paket"
+    },
+    {
+      "id": "D",
+      "text": "96 paket"
+    },
+    {
+      "id": "E",
+      "text": "120 paket"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-pm-0023",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 13,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Terminal Melati melayani tiga rute bus komuter dengan jadwal keberangkatan bersama pertama pada pukul **06.00**. Rute A berangkat tiap **12 menit**, Rute B tiap **18 menit**, dan Rute C tiap **24 menit**. Untuk perjalanan antarkota menuju Terminal Fajar yang berjarak **210 km**, bus ekspres dari Melati melaju dengan kecepatan rata-rata **60 km/jam**, sedangkan dari Fajar melaju **80 km/jam**."
+  },
+  "prompt": "Pada pukul berapakah ketiga rute bus komuter (A, B, C) akan berangkat **bersama-sama lagi** untuk kedua kalinya setelah pukul 06.00?",
+  "answer_key": "C",
+  "hints": [
+    "Hitung KPK(12, 18, 24).",
+    "Prinsip kunci: Penjadwalan berulang serentak dihitung menggunakan Kelipatan Persekutuan Terkecil (KPK)."
+  ],
+  "explanation": {
+    "concept": "Penjadwalan berulang serentak dihitung menggunakan Kelipatan Persekutuan Terkecil (KPK).",
+    "steps": [
+      "KPK(12, 18, 24) = 72 menit = 1 jam 12 menit.",
+      "06.00 + 1 jam 12 menit = **07.12** (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "48 bukan kelipatan 18.",
+      "B": "60 bukan kelipatan 24.",
+      "D": "84 bukan kelipatan 24.",
+      "E": "120 bukan kelipatan 18."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "06.48"
+    },
+    {
+      "id": "B",
+      "text": "07.00"
+    },
+    {
+      "id": "C",
+      "text": "07.12"
+    },
+    {
+      "id": "D",
+      "text": "07.24"
+    },
+    {
+      "id": "E",
+      "text": "08.00"
+    }
+  ]
+}

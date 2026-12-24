@@ -1,0 +1,68 @@
+{
+  "id": "q-pu-0007",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "evaluasi_argumen",
+  "stimulus": {
+    "type": "text",
+    "content": "Pemerintah kota menerapkan kawasan bebas kendaraan bermotor setiap akhir pekan di Jalan Merpati. Ketua asosiasi pedagang menyatakan bahwa kebijakan tersebut menyebabkan omzet warung kuliner di Jalan Merpati turun karena pembeli kesulitan memarkir kendaraan di depan warung."
+  },
+  "prompt": "Tentukan apakah setiap pernyataan berikut MEMPERLEMAH atau TIDAK MEMPERLEMAH argumen ketua asosiasi pedagang!",
+  "columns": [
+    "Memperlemah",
+    "Tidak Memperlemah"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Sejak dua bulan terakhir, aplikasi pesan antar daring menaikkan biaya ongkos kirim 40% di kawasan tersebut sehingga pesanan daring anjlok."
+    },
+    {
+      "id": "S2",
+      "text": "Sebanyak 70% pengunjung warung di Jalan Merpati sebelumnya terbiasa datang menggunakan sepeda motor dan memarkirnya di tepi jalan."
+    },
+    {
+      "id": "S3",
+      "text": "Di jalan sebelah yang tidak menerapkan kawasan bebas kendaraan bermotor, omzet warung kuliner sejenis juga turun dalam persentase yang sama."
+    }
+  ],
+  "answer_key": {
+    "S1": "Memperlemah",
+    "S2": "Tidak Memperlemah",
+    "S3": "Memperlemah"
+  },
+  "hints": [
+    "Pernyataan yang MEMPERLEMAH menunjukkan adanya penyebab lain selain kawasan bebas kendaraan, atau menunjukkan hasil yang sama terjadi tanpa kebijakan tersebut.",
+    "Cek S2: apakah fakta 70% pembeli pakai motor justru mendukung keluhan ketua asosiasi atau melemahkannya?"
+  ],
+  "explanation": {
+    "concept": "Menguji hubungan sebab-akibat dengan meninjau penyebab alternatif dan kelompok pembanding.",
+    "steps": [
+      "S1 memberi penyebab alternatif penurunan omzet (kenaikan ongkir pesan antar), sehingga melemahkan klaim bahwa kebijakan bebas kendaraan adalah penyebab utama.",
+      "S2 justru menguatkan argumen ketua asosiasi karena mayoritas pembeli memang mengandalkan parkir motor, sehingga tidak memperlemah.",
+      "S3 menunjukkan tempat tanpa kebijakan bebas kendaraan mengalami penurunan serupa, yang mematahkan klaim kausalitas kebijakan tersebut."
+    ],
+    "statement_feedback": {
+      "S1": "Memperlemah: muncul faktor pengganggu lain (kenaikan ongkir daring).",
+      "S2": "Tidak Memperlemah: fakta ini justru mendukung alasan sulit parkir.",
+      "S3": "Memperlemah: jalan pembanding tanpa kebijakan juga turun sama besar."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

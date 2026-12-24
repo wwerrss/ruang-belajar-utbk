@@ -1,0 +1,98 @@
+{
+  "id": "q-pm-0030",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 20,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Sebuah survei kebugaran terhadap **150 siswa** SMA memetakan kebiasaan olahraga dan hasil tes kebugaran jasmani seperti pada tabel kontingensi berikut.",
+    "table": {
+      "headers": [
+        "Kebiasaan",
+        "Bugar",
+        "Kurang Bugar",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Olahraga Rutin",
+          "60",
+          "20",
+          "80"
+        ],
+        [
+          "Jarang Olahraga",
+          "30",
+          "40",
+          "70"
+        ],
+        [
+          "Total",
+          "90",
+          "60",
+          "150"
+        ]
+      ]
+    }
+  },
+  "prompt": "Tentukan kebenaran pernyataan terkait peluang dan pemilihan kelompok dari tabel tersebut (**Benar** atau **Salah**).",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Benar",
+    "s3": "Salah"
+  },
+  "hints": [
+    "Untuk s2, hitung kombinasi $\\binom{80}{2} = \\frac{80 \\times 79}{2}$.",
+    "Untuk s3, $40/70 \\approx 57,1\\%$ vs $20/80 = 25\\%$."
+  ],
+  "explanation": {
+    "concept": "Kombinasi pemilihan tim dan perbandingan proporsi antarbaris.",
+    "steps": [
+      "s1: $90/150 = 60\\%$. Benar.",
+      "s2: $80 \\times 79 / 2 = 3.160$. Benar.",
+      "s3: $57,1\\% - 25\\% = 32,1$ poin persen ($> 20$). Salah."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, 90 ÷ 150 = 0,60.",
+      "s2": "Benar, $\\binom{80}{2} = 3.160$.",
+      "s3": "Salah, selisihnya sekitar 32,1 poin persen."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Peluang memilih siswa bugar dari keseluruhan sampel adalah 60%."
+    },
+    {
+      "id": "s2",
+      "text": "Banyak cara memilih 2 siswa berbeda dari kelompok olahraga rutin adalah 3.160 cara."
+    },
+    {
+      "id": "s3",
+      "text": "Selisih persentase siswa kurang bugar antara kelompok jarang olahraga dan olahraga rutin kurang dari 20 poin persen."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "q-pbm-0007",
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan penulisan kata baku dan kaidah EYD V pada beberapa kalimat di bawah ini."
+  },
+  "prompt": "Pilih SEMUA kalimat yang penulisannya SUDAH BAKU dan sesuai EYD V!",
+  "options": [
+    {
+      "id": "A",
+      "text": "Apotek di ujung jalan itu melayani penebusan resep setiap hari."
+    },
+    {
+      "id": "B",
+      "text": "Atlit nasional tersebut menjalani latihan intensif menjelang kejuaraan."
+    },
+    {
+      "id": "C",
+      "text": "Tim peneliti melakukan analisis mendalam terhadap sampel air sungai."
+    },
+    {
+      "id": "D",
+      "text": "Dalam praktek sehari-hari, siswa perlu membiasakan jadwal belajar teratur."
+    },
+    {
+      "id": "E",
+      "text": "Risiko kesalahan hitung dapat ditekan dengan mengecek ulang satuan."
+    }
+  ],
+  "answer_key": [
+    "A",
+    "C",
+    "E"
+  ],
+  "hints": [
+    "Periksa kata-kata serapan yang sering keliru: apotek/apotik, atlet/atlit, analisis/analisa, praktik/praktek, risiko/resiko.",
+    "Menurut KBBI dan EYD V, bentuk bakunya adalah apotek, atlet, analisis, praktik, dan risiko."
+  ],
+  "explanation": {
+    "concept": "Kata baku bahasa Indonesia sesuai KBBI dan EYD V.",
+    "steps": [
+      "Kalimat A memakai 'apotek' (baku; bukan 'apotik').",
+      "Kalimat B memakai 'atlit' (tidak baku; seharusnya 'atlet').",
+      "Kalimat C memakai 'analisis' (baku; bukan 'analisa').",
+      "Kalimat D memakai 'praktek' (tidak baku; seharusnya 'praktik').",
+      "Kalimat E memakai 'risiko' (baku; bukan 'resiko')."
+    ],
+    "option_feedback": {
+      "A": "Baku: 'apotek' adalah bentuk standar KBBI.",
+      "B": "Tidak baku: seharusnya 'atlet'.",
+      "C": "Baku: 'analisis' adalah bentuk standar KBBI.",
+      "D": "Tidak baku: seharusnya 'praktik'.",
+      "E": "Baku: 'risiko' adalah bentuk standar KBBI."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

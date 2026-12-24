@@ -1,0 +1,49 @@
+{
+  "id": "q-pk-0017",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 7,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_svg",
+    "content": "Sebuah lingkaran dengan jari-jari $r = 7$ cm tepat menyinggung keempat sisi persegi bersisi $s = 14$ cm seperti tampak pada gambar. Gunakan $\\pi = \\frac{22}{7}$.",
+    "svg": "<svg viewBox=\"0 0 220 180\" role=\"img\" aria-label=\"Persegi bersisi 14 cm dengan lingkaran menyinggung keempat sisi\" style=\"max-width:260px;height:auto;\"><rect width=\"220\" height=\"180\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"50\" y=\"20\" width=\"120\" height=\"120\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"110\" cy=\"80\" r=\"60\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"80\" x2=\"170\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"132\" y=\"74\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"600\">r = 7</text><text x=\"110\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\">s = 14 cm</text></svg>"
+  },
+  "prompt": "Luas daerah abu-abu di luar lingkaran dan di dalam persegi adalah .... (cm²)",
+  "answer_key": "42",
+  "hints": [
+    "Luas persegi = $14^2 = 196\\text{ cm}^2$.",
+    "Luas lingkaran = $\\frac{22}{7} \\times 7^2 = 154\\text{ cm}^2$, lalu kurangkan."
+  ],
+  "explanation": {
+    "concept": "Luas daerah arsir = Luas bangun luar − Luas bangun dalam.",
+    "steps": [
+      "Luas persegi = $14 \\times 14 = 196\\text{ cm}^2$.",
+      "Luas lingkaran = $\\frac{22}{7} \\times 7 \\times 7 = 154\\text{ cm}^2$.",
+      "Luas daerah abu-abu = $196 - 154 = 42\\text{ cm}^2$."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 42",
+  "acceptable_answers": [
+    "42",
+    "42 cm2"
+  ]
+}

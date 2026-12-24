@@ -1,0 +1,68 @@
+{
+  "id": "q-pu-0005",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Lima siswa (Nadia, Bima, Citra, Dafa, dan Eko) mengikuti uji coba lari 100 meter. Waktu tempuh Bima lebih cepat daripada Nadia, tetapi lebih lambat daripada Citra. Waktu tempuh Dafa lebih lambat daripada Nadia, sedangkan Eko lebih cepat daripada Citra."
+  },
+  "prompt": "Urutan pelari dari yang PALING CEPAT hingga PALING LAMBAT adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Eko, Citra, Bima, Nadia, Dafa"
+    },
+    {
+      "id": "B",
+      "text": "Citra, Eko, Bima, Nadia, Dafa"
+    },
+    {
+      "id": "C",
+      "text": "Eko, Bima, Citra, Nadia, Dafa"
+    },
+    {
+      "id": "D",
+      "text": "Eko, Citra, Nadia, Bima, Dafa"
+    },
+    {
+      "id": "E",
+      "text": "Dafa, Nadia, Bima, Citra, Eko"
+    }
+  ],
+  "answer_key": "A",
+  "hints": [
+    "Gunakan tanda '>' untuk 'lebih cepat daripada'.",
+    "Gabungkan dua rantai: Citra > Bima > Nadia > Dafa, lalu masukkan posisi Eko > Citra."
+  ],
+  "explanation": {
+    "concept": "Penalaran transitif untuk mengurutkan peringkat secara konsisten.",
+    "steps": [
+      "Bima lebih cepat dari Nadia dan lebih lambat dari Citra ⇒ Citra > Bima > Nadia.",
+      "Dafa lebih lambat dari Nadia ⇒ Citra > Bima > Nadia > Dafa.",
+      "Eko lebih cepat dari Citra ⇒ Eko > Citra > Bima > Nadia > Dafa."
+    ],
+    "option_feedback": {
+      "B": "Salah menempatkan Citra di depan Eko padahal Eko lebih cepat dari Citra.",
+      "C": "Salah menempatkan Bima di depan Citra.",
+      "D": "Salah menempatkan Nadia di depan Bima.",
+      "E": "Urutan ini terbalik (dari paling lambat ke paling cepat)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

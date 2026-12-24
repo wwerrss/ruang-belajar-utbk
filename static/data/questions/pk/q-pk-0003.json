@@ -1,0 +1,68 @@
+{
+  "id": "q-pk-0003",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui bentuk pecahan aljabar: ((3,45)² − (1,55)²) / (3,45 − 1,55) = X."
+  },
+  "prompt": "Berapakah nilai X?",
+  "options": [
+    {
+      "id": "A",
+      "text": "1,90"
+    },
+    {
+      "id": "B",
+      "text": "3,00"
+    },
+    {
+      "id": "C",
+      "text": "4,50"
+    },
+    {
+      "id": "D",
+      "text": "5,00"
+    },
+    {
+      "id": "E",
+      "text": "6,90"
+    }
+  ],
+  "answer_key": "D",
+  "hints": [
+    "Jangan menghitung kuadrat desimal secara manual! Gunakan identitas selisih kuadrat: a² − b² = (a − b)(a + b).",
+    "Coret faktor (a − b) di pembilang dan penyebut sehingga tersisa a + b."
+  ],
+  "explanation": {
+    "concept": "Identitas aljabar selisih dua kuadrat: (a² − b²) / (a − b) = a + b untuk a ≠ b.",
+    "steps": [
+      "Misalkan a = 3,45 dan b = 1,55.",
+      "((a − b)(a + b)) / (a − b) = a + b.",
+      "X = 3,45 + 1,55 = 5,00."
+    ],
+    "option_feedback": {
+      "A": "1,90 adalah hasil pengurangan 3,45 − 1,55, bukan penjumlahan.",
+      "B": "3,00 tidak sesuai dengan hasil a + b.",
+      "C": "4,50 keliru menjumlahkan bagian desimal 0,45 + 0,55 = 1,00.",
+      "E": "6,90 adalah 2 × 3,45, bukan a + b."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

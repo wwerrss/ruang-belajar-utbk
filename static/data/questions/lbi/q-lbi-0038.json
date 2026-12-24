@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0038",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 28,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Di sudut bengkel jam tua itu, jarum-jarum waktu tidak pernah tergesa. Aris, tukang jam yang rambutnya mulai memutih seperti serbuk kapur, selalu menunggu matahari miring ke barat sebelum menyalakan lampu meja. Pada sore itu, seorang remaja bernama Naya datang membawa jam saku kakeknya yang berhenti berdetak sejak musim hujan tahun lalu.\n\n\"Bapak bisa membuat ini berjalan lagi?\" tanya Naya, suaranya nyaris tenggelam oleh derak pegas.\nAris tidak langsung menjawab. Ia memasang kaca pembesar di mata kanannya, lalu mendengarkan keheningan di dalam kotak kuningan itu seakan sedang membaca detak jantung yang lelah.\n\n\"Roda giginya tidak patah,\" kata Aris akhirnya, \"hanya berkarat oleh debu dan terlalu lama disimpan dalam laci yang lembap. Yang rusak bukan waktunya, Nak, melainkan rasa takut kita membuka kembali benda yang menyimpan kenangan.\"\n\nNaya terdiam. Selama ini ia menyimpan jam itu dalam kotak beludru karena khawatir jarumnya patah bila disentuh. Ketika Aris memutar kunci kecil di sisi jam dan bunyi tik-tak pertama akhirnya terdengar, Naya menyadari bahwa merawat kenangan bukan berarti membekukannya di ruang gelap, melainkan berani membiarkannya terus berjalan."
+  },
+  "prompt": "Amanat tersirat paling kuat yang dapat dipetik dari dialog Aris dan kesadaran Naya di akhir cerita adalah ....",
+  "answer_key": "B",
+  "hints": [
+    "Perhatikan kalimat terakhir: 'merawat kenangan bukan berarti membekukannya di ruang gelap...'.",
+    "Hubungkan simbol jam berkarat dengan sikap manusia menghadapi kenangan."
+  ],
+  "explanation": {
+    "concept": "Amanat cerita tersirat dari refleksi akhir tokoh dan metafora utama narasi.",
+    "steps": [
+      "Melalui simbol jam saku yang berkarat karena disembunyikan, cerita menyampaikan pesan agar kita berani membuka dan merawat kenangan agar terus hidup (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Justru berlawanan; menyimpan rapat di laci lembap membuat jam berkarat.",
+      "C": "Terlalu harfiah dan tidak menjadi pesan moral cerita.",
+      "D": "Bertentangan dengan kisah; matahari sore hanyalah latar suasana.",
+      "E": "Cerita justru mengajak mengatasi rasa takut."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Benda antik sebaiknya selalu dibungkus rapat agar tidak terkena debu."
+    },
+    {
+      "id": "B",
+      "text": "Menghadapi dan merawat kenangan dengan berani jauh lebih bermakna daripada membiarkannya beku karena takut kehilangan."
+    },
+    {
+      "id": "C",
+      "text": "Hanya tukang jam berusia lanjut yang memahami cara memperbaiki benda logam."
+    },
+    {
+      "id": "D",
+      "text": "Setiap benda berkarat pasti akan hancur saat terkena sinar matahari."
+    },
+    {
+      "id": "E",
+      "text": "Rasa takut adalah cara terbaik agar hidup tidak mengalami perubahan."
+    }
+  ]
+}

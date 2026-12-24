@@ -1,0 +1,98 @@
+{
+  "id": "q-lbe-0026",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 16,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Artificial light at night (ALAN) helps pedestrians feel secure, yet ecologists warn that bright streetlamps disorient nocturnal pollinators such as moths and certain beetles. Drawn away from blossoms toward lamp fixtures, these insects expend vital energy and face higher predation rates. In a controlled field study across four meadow plots, researchers compared nocturnal plant visits and seed production under different lighting regimes.",
+    "table": {
+      "headers": [
+        "Plot Condition",
+        "Avg. Pollinator Visits / Night",
+        "Fruit Set Rate (%)"
+      ],
+      "rows": [
+        [
+          "Dark control (no lamp)",
+          "42",
+          "68"
+        ],
+        [
+          "Amber shielded lamp (low blue)",
+          "35",
+          "61"
+        ],
+        [
+          "White unshielded LED (high blue)",
+          "19",
+          "44"
+        ],
+        [
+          "Part-night LED (off after midnight)",
+          "31",
+          "57"
+        ]
+      ]
+    }
+  },
+  "prompt": "According to the table, which lighting condition yielded the **highest** fruit set rate after the dark control?",
+  "answer_key": "C",
+  "hints": [
+    "Bandingkan angka kolom *Fruit Set Rate (%)* selain *Dark control* (68%).",
+    "Prinsip kunci: Membaca peringkat data numerik langsung dari tabel percobaan."
+  ],
+  "explanation": {
+    "concept": "Membaca peringkat data numerik langsung dari tabel percobaan.",
+    "steps": [
+      "Amber shielded: 61% > Part-night LED: 57% > White unshielded LED: 44% (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Justru terendah (44%).",
+      "B": "Peringkat ketiga (57%).",
+      "D": "Angkanya jelas berbeda.",
+      "E": "Tertera jelas dalam tabel."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "White unshielded LED"
+    },
+    {
+      "id": "B",
+      "text": "Part-night LED"
+    },
+    {
+      "id": "C",
+      "text": "Amber shielded lamp"
+    },
+    {
+      "id": "D",
+      "text": "All three lamps tied"
+    },
+    {
+      "id": "E",
+      "text": "Cannot be determined from the table"
+    }
+  ]
+}

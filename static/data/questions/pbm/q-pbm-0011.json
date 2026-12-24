@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0011",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 1,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di perpustakaan daerah Kabupaten Arjuna menyimpan ratusan naskah kuno berbahan daun lontar yang berasal dari abad ke-18. (2) Naskah-naskah tersebut di simpan di dalam lemari kayu jati agar terhindar dari kelembapan dan serangga perusak. (3) Setiap bulan, petugas melakukan pembersihan menyeluruh, pencatatan kondisi, dan mereka juga memindai halaman yang rapuh. (4) Kegiatan digitalisasi ini bertujuan agar supaya generasi muda dapat mengakses warisan tulisan tanpa merusak fisik naskah asli. (5) Harga kertas modern di pasaran terus meningkat sepanjang kuartal ketiga tahun ini."
+  },
+  "prompt": "Kalimat (1) tidak efektif karena kehilangan fungsi subjek akibat penggunaan preposisi. Perbaikan paling tepat untuk kalimat (1) adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Kata depan 'di' mengubah frasa benda menjadi keterangan tempat.",
+    "Kalimat aktif berpredikat transitif 'menyimpan' membutuhkan subjek langsung tanpa preposisi."
+  ],
+  "explanation": {
+    "concept": "Jebakan kalimat tanpa subjek muncul saat subjek diawali preposisi seperti 'di', 'pada', 'bagi', atau 'dalam'.",
+    "steps": [
+      "Dengan menghapus 'Di', frasa 'Perpustakaan daerah Kabupaten Arjuna' berperan sebagai subjek (S) bagi predikat 'menyimpan' (P) (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Koma tidak mengembalikan fungsi subjek yang hilang.",
+      "C": "Kata 'disimpankan' tidak baku dan tidak menyelesaikan konflik struktur.",
+      "D": "Penulisan 'abad ke-18' sudah sesuai EYD V.",
+      "E": "'Banyak ratusan' justru pleonastis."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Menghapus kata *Di* di awal kalimat sehingga subjeknya menjadi *perpustakaan daerah Kabupaten Arjuna*."
+    },
+    {
+      "id": "B",
+      "text": "Menambahkan koma setelah kata *Arjuna*."
+    },
+    {
+      "id": "C",
+      "text": "Mengganti kata *menyimpan* menjadi *disimpankan*."
+    },
+    {
+      "id": "D",
+      "text": "Menulis *abad ke-18* menjadi *abad 18*."
+    },
+    {
+      "id": "E",
+      "text": "Mengubah kata *ratusan* menjadi *banyak ratusan*."
+    }
+  ]
+}

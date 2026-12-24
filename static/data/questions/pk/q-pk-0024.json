@@ -1,0 +1,72 @@
+{
+  "id": "q-pk-0024",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 14,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Apakah hasil kali $xy$ bernilai positif ($xy > 0$) untuk bilangan real $x$ dan $y$?\n\n(1) $x + y > 0$\n(2) $x^2 y > 0$"
+  },
+  "prompt": "Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+  "answer_key": "E",
+  "hints": [
+    "Dari (2), $x^2$ selalu positif bila $x \\neq 0$, sehingga $y > 0$, namun tanda $x$ bisa positif atau negatif.",
+    "Uji pasangan $(x, y) = (2, 1)$ dan $(-1, 2)$ terhadap kedua pernyataan sekaligus."
+  ],
+  "explanation": {
+    "concept": "Pada soal kecukupan data, dua kasus tandingan yang memenuhi semua syarat namun memberi jawaban Ya dan Tidak membuktikan data tidak cukup.",
+    "steps": [
+      "Uji (1) & (2) bersama: kasus 1 $(x=2, y=1)$ memberi $x+y=3>0$, $x^2 y=4>0$, dan $xy=2>0$ (Ya).",
+      "Kasus 2 $(x=-1, y=2)$ memberi $x+y=1>0$, $x^2 y=2>0$, tetapi $xy=-2<0$ (Tidak).",
+      "Maka (1) dan (2) bersama-sama pun tidak cukup (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "(1) saja gagal dengan $(-1,2)$ vs $(2,1)$.",
+      "B": "(2) saja tidak mengunci tanda $x$.",
+      "C": "Dua kasus tandingan masih lolos kedua pernyataan sekaligus.",
+      "D": "Masing-masing pernyataan tidak cukup."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "kecukupan_data",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
+    },
+    {
+      "id": "B",
+      "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup."
+    },
+    {
+      "id": "C",
+      "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+    },
+    {
+      "id": "D",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup."
+    },
+    {
+      "id": "E",
+      "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    }
+  ]
+}

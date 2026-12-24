@@ -1,0 +1,71 @@
+{
+  "id": "q-pk-0022",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 12,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui bilangan real $a$ dan $b$ memenuhi $(a - b)^2 = 16$ dan $ab = 12$.\n- Kuantitas $P = a^2 + b^2$\n- Kuantitas $Q = 38$"
+  },
+  "prompt": "Manakah hubungan yang benar antara kuantitas $P$ dan $Q$?",
+  "answer_key": "A",
+  "hints": [
+    "Jabarkan $(a - b)^2 = a^2 - 2ab + b^2$.",
+    "Prinsip kunci: Identitas kuadrat selisih langsung menghubungkan $a^2 + b^2$ dengan $(a-b)^2$ dan $ab$."
+  ],
+  "explanation": {
+    "concept": "Identitas kuadrat selisih langsung menghubungkan $a^2 + b^2$ dengan $(a-b)^2$ dan $ab$.",
+    "steps": [
+      "$a^2 + b^2 = (a - b)^2 + 2ab = 16 + 2(12) = 40$.",
+      "Karena $40 > 38$, maka $P > Q$ (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Keliru menghitung $16 + 12 = 28 < 38$ (lupa faktor 2).",
+      "C": "Salah hitung aritmetika.",
+      "D": "Nilai $P$ tepat tunggal yaitu $40$ tanpa perlu mencari $a$ dan $b$ satu per satu.",
+      "E": "Kedua kuantitas adalah bilangan real pasti."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "perbandingan_pq",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kuantitas P lebih besar daripada Q"
+    },
+    {
+      "id": "B",
+      "text": "Kuantitas Q lebih besar daripada P"
+    },
+    {
+      "id": "C",
+      "text": "Kuantitas P sama dengan Q"
+    },
+    {
+      "id": "D",
+      "text": "Informasi yang diberikan tidak cukup untuk memutuskan salah satu dari tiga pilihan di atas"
+    },
+    {
+      "id": "E",
+      "text": "Hubungan P dan Q tidak dapat dinyatakan dalam bilangan real"
+    }
+  ]
+}

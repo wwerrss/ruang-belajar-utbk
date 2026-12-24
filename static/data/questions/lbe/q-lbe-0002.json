@@ -1,0 +1,68 @@
+{
+  "id": "q-lbe-0002",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Early results from solar-powered microgrids in remote islands are encouraging, as clinics can now refrigerate vaccines reliably. However, engineers caution that without local technician training and affordable battery replacements, systems may stall within three years."
+  },
+  "prompt": "Which word best describes the author's tone regarding solar-powered microgrids?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Cautiously optimistic"
+    },
+    {
+      "id": "B",
+      "text": "Completely dismissive"
+    },
+    {
+      "id": "C",
+      "text": "Sarcastic"
+    },
+    {
+      "id": "D",
+      "text": "Indifferent"
+    },
+    {
+      "id": "E",
+      "text": "Unconditionally enthusiastic"
+    }
+  ],
+  "answer_key": "A",
+  "hints": [
+    "Notice two contrasting signal words: 'encouraging' in sentence 1 and 'However, engineers caution...' in sentence 2.",
+    "A tone that recognizes real benefits while warning about practical challenges is balanced and careful."
+  ],
+  "explanation": {
+    "concept": "Determining author's tone from evaluative adjectives and contrast markers.",
+    "steps": [
+      "Sentence 1 shows positive evidence ('encouraging', reliable vaccine refrigeration).",
+      "Sentence 2 introduces practical caveats ('However, engineers caution...').",
+      "Combining positive results with measured warnings reflects a 'cautiously optimistic' tone."
+    ],
+    "option_feedback": {
+      "B": "The author clearly acknowledges positive early results.",
+      "C": "There is no irony or mockery in the passage.",
+      "D": "The passage expresses clear concern about sustainability and vaccine storage.",
+      "E": "The 'However' warning rules out unconditional enthusiasm."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

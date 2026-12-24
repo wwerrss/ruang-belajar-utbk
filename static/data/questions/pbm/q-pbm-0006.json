@@ -1,0 +1,68 @@
+{
+  "id": "q-pbm-0006",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "kepaduan_paragraf",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Taman baca masyarakat memiliki peran penting dalam menumbuhkan minat baca anak sejak usia dini. (2) Di tempat ini, anak-anak dapat meminjam buku bergambar secara gratis tanpa prosedur rumit. (3) Selain membaca, pengelola sering mengadakan sesi mendongeng setiap akhir pekan. (4) Harga kertas koran internasional mengalami fluktuasi sepanjang kuartal pertama tahun ini. (5) Kegiatan interaktif tersebut membuat anak memandang membaca sebagai aktivitas yang menyenangkan."
+  },
+  "prompt": "Kalimat manakah yang PALING TIDAK PADU (kalimat sumbang) dalam paragraf tersebut?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kalimat (1)"
+    },
+    {
+      "id": "B",
+      "text": "Kalimat (2)"
+    },
+    {
+      "id": "C",
+      "text": "Kalimat (3)"
+    },
+    {
+      "id": "D",
+      "text": "Kalimat (4)"
+    },
+    {
+      "id": "E",
+      "text": "Kalimat (5)"
+    }
+  ],
+  "answer_key": "D",
+  "hints": [
+    "Tentukan gagasan utama paragraf (peran taman baca masyarakat bagi minat baca anak).",
+    "Cari kalimat yang tiba-tiba melompat ke topik industri atau harga perdagangan yang tidak berkaitan."
+  ],
+  "explanation": {
+    "concept": "Koherensi paragraf dan identifikasi kalimat sumbang.",
+    "steps": [
+      "Kalimat (1), (2), (3), dan (5) konsisten membahas kegiatan taman baca masyarakat untuk minat baca anak (bahkan kata 'Kegiatan interaktif tersebut' pada kalimat (5) merujuk langsung ke sesi mendongeng pada kalimat (3)).",
+      "Kalimat (4) membahas fluktuasi harga kertas koran internasional yang keluar dari alur gagasan paragraf."
+    ],
+    "option_feedback": {
+      "A": "Kalimat (1) adalah kalimat utama paragraf.",
+      "B": "Kalimat (2) menjelaskan kemudahan akses buku di taman baca.",
+      "C": "Kalimat (3) menjelaskan kegiatan mendongeng di taman baca.",
+      "E": "Kalimat (5) merujuk langsung ke kegiatan mendongeng pada kalimat (3)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

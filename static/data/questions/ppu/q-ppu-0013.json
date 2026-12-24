@@ -1,0 +1,69 @@
+{
+  "id": "q-ppu-0013",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 3,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Fenomena **hujan buatan** melalui teknologi modifikasi cuaca kian sering diandalkan ketika musim kemarau berkepanjangan mengancam lahan pertanian. (2) Pesawat penyemai menaburkan partikel higroskopis ke dalam awan potensial agar butiran uap air cepat berpadu hingga cukup berat menjadi hujan. (3) Namun, metode ini hanya efektif apabila terdapat bibit awan yang memadai di langit; ia tidak mampu menciptakan hujan dari udara yang sepenuhnya kering. (4) Oleh karena itu, modifikasi cuaca bukanlah solusi ajaib yang dapat menggantikan konservasi daerah tangkapan air. (5) Upaya jangka panjang seperti penghijauan hulu sungai tetap menjadi **benteng** utama ketersediaan air tanah."
+  },
+  "prompt": "Fungsi kalimat (3) terhadap kalimat (2) adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Perhatikan konjungsi pembuka *Namun,* dan ungkapan *hanya efektif apabila...*.",
+    "Prinsip kunci: Konjungsi antarkalimat *Namun,* menandai pembatasan atau pertentangan terhadap kalimat sebelumnya."
+  ],
+  "explanation": {
+    "concept": "Konjungsi antarkalimat *Namun,* menandai pembatasan atau pertentangan terhadap kalimat sebelumnya.",
+    "steps": [
+      "Kalimat (2) memaparkan cara kerja modifikasi cuaca; kalimat (3) membatasi syarat keberhasilannya (harus ada bibit awan) (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Tidak menyebut contoh kota.",
+      "B": "Bukan pengulangan definisi.",
+      "D": "Tidak membahas kerusakan pertanian.",
+      "E": "Jenis pesawat tidak disebut."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "memberikan contoh kota yang gagal melakukan konservasi"
+    },
+    {
+      "id": "B",
+      "text": "mengulangi kembali pengertian hujan buatan"
+    },
+    {
+      "id": "C",
+      "text": "menyatakan batasan atau pengecualian atas efektivitas teknik yang dijelaskan kalimat (2)"
+    },
+    {
+      "id": "D",
+      "text": "menunjukkan akibat negatif terhadap lahan pertanian"
+    },
+    {
+      "id": "E",
+      "text": "menjelaskan jenis pesawat yang dipakai menaburkan garam"
+    }
+  ]
+}

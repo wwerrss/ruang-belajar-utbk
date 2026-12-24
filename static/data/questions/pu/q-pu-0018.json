@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0018",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 8,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Pernyataan: *\"Jika tidak hujan, Nadia bersepeda ke taman.\"*"
+  },
+  "prompt": "Manakah pernyataan yang secara logika **ekuivalen** dengan pernyataan tersebut?",
+  "answer_key": "B",
+  "hints": [
+    "Kontraposisi dari $\\neg H \\to B$ adalah $\\neg B \\to H$.",
+    "Prinsip kunci: Ekuivalensi implikasi: $P \\to Q \\equiv \\neg Q \\to \\neg P$."
+  ],
+  "explanation": {
+    "concept": "Ekuivalensi implikasi: $P \\to Q \\equiv \\neg Q \\to \\neg P$.",
+    "steps": [
+      "P = tidak hujan, Q = bersepeda. Kontraposisi: $\\neg Q \\to \\neg P$ = Jika Nadia tidak bersepeda ke taman, maka hujan (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Ini bentuk invers, tidak ekuivalen.",
+      "C": "Ini bentuk konvers, tidak ekuivalen.",
+      "D": "Bukan ekuivalensi implikasi.",
+      "E": "Ekuivalensi disjungtif yang benar adalah 'Hujan atau Nadia bersepeda'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Jika hujan, Nadia tidak bersepeda ke taman."
+    },
+    {
+      "id": "B",
+      "text": "Jika Nadia tidak bersepeda ke taman, maka hujan."
+    },
+    {
+      "id": "C",
+      "text": "Jika Nadia bersepeda ke taman, maka tidak hujan."
+    },
+    {
+      "id": "D",
+      "text": "Hujan dan Nadia bersepeda ke taman."
+    },
+    {
+      "id": "E",
+      "text": "Tidak hujan atau Nadia tidak bersepeda ke taman."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "q-pm-0014",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 4,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text_table",
+    "content": "PDAM Tirta Sejuk memberlakukan tarif air bulanan progresif dengan biaya admin tetap sebesar **Rp15.000** seperti tercantum pada tabel berikut.",
+    "table": {
+      "headers": [
+        "Golongan Pemakaian",
+        "Tarif per m³"
+      ],
+      "rows": [
+        [
+          "1 – 10 m³ pertama",
+          "Rp3.000"
+        ],
+        [
+          "11 – 20 m³ berikutnya",
+          "Rp5.000"
+        ],
+        [
+          "Di atas 20 m³",
+          "Rp8.000"
+        ]
+      ]
+    }
+  },
+  "prompt": "Keluarga Dina memakai **25 m³** air bulan lalu, tetapi bulan ini berhasil memangkas pemakaian menjadi **20 m³**. Berapa rupiah penghematan tagihan mereka?",
+  "answer_key": "B",
+  "hints": [
+    "Seluruh penghematan 5 m³ berada di lapisan tertinggi (di atas 20 m³).",
+    "Prinsip kunci: Perubahan marginal volume di lapisan atas menghemat sesuai tarif lapisan tersebut."
+  ],
+  "explanation": {
+    "concept": "Perubahan marginal volume di lapisan atas menghemat sesuai tarif lapisan tersebut.",
+    "steps": [
+      "$5\\text{ m}^3 \\times \\text{Rp}8.000/\\text{m}^3 = \\text{Rp}40.000$ (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Salah memakai tarif Rp5.000/m³.",
+      "C": "Salah hitung.",
+      "D": "Salah memakai tarif Rp3.000/m³.",
+      "E": "Salah menambah biaya admin lagi."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Rp25.000"
+    },
+    {
+      "id": "B",
+      "text": "Rp40.000"
+    },
+    {
+      "id": "C",
+      "text": "Rp35.000"
+    },
+    {
+      "id": "D",
+      "text": "Rp15.000"
+    },
+    {
+      "id": "E",
+      "text": "Rp45.000"
+    }
+  ]
+}

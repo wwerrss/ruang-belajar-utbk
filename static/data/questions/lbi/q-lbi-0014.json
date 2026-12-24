@@ -1,0 +1,108 @@
+{
+  "id": "q-lbi-0014",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 4,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "(1) Padang lamun di perairan pesisir dangkal sering luput dari perhatian dibandingkan hutan bakau atau terumbu karang, padahal ekosistem ini menyimpan cadangan karbon biru dalam sedimen dasar laut selama ratusan tahun. (2) Menurut kajian ekologi pesisir Nusantara tahun 2025, satu hektare padang lamun sehat mampu mengikat karbon organik di sedimen dengan laju tinggi sekaligus meredam energi gelombang sebelum menghantam pantai. (3) Sayangnya, pembangunan dermaga tanpa analisis arus serta sedimentasi dari limbah daratan membuat tutupan lamun di sejumlah teluk menyusut drastis dalam satu dekade terakhir.\n\n(4) Program rehabilitasi di tiga teluk percontohan mulai menunjukkan pemulihan bertahap setelah masyarakat pesisir menanam ulang tunas lamun bersama pembatasan jangkar kapal wisata. (5) Namun, pemulihan tutupan lamun tidak otomatis mengembalikan seluruh keanekaragaman biota dalam waktu singkat, karena ikan karang dan penyu hijau membutuhkan struktur akar serta kerapatan tajuk yang stabil. (6) Oleh sebab itu, pemerintah daerah sebaiknya menggabungkan perlindungan wilayah yang masih utuh dengan pengendalian limbah dari hulu, alih-alih semata-mata mengandalkan penanaman ulang.",
+    "table": {
+      "headers": [
+        "Lokasi Teluk",
+        "Luas Lamun 2021 (ha)",
+        "Luas Lamun 2025 (ha)",
+        "Laju Serap Karbon (ton C/ha/thn)",
+        "Status Perlindungan"
+      ],
+      "rows": [
+        [
+          "Teluk Biru",
+          "120",
+          "144",
+          "1,8",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Damar",
+          "200",
+          "170",
+          "1,5",
+          "Penanaman ulang saja"
+        ],
+        [
+          "Teluk Rimbun",
+          "80",
+          "92",
+          "2,0",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Senja",
+          "150",
+          "120",
+          "1,2",
+          "Tanpa intervensi"
+        ]
+      ]
+    }
+  },
+  "prompt": "Kalimat manakah dalam teks yang bersifat **opini/anjuran** penulis?",
+  "answer_key": "B",
+  "hints": [
+    "Cari kata penanda rekomendasi seperti 'sebaiknya', 'harus', atau 'seharusnya'.",
+    "Periksa kalimat terakhir pada paragraf kedua."
+  ],
+  "explanation": {
+    "concept": "Opini/anjuran memuat penilaian atau saran normatif ('sebaiknya'), berbeda dari laporan fakta atau data kajian.",
+    "steps": [
+      "Kalimat (6) memuat frasa 'pemerintah daerah sebaiknya menggabungkan...', yang merupakan saran normatif penulis (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Kalimat (3) memaparkan penyebab penyusutan lamun sebagai fakta permasalahan.",
+      "C": "Kalimat (4) melaporkan kegiatan rehabilitasi yang telah dilakukan.",
+      "D": "Kalimat (1) dan (4) menyajikan fakta ekosistem dan pelaksanaan program.",
+      "E": "Kalimat (2) merujuk pada laporan temuan kajian ekologi."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Kalimat (3)"
+    },
+    {
+      "id": "B",
+      "text": "Kalimat (6)"
+    },
+    {
+      "id": "C",
+      "text": "Kalimat (4)"
+    },
+    {
+      "id": "D",
+      "text": "Kalimat (1) dan (4)"
+    },
+    {
+      "id": "E",
+      "text": "Kalimat (2)"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "q-pu-0031",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 21,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Toko A memberikan diskon bertingkat **10% lalu 10%**, sedangkan Toko B memberikan diskon tunggal **20%** untuk harga awal tas yang sama."
+  },
+  "prompt": "Pernyataan yang benar adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Uji harga awal Rp100.000: Toko A menjadi $0,9 \\times 0,9 \\times 100.000$.",
+    "Prinsip kunci: Diskon bertingkat $d_1$ lalu $d_2$ menghasilkan faktor bayar $(1-d_1)(1-d_2)$, lebih besar dari $1-(d_1+d_2)$."
+  ],
+  "explanation": {
+    "concept": "Diskon bertingkat $d_1$ lalu $d_2$ menghasilkan faktor bayar $(1-d_1)(1-d_2)$, lebih besar dari $1-(d_1+d_2)$.",
+    "steps": [
+      "Toko A: $0,9 \\times 0,9 = 0,81$ (diskon efektif 19%).",
+      "Toko B: $0,80$ (diskon 20%).",
+      "Toko B lebih murah 1% dari harga awal (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Diskon efektif Toko A adalah 19%, bukan 21%.",
+      "C": "Diskon bertingkat tidak sama dengan jumlah langsung.",
+      "D": "80% adalah harga akhir Toko B.",
+      "E": "Terbalik; 0,80 lebih murah daripada 0,81."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Harga akhir di Toko B lebih murah 1% dari harga awal dibandingkan Toko A."
+    },
+    {
+      "id": "B",
+      "text": "Total diskon di Toko A sebesar 21%."
+    },
+    {
+      "id": "C",
+      "text": "Harga akhir di Toko A dan Toko B sama persis."
+    },
+    {
+      "id": "D",
+      "text": "Harga akhir di Toko A sebesar 80% dari harga awal."
+    },
+    {
+      "id": "E",
+      "text": "Harga akhir di Toko A lebih murah 1% dari harga awal dibandingkan Toko B."
+    }
+  ]
+}

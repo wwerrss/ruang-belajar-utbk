@@ -1,0 +1,68 @@
+{
+  "id": "q-pbm-0005",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-kalimat-efektif",
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Hujan terjadi melalui rangkaian siklus hidrologi yang dimulai dari penguapan air permukaan akibat panas matahari (evaporasi). Uap air yang naik ke atmosfer mengalami pendinginan dan berubah menjadi titik-titik embun (kondensasi) hingga berkumpul membentuk awan. Ketika butiran air di awan cukup berat, air turun kembali ke permukaan bumi sebagai hujan (presipitasi)."
+  },
+  "prompt": "Judul yang PALING TEPAT dan sesuai kaidah penulisan judul untuk bacaan tersebut adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Proses Terjadinya Hujan dalam Siklus Hidrologi"
+    },
+    {
+      "id": "B",
+      "text": "Manfaat Air Hujan Bagi Pertanian Desa"
+    },
+    {
+      "id": "C",
+      "text": "Proses terjadinya hujan dalam siklus hidrologi"
+    },
+    {
+      "id": "D",
+      "text": "Bahaya Banjir di Musim Penghujan"
+    },
+    {
+      "id": "E",
+      "text": "Pengertian Evaporasi dan Kondensasi"
+    }
+  ],
+  "answer_key": "A",
+  "hints": [
+    "Judul yang baik harus mewakili keseluruhan isi paragraf (bukan hanya satu istilah) dan mengikuti kaidah kapitalisasi judul EYD V.",
+    "Dalam kaidah judul, kata tugas seperti 'dalam', 'di', 'ke', 'dari' ditulis dengan huruf kecil kecuali di awal judul."
+  ],
+  "explanation": {
+    "concept": "Pemilihan judul yang mencerminkan topik utuh bacaan sekaligus tepat secara kaidah kapitalisasi EYD V.",
+    "steps": [
+      "Isi teks menjelaskan seluruh tahapan terbentuknya hujan (evaporasi, kondensasi, presipitasi) dalam siklus hidrologi.",
+      "Opsi A merangkum seluruh isi dan menerapkan huruf kapital judul dengan benar ('dalam' huruf kecil)."
+    ],
+    "option_feedback": {
+      "B": "Teks tidak membahas manfaat hujan bagi pertanian.",
+      "C": "Isinya benar, tetapi kapitalisasi judul tidak sesuai EYD V.",
+      "D": "Teks tidak membahas banjir.",
+      "E": "Terlalu sempit karena mengabaikan presipitasi dan keseluruhan siklus hujan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

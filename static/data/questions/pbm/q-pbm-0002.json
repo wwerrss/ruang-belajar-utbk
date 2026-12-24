@@ -1,0 +1,68 @@
+{
+  "id": "q-pbm-0002",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Pilihlah kalimat yang menerapkan ejaan dan tanda baca sesuai EYD V."
+  },
+  "prompt": "Manakah penulisan kalimat yang paling tepat?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Karena cuaca mendung acara diskusi dipindahkan kedalam aula."
+    },
+    {
+      "id": "B",
+      "text": "Karena cuaca mendung, acara diskusi di pindahkan ke dalam aula."
+    },
+    {
+      "id": "C",
+      "text": "Karena cuaca mendung, acara diskusi dipindahkan ke dalam aula."
+    },
+    {
+      "id": "D",
+      "text": "Karena cuaca mendung, acara diskusi dipindahkan kedalam aula."
+    },
+    {
+      "id": "E",
+      "text": "Karena cuaca mendung; acara diskusi dipindahkan ke dalam aula."
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Periksa tiga hal: tanda koma setelah anak kalimat di awal, penulisan awalan 'di-' pada kata kerja pasif, dan penulisan kata depan 'ke'.",
+    "'Dipindahkan' memakai awalan (digabung), sedangkan 'ke dalam' menunjukkan arah/tempat (dipisah)."
+  ],
+  "explanation": {
+    "concept": "Penerapan EYD V untuk tanda koma anak kalimat, prefiks 'di-', dan preposisi 'ke'.",
+    "steps": [
+      "Anak kalimat 'Karena cuaca mendung' mendahului induk kalimat, sehingga wajib diikuti tanda koma (,).",
+      "'Dipindahkan' adalah verba pasif berawalan di-, jadi ditulis serangkai.",
+      "'Ke dalam' adalah kata depan penunjuk arah/tempat, jadi ditulis terpisah."
+    ],
+    "option_feedback": {
+      "A": "Kurang tanda koma setelah anak kalimat dan 'kedalam' salah gabung.",
+      "B": "'Di pindahkan' salah pisah karena 'di-' di sini adalah awalan verba pasif.",
+      "D": "'Kedalam' seharusnya ditulis terpisah 'ke dalam'.",
+      "E": "Tanda titik koma (;) tidak dipakai untuk memisahkan anak kalimat dan induk kalimat."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

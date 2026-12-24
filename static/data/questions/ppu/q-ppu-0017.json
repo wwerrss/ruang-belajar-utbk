@@ -1,0 +1,69 @@
+{
+  "id": "q-ppu-0017",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 7,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pengarsipan lisan merupakan tradisi penting dalam menjaga ingatan kolektif masyarakat pesisir. (2) Penutur lanjut usia mewariskan kisah pelayaran, cara membaca arah angin, serta pantangan laut melalui syair dan perbincangan santai pada malam hari. (3) Sayangnya, perubahan gaya hidup modern membuat minat generasi muda terhadap cerita lisan perlahan **memudar**. (4) Sejumlah peneliti muda kini merekam penuturan tersebut ke dalam format audio digital agar tidak punah ditelan zaman. (5) Langkah dokumentasi itu diharapkan mampu menjembatani jurang komunikasi antargenerasi."
+  },
+  "prompt": "Ungkapan **menjembatani jurang komunikasi** pada kalimat (5) bermakna ....",
+  "answer_key": "B",
+  "hints": [
+    "*jurang komunikasi* = kesenjangan pemahaman; *menjembatani* = menghubungkan.",
+    "Prinsip kunci: Metafora dalam teks akademik diartikan secara idiomatik sesuai tema paragraf."
+  ],
+  "explanation": {
+    "concept": "Metafora dalam teks akademik diartikan secara idiomatik sesuai tema paragraf.",
+    "steps": [
+      "Dokumentasi audio menghubungkan tradisi tua dengan generasi muda yang kini terpisah kesenjangan minat (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Terlalu harfiah.",
+      "C": "Justru berusaha melestarikan tradisi lisan.",
+      "D": "Tidak menyebut penghapusan bahasa daerah.",
+      "E": "Berkebalikan dengan maksud 'menjembatani'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "membangun jalan penghubung fisik di antara dua desa pesisir"
+    },
+    {
+      "id": "B",
+      "text": "menghubungkan kembali kesenjangan pemahaman antara generasi tua dan muda"
+    },
+    {
+      "id": "C",
+      "text": "menghentikan tradisi syair agar generasi muda fokus teknologi"
+    },
+    {
+      "id": "D",
+      "text": "menghapus seluruh perbedaan bahasa daerah di pesisir"
+    },
+    {
+      "id": "E",
+      "text": "memisahkan peneliti muda dari penutur lanjut usia"
+    }
+  ]
+}

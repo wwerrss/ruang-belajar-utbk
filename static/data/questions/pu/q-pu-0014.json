@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0014",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 4,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Pernyataan: *\"Tidak benar bahwa semua buku di rak B berbahasa Indonesia.\"*"
+  },
+  "prompt": "Pernyataan yang **setara** dengan kalimat tersebut adalah ....",
+  "answer_key": "D",
+  "hints": [
+    "Negasi kuantor universal 'semua X bersifat Y' adalah kuantor eksistensial 'ada/sebagian X yang tidak bersifat Y'.",
+    "Prinsip kunci: Hukum negasi kuantor: $\\neg(\\forall x, P(x)) \\equiv \\exists x, \\neg P(x)$."
+  ],
+  "explanation": {
+    "concept": "Hukum negasi kuantor: $\\neg(\\forall x, P(x)) \\equiv \\exists x, \\neg P(x)$.",
+    "steps": [
+      "Membantah 'semua buku berbahasa Indonesia' cukup dengan minimal satu (ada) buku di rak B yang tidak berbahasa Indonesia (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Terlalu ekstrem; masih mungkin ada yang berbahasa Indonesia.",
+      "B": "Membahas rak A yang tidak disebut.",
+      "C": "Jumlah pasti satu buku tidak dijamin.",
+      "E": "Berbahasa selain Indonesia tidak berarti semuanya berbahasa asing."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Tidak ada buku di rak B yang berbahasa Indonesia."
+    },
+    {
+      "id": "B",
+      "text": "Sebagian buku di rak A berbahasa Indonesia."
+    },
+    {
+      "id": "C",
+      "text": "Hanya satu buku di rak B yang berbahasa Indonesia."
+    },
+    {
+      "id": "D",
+      "text": "Ada buku di rak B yang tidak berbahasa Indonesia."
+    },
+    {
+      "id": "E",
+      "text": "Semua buku di rak B berbahasa asing."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q-pu-0008",
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "isian_singkat",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan barisan bilangan berikut: 3, 6, 8, 16, 18, 36, ..."
+  },
+  "prompt": "Tuliskan satu bilangan berikutnya yang tepat untuk melengkapi pola barisan tersebut!",
+  "answer_key": "38",
+  "acceptable_answers": [
+    "38"
+  ],
+  "input_placeholder": "Ketik angka bulat, mis. 40",
+  "hints": [
+    "Amati hubungan antara suku ke-1 ke suku ke-2 (3 → 6), lalu suku ke-2 ke suku ke-3 (6 → 8).",
+    "Pola operasi bergantian dua langkah: dikali 2, lalu ditambah 2."
+  ],
+  "explanation": {
+    "concept": "Pola barisan bilangan dengan dua operasi bergantian (×2, +2).",
+    "steps": [
+      "3 × 2 = 6",
+      "6 + 2 = 8",
+      "8 × 2 = 16",
+      "16 + 2 = 18",
+      "18 × 2 = 36",
+      "Langkah berikutnya adalah +2 ⇒ 36 + 2 = 38."
+    ],
+    "option_feedback": {}
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

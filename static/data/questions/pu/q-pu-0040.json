@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0040",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 30,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Rata-rata 5 nilai kuis Sari adalah **78**. Setelah mengikuti kuis keenam, ia meraih nilai **96**."
+  },
+  "prompt": "Rata-rata nilai kuis Sari yang baru adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Total 5 kuis = $5 \\times 78 = 390$.",
+    "Tambahkan 96 lalu bagi 6."
+  ],
+  "explanation": {
+    "concept": "Rata-rata baru = $\\frac{\\text{total awal} + \\text{nilai baru}}{n+1}$.",
+    "steps": [
+      "Total 6 kuis = $390 + 96 = 486$.",
+      "Rata-rata = $486 \\div 6 = 81$ (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Kurang tepat ($474/6$).",
+      "B": "Kurang tepat ($480/6$).",
+      "D": "Salah bagi ($492/6$).",
+      "E": "Mengambil rata-rata $(78+96)/2 = 87$ (mengabaikan bobot 5 nilai awal)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "79"
+    },
+    {
+      "id": "B",
+      "text": "80"
+    },
+    {
+      "id": "C",
+      "text": "81"
+    },
+    {
+      "id": "D",
+      "text": "82"
+    },
+    {
+      "id": "E",
+      "text": "87"
+    }
+  ]
+}

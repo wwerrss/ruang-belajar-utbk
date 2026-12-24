@@ -1,0 +1,67 @@
+{
+  "id": "q-lbe-0007",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Community seed banks preserve local crop varieties that commercial seed catalogs often overlook. Farmers borrow seeds at the start of the planting season and return a slightly larger amount after harvest. Because local varieties have adapted to regional soil and rainfall patterns over decades, they often withstand sudden dry spells better than uniform hybrid seeds, though their peak yield under ideal irrigation may be slightly lower."
+  },
+  "prompt": "Based strictly on the passage, decide whether each statement is TRUE or FALSE!",
+  "columns": [
+    "True",
+    "False"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Borrowers at community seed banks return seeds after completing their harvest."
+    },
+    {
+      "id": "S2",
+      "text": "Local crop varieties always produce higher maximum yields than hybrid seeds under every condition."
+    },
+    {
+      "id": "S3",
+      "text": "Commercial seed catalogs tend to ignore many locally adapted crop varieties."
+    }
+  ],
+  "answer_key": {
+    "S1": "True",
+    "S2": "False",
+    "S3": "True"
+  },
+  "hints": [
+    "Check sentence 2 for S1 and sentence 1 for S3.",
+    "Look closely at the end of sentence 3 ('though their peak yield under ideal irrigation may be slightly lower') for S2."
+  ],
+  "explanation": {
+    "concept": "Evaluating specific factual claims and hedging qualifiers in an English passage.",
+    "steps": [
+      "S1 True: Farmers borrow seeds before planting and 'return a slightly larger amount after harvest'.",
+      "S2 False: The passage states local varieties' peak yield under ideal irrigation 'may be slightly lower' than hybrids.",
+      "S3 True: Sentence 1 states commercial catalogs 'often overlook' local crop varieties."
+    ],
+    "statement_feedback": {
+      "S1": "True: explicitly stated in sentence 2.",
+      "S2": "False: contradicts the caveat at the end of the final sentence.",
+      "S3": "True: 'often overlook' matches 'tend to ignore'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0015",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 5,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui matriks $A = \\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}$."
+  },
+  "prompt": "Nilai determinan dari matriks $2A$ adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Untuk matriks ordo $2 \\times 2$, $\\det(kA) = k^2 \\det(A)$.",
+    "Atau kalikan seluruh elemen $A$ dengan 2 terlebih dahulu."
+  ],
+  "explanation": {
+    "concept": "Sifat determinan perkalian skalar: untuk matriks $n \\times n$, $\\det(kA) = k^n \\det(A)$.",
+    "steps": [
+      "$\\det(A) = (3)(4) - (2)(1) = 10$.",
+      "$\\det(2A) = 2^2 \\times 10 = 4 \\times 10 = 40$ (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Keliru memakai $2^3 \\det(A)$ (untuk matriks $3 \\times 3$).",
+      "B": "Keliru menjumlahkan elemen.",
+      "D": "Ini nilai $\\det(A)$ saja.",
+      "E": "Keliru memakai $2 \\det(A)$ bukan $2^2 \\det(A)$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "80"
+    },
+    {
+      "id": "B",
+      "text": "30"
+    },
+    {
+      "id": "C",
+      "text": "40"
+    },
+    {
+      "id": "D",
+      "text": "10"
+    },
+    {
+      "id": "E",
+      "text": "20"
+    }
+  ]
+}

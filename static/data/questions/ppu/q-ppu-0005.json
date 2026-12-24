@@ -1,0 +1,67 @@
+{
+  "id": "q-ppu-0005",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pemanfaatan kompos organik membantu memperbaiki struktur tanah pertanian dalam jangka panjang. (2) Misalnya, sisa daun kering, sekam padi, dan limbah sayur rumah tangga dapat diolah menjadi pupuk bernutrisi tinggi. (3) Selain ramah lingkungan, biaya produksi petani pun dapat ditekan."
+  },
+  "prompt": "Hubungan kalimat (2) terhadap kalimat (1) adalah hubungan...",
+  "options": [
+    {
+      "id": "A",
+      "text": "pertentangan"
+    },
+    {
+      "id": "B",
+      "text": "sebab-akibat"
+    },
+    {
+      "id": "C",
+      "text": "perincian/contoh"
+    },
+    {
+      "id": "D",
+      "text": "simpulan"
+    },
+    {
+      "id": "E",
+      "text": "syarat"
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Perhatikan kata penanda di awal kalimat (2): 'Misalnya,...'.",
+    "Kalimat (2) menyebutkan jenis-jenis bahan kompos organik yang sebelumnya disebut secara umum pada kalimat (1)."
+  ],
+  "explanation": {
+    "concept": "Relasi antarkalimat: penanda 'misalnya' menunjukkan hubungan perincian atau pemberian contoh.",
+    "steps": [
+      "Kalimat (1) memperkenalkan konsep umum 'kompos organik'.",
+      "Kalimat (2) merinci contoh konkret bahan kompos tersebut dengan penanda 'Misalnya,'."
+    ],
+    "option_feedback": {
+      "A": "Tidak ada gagasan yang berlawanan antara kalimat (1) dan (2).",
+      "B": "Kalimat (2) bukan akibat dari kalimat (1), melainkan contoh bahannya.",
+      "D": "Simpulan biasanya meringkas keseluruhan gagasan di akhir.",
+      "E": "Tidak ada kata penanda syarat seperti 'jika' atau 'apabila'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

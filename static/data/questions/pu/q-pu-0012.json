@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0012",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 2,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Negasi (ingkaran) yang secara logika setara dengan pernyataan: *\"Jika siswa lolos seleksi berkas, maka ia mengikuti wawancara atau ujian tertulis.\"*"
+  },
+  "prompt": "Pernyataan ingkaran yang tepat adalah ....",
+  "answer_key": "B",
+  "hints": [
+    "Ingat $\\neg(P \\to (Q \\lor R)) \\equiv P \\land \\neg(Q \\lor R)$.",
+    "Terapkan hukum De Morgan pada $\\neg(Q \\lor R)$."
+  ],
+  "explanation": {
+    "concept": "Negasi implikasi $P \\to S$ adalah $P \\land \\neg S$; dengan De Morgan, $\\neg(Q \\lor R) \\equiv \\neg Q \\land \\neg R$.",
+    "steps": [
+      "P = lolos berkas; Q = wawancara; R = ujian tertulis.",
+      "Negasi: $P \\land (\\neg Q \\land \\neg R)$ → lolos seleksi berkas, tetapi tidak mengikuti wawancara DAN tidak mengikuti ujian tertulis (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Tidak memuat syarat bahwa siswa lolos seleksi berkas ($P$).",
+      "C": "Bukan negasi dari implikasi.",
+      "D": "Ini invers yang tidak ekuivalen dengan negasi.",
+      "E": "Justru konsisten dengan implikasi awal."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Siswa tidak mengikuti wawancara atau tidak mengikuti ujian tertulis."
+    },
+    {
+      "id": "B",
+      "text": "Siswa lolos seleksi berkas, tetapi ia tidak mengikuti wawancara dan tidak mengikuti ujian tertulis."
+    },
+    {
+      "id": "C",
+      "text": "Siswa tidak lolos seleksi berkas atau ia tidak mengikuti wawancara."
+    },
+    {
+      "id": "D",
+      "text": "Jika siswa tidak lolos seleksi berkas, ia tidak mengikuti wawancara."
+    },
+    {
+      "id": "E",
+      "text": "Siswa lolos seleksi berkas dan ia mengikuti wawancara."
+    }
+  ]
+}

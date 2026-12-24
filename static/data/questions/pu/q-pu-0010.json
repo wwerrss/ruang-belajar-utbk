@@ -1,0 +1,94 @@
+{
+  "id": "q-pu-0010",
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "lanjut",
+  "sub_type": "multi_pilih",
+  "stimulus": {
+    "type": "table",
+    "content": "Tabel berikut mencatat hasil panen gabah (dalam ton) dari tiga kelompok tani selama tahun 2024 dan 2025.",
+    "table": {
+      "headers": [
+        "Kelompok Tani",
+        "Panen 2024 (ton)",
+        "Panen 2025 (ton)"
+      ],
+      "rows": [
+        [
+          "Makmur",
+          "40",
+          "50"
+        ],
+        [
+          "Sejahtera",
+          "60",
+          "72"
+        ],
+        [
+          "Subur",
+          "50",
+          "55"
+        ]
+      ]
+    }
+  },
+  "prompt": "Pilih SEMUA pernyataan yang BENAR berdasarkan data tabel tersebut! (Jawaban benar lebih dari satu)",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kelompok Makmur mencatat persentase kenaikan panen tertinggi dibandingkan dua kelompok lain."
+    },
+    {
+      "id": "B",
+      "text": "Pertambahan jumlah panen (dalam ton) Kelompok Sejahtera sama dengan Kelompok Makmur."
+    },
+    {
+      "id": "C",
+      "text": "Total panen ketiga kelompok pada tahun 2025 meningkat sebesar 18% dibandingkan total tahun 2024."
+    },
+    {
+      "id": "D",
+      "text": "Kelompok Subur mengalami kenaikan panen sebesar 10% pada tahun 2025."
+    }
+  ],
+  "answer_key": [
+    "A",
+    "C",
+    "D"
+  ],
+  "hints": [
+    "Hitung persentase kenaikan masing-masing kelompok: (selisih / panen 2024) × 100%.",
+    "Cek juga total panen 2024 (40+60+50 = 150) dan total panen 2025 (50+72+55 = 177)."
+  ],
+  "explanation": {
+    "concept": "Penalaran kuantitatif: membandingkan pertambahan absolut dan pertumbuhan persentase pada tabel.",
+    "steps": [
+      "Makmur: naik 10 ton = 10/40 = 25%. Sejahtera: naik 12 ton = 12/60 = 20%. Subur: naik 5 ton = 5/50 = 10%.",
+      "Jadi A benar (25% tertinggi) dan D benar (10%).",
+      "B salah karena Sejahtera bertambah 12 ton sedangkan Makmur bertambah 10 ton.",
+      "Total 2024 = 150 ton; Total 2025 = 177 ton. Kenaikan total = (27/150) × 100% = 18% ⇒ C benar."
+    ],
+    "option_feedback": {
+      "A": "Benar: 25% lebih tinggi daripada 20% dan 10%.",
+      "B": "Salah: 12 ton tidak sama dengan 10 ton.",
+      "C": "Benar: (177 − 150) / 150 = 27 / 150 = 18%.",
+      "D": "Benar: (55 − 50) / 50 = 10%."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

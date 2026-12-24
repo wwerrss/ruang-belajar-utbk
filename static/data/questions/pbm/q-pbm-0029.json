@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0029",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 19,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Gerakan sekolah bebas plastik sekali pakai mulai diterapkan secara bertahap di sejumlah SMA di Kota Senja. (2) Para siswa dianjurkan membawa botol minum sendiri dan menggunakan wadah makan guna ulang saat membeli jajanan di kantin. (3) [...] upaya tersebut menekan volume sampah harian sekolah hingga hampir setengahnya dalam satu semester. (4) Kantin sekolah turut menyediakan stasiun isi ulang air minum gratis yang dapat dipakai setiap jam istirahat. (5) Kebiasaan kecil yang dilakukan secara konsisten di lingkungan belajar diyakini membentuk kesadaran ekologis jangka panjang."
+  },
+  "prompt": "Apabila penulis ingin menambahkan kalimat penjelas baru mengenai **alasan teknis** mengapa siswa bersedia menggunakan wadah guna ulang, kalimat paling padu diletakkan setelah kalimat ....",
+  "answer_key": "E",
+  "hints": [
+    "Cari kalimat yang pertama kali menyebutkan tindakan siswa menggunakan botol dan wadah guna ulang.",
+    "Prinsip kunci: Kalimat penjelas harus langsung menempel pada gagasan yang dijelaskan agar alur koherensi paragraf terjaga."
+  ],
+  "explanation": {
+    "concept": "Kalimat penjelas harus langsung menempel pada gagasan yang dijelaskan agar alur koherensi paragraf terjaga.",
+    "steps": [
+      "Kalimat (2) memperkenalkan anjuran membawa botol dan wadah guna ulang → paling logis disusul alasan teknis kesediaan siswa sebelum masuk ke dampaknya di kalimat (3) (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Kalimat (1) baru mengenalkan gerakan secara umum.",
+      "B": "Kalimat (4) sudah membahas fasilitas air minum gratis.",
+      "C": "Kalimat (5) merupakan simpulan jangka panjang paragraf.",
+      "D": "Belum ada konteks gerakan sekolah."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "kalimat (1)"
+    },
+    {
+      "id": "B",
+      "text": "kalimat (4)"
+    },
+    {
+      "id": "C",
+      "text": "kalimat (5)"
+    },
+    {
+      "id": "D",
+      "text": "sebelum kalimat (1)"
+    },
+    {
+      "id": "E",
+      "text": "kalimat (2)"
+    }
+  ]
+}

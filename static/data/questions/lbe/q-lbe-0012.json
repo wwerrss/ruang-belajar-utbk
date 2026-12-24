@@ -1,0 +1,69 @@
+{
+  "id": "q-lbe-0012",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 2,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Modern cities rarely pause to measure noise the way they measure air quality, yet persistent traffic hum subtly shapes cardiovascular health, sleep continuity, and classroom concentration. (2) Acoustic ecology researchers argue that soundscapes deserve deliberate architectural planning rather than being treated as an unavoidable byproduct of growth. (3) Simple interventions—such as porous asphalt that dampens tire resonance, staggered courtyard facades, and dense evergreen hedges—have lowered perceived street noise by 4 to 7 decibels in pilot districts.\n\n(4) Critics contend that retrofitting older avenues is costly and cannot rival the scale of electrifying entire transit fleets. (5) Advocates reply that noise-mitigating design complements cleaner vehicles because tire-on-road friction, not engine roar, dominates acoustic output once cars exceed roughly 40 km/h. (6) Treating silence as shared civic infrastructure, therefore, requires pairing vehicle upgrades with smarter street geometry."
+  },
+  "prompt": "The word **dampens** in sentence (3) is closest in meaning to ....",
+  "answer_key": "B",
+  "hints": [
+    "Konteks: *porous asphalt that dampens tire resonance ... lowered perceived street noise by 4 to 7 decibels*.",
+    "Prinsip kunci: Vocabulary-in-context memanfaatkan petunjuk hasil yang disebutkan tepat sesudah kata target."
+  ],
+  "explanation": {
+    "concept": "Vocabulary-in-context memanfaatkan petunjuk hasil yang disebutkan tepat sesudah kata target.",
+    "steps": [
+      "Aspal berpori menurunkan kebisingan 4–7 dB, sehingga *dampens* bermakna meredam/mengurangi (*reduces*, Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Antonim (memperkuat).",
+      "C": "Bukan arti utama di konteks akustik ini.",
+      "D": "Tidak terkait perekaman.",
+      "E": "Tidak sesuai fungsi aspal."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "amplifies"
+    },
+    {
+      "id": "B",
+      "text": "reduces"
+    },
+    {
+      "id": "C",
+      "text": "wets"
+    },
+    {
+      "id": "D",
+      "text": "records"
+    },
+    {
+      "id": "E",
+      "text": "ignores"
+    }
+  ]
+}

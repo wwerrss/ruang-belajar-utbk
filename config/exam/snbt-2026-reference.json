@@ -1,0 +1,122 @@
+{
+  "id": "snbt-2026-reference",
+  "year": 2026,
+  "status": "reference",
+  "label": "Struktur referensi UTBK-SNBT 2026",
+  "disclaimer": "Mengacu pada struktur resmi UTBK-SNBT 2026 yang diperiksa per 13 Desember 2026. Jangan mengklaim sebagai format 2027 sebelum SNPMB menerbitkan ketentuan resmi.",
+  "source": {
+    "title": "Framework & Informasi Umum UTBK-SNBT 2026 (SNPMB)",
+    "url": "https://snpmb.id/fr/",
+    "secondary_url": "https://snpmb.id/utbk-snbt/informasi-umum",
+    "verified_at": "2026-12-13"
+  },
+  "duration_seconds": 11700,
+  "duration_minutes": 195,
+  "official_total_questions": 160,
+  "question_formats": [
+    { "id": "single_choice", "label": "Pilihan Ganda (A–E)" },
+    { "id": "complex_table", "label": "Pilihan Majemuk Kompleks (Tabel Benar/Salah)" },
+    { "id": "multi_select", "label": "Pilihan Ganda Kompleks (Multi-Pilih)" },
+    { "id": "short_answer", "label": "Isian Singkat (Angka/Nilai Pasti)" }
+  ],
+  "sections": [
+    {
+      "id": "tps",
+      "title": "Tes Potensi Skolastik (TPS)",
+      "short_title": "TPS",
+      "official_question_count": 90,
+      "official_duration_minutes": 85,
+      "description": "Mengukur kemampuan berpikir logis, nalar dasar, pemahaman bahasa, dan pemecahan masalah kuantitatif.",
+      "subtests": [
+        {
+          "id": "pu",
+          "code": "PU",
+          "title": "Penalaran Umum",
+          "order": 1,
+          "official_question_count": 30,
+          "official_duration_minutes": 30,
+          "official_pace_seconds": 60,
+          "official_parts": "Penalaran Induktif (10), Deduktif (10), Kuantitatif (10)",
+          "focus": "Penalaran induktif, deduktif, analitik, evaluasi argumen, dan penalaran kuantitatif dasar.",
+          "description": "Melatih kemampuan menarik kesimpulan yang sah dari premis, mengurutkan syarat analitik, mengenali pola data, serta menilai kekuatan argumen."
+        },
+        {
+          "id": "ppu",
+          "code": "PPU",
+          "title": "Pengetahuan dan Pemahaman Umum",
+          "order": 2,
+          "official_question_count": 20,
+          "official_duration_minutes": 15,
+          "official_pace_seconds": 45,
+          "focus": "Makna kata/frasa kontekstual, pembentukan kata/frasa, kalimat inti, dan hubungan antargagasan.",
+          "description": "Melatih ketepatan memahami makna kontekstual, pola frasa/imbuhan, hubungan logis antarbagian teks, serta koherensi paragraf."
+        },
+        {
+          "id": "pbm",
+          "code": "PBM",
+          "title": "Pemahaman Bacaan dan Menulis",
+          "order": 3,
+          "official_question_count": 20,
+          "official_duration_minutes": 25,
+          "official_pace_seconds": 75,
+          "focus": "Kalimat efektif (S-P-O-K-Pel), EYD V, tanda baca, konjungsi, kepaduan paragraf, dan penentuan judul.",
+          "description": "Melatih pemahaman isi bacaan secara cermat sekaligus penerapan kaidah EYD V, tanda baca, kepaduan paragraf, dan kalimat efektif."
+        },
+        {
+          "id": "pk",
+          "code": "PK",
+          "title": "Pengetahuan Kuantitatif",
+          "order": 4,
+          "official_question_count": 20,
+          "official_duration_minutes": 20,
+          "official_pace_seconds": 60,
+          "focus": "Aljabar, bilangan, geometri datar, statistika/peluang, kecukupan data (1)(2), dan perbandingan P vs Q.",
+          "description": "Melatih penguasaan konsep inti matematika sekolah menengah untuk menyelesaikan persoalan numerik, perbandingan kuantitatif, dan kecukupan data."
+        }
+      ]
+    },
+    {
+      "id": "literasi",
+      "title": "Tes Literasi",
+      "short_title": "Literasi",
+      "official_question_count": 70,
+      "official_duration_minutes": 110,
+      "description": "Mengukur kemampuan mengolah informasi, mengevaluasi bacaan, dan menerapkan konsep pada konteks nyata.",
+      "subtests": [
+        {
+          "id": "lbi",
+          "code": "LBI",
+          "title": "Literasi dalam Bahasa Indonesia",
+          "order": 5,
+          "official_question_count": 30,
+          "official_duration_minutes": 42.5,
+          "official_pace_seconds": 85,
+          "focus": "Evaluasi bukti teks informasi & sastra, fakta vs opini, pembacaan grafik/data, dan kelemahan argumen.",
+          "description": "Melatih pemahaman mendalam atas teks informasi, sains, sosial, maupun sastra, menilai bukti atau tabel, dan menarik simpulan yang sah."
+        },
+        {
+          "id": "lbe",
+          "code": "LBE",
+          "title": "Literasi dalam Bahasa Inggris",
+          "order": 6,
+          "official_question_count": 20,
+          "official_duration_minutes": 20,
+          "official_pace_seconds": 60,
+          "focus": "Main idea, author's tone/attitude, vocabulary in context, paired passages, dan textual inference.",
+          "description": "Melatih identifikasi gagasan utama, sikap penulis, rujukan makna, perbandingan dua teks, dan inferensi logis pada teks berbahasa Inggris."
+        },
+        {
+          "id": "pm",
+          "code": "PM",
+          "title": "Penalaran Matematika",
+          "order": 7,
+          "official_question_count": 20,
+          "official_duration_minutes": 42.5,
+          "official_pace_seconds": 127,
+          "focus": "Pemodelan masalah nyata (tarif, optimasi, geometri terapan, peluang, laju perubahan, dan interpretasi grafik).",
+          "description": "Melatih pemodelan masalah nyata ke dalam bentuk matematis, membaca grafik/tabel kontekstual, dan mengambil keputusan berbasis data."
+        }
+      ]
+    }
+  ]
+}

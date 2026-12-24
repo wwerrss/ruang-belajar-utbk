@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0023",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 13,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di balik kemudahan panggilan video, penyimpanan awan, dan pencarian cepat, terdapat gedung-gedung pusat data (data center) yang bekerja tanpa henti sepanjang tahun. (2) Sebagian besar listrik yang masuk ke pusat data tidak hanya menggerakkan peladen (server), tetapi juga menyalakan sistem pendingin agar perangkat elektronik tidak mengalami panas berlebih. (3) Indikator efisiensi energi yang lazim digunakan industri adalah PUE (Power Usage Effectiveness), yakni rasio antara total energi yang dikonsumsi fasilitas dan energi yang benar-benar dipakai perangkat komputasi.\n\n(4) Semakin mendekati angka 1,0, semakin kecil energi tambahan yang terbuang untuk pendinginan dan distribusi listrik. (5) Sebuah pusat data berdesain lama mungkin mencatat PUE 1,9, sedangkan fasilitas modern dengan sirkulasi udara dingin terarah dan pendingin berbasis air daur ulang dapat menekan PUE hingga sekitar 1,2. (6) Walakin, efisiensi perangkat keras tidak otomatis menurunkan total jejak karbon apabila konsumsi layanan digital masyarakat terus berlipat ganda dan sumber listrik regional masih didominasi bahan bakar fosil—sebuah paradoks yang dikenal sebagai efek pantulan (rebound effect)."
+  },
+  "prompt": "Apa yang dimaksud penulis dengan **efek pantulan (rebound effect)** pada kalimat (6)?",
+  "answer_key": "E",
+  "hints": [
+    "Baca ulang klausa sebelum tanda pisah pada kalimat (6).",
+    "Hubungkan efisiensi perangkat dengan lonjakan konsumsi serta sumber energi fosil."
+  ],
+  "explanation": {
+    "concept": "Makna istilah teknis kontekstual dijelaskan langsung oleh definisi yang mendampinginya dalam kalimat.",
+    "steps": [
+      "Kalimat (6) menyebut bahwa efisiensi perangkat keras tidak otomatis menurunkan total jejak karbon bila konsumsi digital berlipat ganda dan listrik masih fosil (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Efek cuaca terhadap PUE tidak disebutkan dalam bacaan.",
+      "B": "Teks justru menyebut konsumsi layanan digital terus berlipat ganda.",
+      "C": "Tidak terkait dengan pemantulan sinyal jaringan.",
+      "D": "Tidak ada pembahasan kegagalan pendingin air merusak peladen."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Kenaikan nilai PUE secara tiba-tiba dari 1,2 kembali menjadi 1,9 saat hujan."
+    },
+    {
+      "id": "B",
+      "text": "Penurunan jumlah pengguna layanan digital setelah tarif listrik meningkat."
+    },
+    {
+      "id": "C",
+      "text": "Pemantulan sinyal internet dari satu peladen ke peladen lain secara otomatis."
+    },
+    {
+      "id": "D",
+      "text": "Kerusakan perangkat keras akibat pendingin air daur ulang gagal membuang panas."
+    },
+    {
+      "id": "E",
+      "text": "Kegagalan efisiensi teknologi menurunkan total jejak karbon karena pertumbuhan pemakaian layanan dan listrik fosil tetap tinggi."
+    }
+  ]
+}

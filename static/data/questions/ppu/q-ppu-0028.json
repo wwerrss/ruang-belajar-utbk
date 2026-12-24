@@ -1,0 +1,70 @@
+{
+  "id": "q-ppu-0028",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 18,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-imbuhan-frasa-inti",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di wilayah kepulauan terpencil, jaringan koperasi nelayan berperan sebagai penopang ekonomi keluarga. (2) Koperasi membeli hasil tangkapan anggota dengan harga transparan sehingga nelayan terhindar dari permainan tengkulak yang merugikan. (3) Selain itu, **tiga perahu fiber** bantuan bersama meningkatkan jangkauan tangkap secara aman saat ombak sedang bersahabat. (4) Keuntungan tahunan koperasi disisihkan sebagian untuk dana darurat perbaikan mesin perahu dan beasiswa anak nelayan. (5) Model solidaritas ekonomi semacam ini memperlihatkan bahwa kemandirian masyarakat dapat tumbuh dari kerja kolektif."
+  },
+  "prompt": "Tentukan apakah setiap pernyataan terkait struktur makna teks tersebut **Benar** atau **Salah**.",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Salah",
+    "s3": "Benar"
+  },
+  "hints": [
+    "Pada frasa nomina panjang D–M, inti berada di unsur paling depan (*dana*).",
+    "Prinsip kunci: Penanda kohesi aditif (*Selain itu*), inti frasa D–M, dan fungsi kalimat simpulan."
+  ],
+  "explanation": {
+    "concept": "Penanda kohesi aditif (*Selain itu*), inti frasa D–M, dan fungsi kalimat simpulan.",
+    "steps": [
+      "s1: Benar, menambah manfaat perahu fiber.",
+      "s2: Salah, inti frasa adalah *dana*, bukan *mesin*.",
+      "s3: Benar, merangkum makna kemandirian kolektif."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, kohesi penambahan informasi.",
+      "s2": "Salah, *dana* adalah inti yang diterangkan oleh *darurat perbaikan mesin perahu*.",
+      "s3": "Benar, kalimat penutup bersifat menyimpulkan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Kata *Selain itu,* pada kalimat (3) menandai penambahan manfaat koperasi selain penetapan harga transparan."
+    },
+    {
+      "id": "s2",
+      "text": "Frasa *dana darurat perbaikan mesin perahu* mempunyai inti kata *mesin*."
+    },
+    {
+      "id": "s3",
+      "text": "Kalimat (5) berperan sebagai simpulan umum dari rangkaian manfaat koperasi pada kalimat (1)–(4)."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-lbe-0022",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 12,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "**Text 1**\nPublic libraries are experimenting with algorithmic recommendation feeds to help patrons discover forgotten titles inside vast digital catalogs. Supporters emphasize that automated suggestions lower search fatigue, surface diverse genres beyond bestseller lists, and encourage younger readers to borrow books tailored to their evolving interests. Crucially, librarians still oversee the underlying taxonomy so that public-interest materials remain visible.\n\n**Text 2**\nAlgorithmic curation risks turning civic reading spaces into narrow echo chambers modeled on commercial streaming platforms. Because recommendation models reward prior clicks, readers are repeatedly nudged toward familiar viewpoints rather than encountering challenging works chosen by trained human librarians. A library should widen horizons through serendipitous browsing, not merely optimize engagement metrics."
+  },
+  "prompt": "On which point would **both** authors most likely agree?",
+  "answer_key": "E",
+  "hints": [
+    "Text 1: '*librarians still oversee the underlying taxonomy*'; Text 2: '*challenging works chosen by trained human librarians*'.",
+    "Prinsip kunci: Titik temu (*shared ground*) dalam paired passages selalu memiliki dukungan di kedua teks."
+  ],
+  "explanation": {
+    "concept": "Titik temu (*shared ground*) dalam paired passages selalu memiliki dukungan di kedua teks.",
+    "steps": [
+      "Kedua teks sama-sama mengakui peran penting pustakawan manusia (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Kedua teks menghendaki penemuan lintas genre/perspektif.",
+      "B": "Text 1 menyebut rekomendasi menurunkan search fatigue.",
+      "C": "Keduanya tetap mendukung perpustakaan publik.",
+      "D": "Text 2 secara eksplisit mengkritik metrik streaming komersial."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "paired_passage",
+  "options": [
+    {
+      "id": "A",
+      "text": "Readers should never explore genres outside prior clicks."
+    },
+    {
+      "id": "B",
+      "text": "Search fatigue cannot be reduced by any tool."
+    },
+    {
+      "id": "C",
+      "text": "Algorithms should permanently replace every public library branch."
+    },
+    {
+      "id": "D",
+      "text": "Commercial streaming metrics are the ideal standard for public reading."
+    },
+    {
+      "id": "E",
+      "text": "Trained human librarians still play a valuable role in shaping library discovery."
+    }
+  ]
+}

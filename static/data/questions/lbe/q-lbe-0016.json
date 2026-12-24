@@ -1,0 +1,69 @@
+{
+  "id": "q-lbe-0016",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 6,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "**Online Forum: Are Short Micro-Credentials Replacing Four-Year University Degrees?**\n\n- **Nadia (Data Analyst, 26):** \"When I pivoted from biology into analytics, a six-month portfolio certificate gave me the exact SQL and visualization tools employers tested during interviews. Degrees still matter in regulated professions, but waiting four years to retrain feels unrealistic.\"\n- **Prof. Hendra (Sociologist):** \"Certificates excel at teaching today's software, yet rapid tool turnover makes narrow training fragile. University education trains students to evaluate flawed evidence and adapt when entire job categories shift.\"\n- **Tariq (Hiring Manager):** \"We screen both groups equally on practical case studies. Still, fresh applicants with only short badges sometimes struggle to frame open-ended business problems without close guidance.\"\n- **Maya (High School Counselor):** \"Framing this as an either-or battle misses the point. Combining a broad foundational degree with targeted micro-credentials later offers flexibility without forcing every learner into identical paths.\""
+  },
+  "prompt": "Which participant takes the most **balanced middle-ground** position?",
+  "answer_key": "E",
+  "hints": [
+    "Cari penulis yang menolak cara pandang 'either-or' dan menggabungkan keduanya.",
+    "Prinsip kunci: Mengidentifikasi sikap moderat/integratif dalam forum multi-pembicara."
+  ],
+  "explanation": {
+    "concept": "Mengidentifikasi sikap moderat/integratif dalam forum multi-pembicara.",
+    "steps": [
+      "Maya menyarankan menggabungkan gelar dasar yang luas dengan micro-credential yang spesifik (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Menekankan keterbatasan sertifikat dibanding gelar.",
+      "B": "Menyoroti kekurangan badge singkat pada kasus terbuka.",
+      "C": "Lebih condong ke keunggulan sertifikat cepat.",
+      "D": "Maya jelas mengambil jalan tengah."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Prof. Hendra"
+    },
+    {
+      "id": "B",
+      "text": "Tariq"
+    },
+    {
+      "id": "C",
+      "text": "Nadia"
+    },
+    {
+      "id": "D",
+      "text": "None of them"
+    },
+    {
+      "id": "E",
+      "text": "Maya"
+    }
+  ]
+}

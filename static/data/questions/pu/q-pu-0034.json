@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0034",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 24,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Harga sebuah modem naik sebesar **25%** akibat kendala pasokan."
+  },
+  "prompt": "Agar harganya kembali tepat sama seperti semula, berapa persen penurunan yang harus diterapkan dari harga **baru**?",
+  "answer_key": "D",
+  "hints": [
+    "Ambil harga awal 100 → naik 25% menjadi 125.",
+    "Hitung penurunan $25$ terhadap basis $125$."
+  ],
+  "explanation": {
+    "concept": "Persentase pemulihan setelah kenaikan $r$ adalah $\\frac{r}{1+r}$.",
+    "steps": [
+      "$(125 - 100) \\div 125 \\times 100\\% = 25/125 \\times 100\\% = 20\\%$ (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Terlalu besar.",
+      "B": "Jebakan mengira turun 25% mengembalikan harga ($125 \\times 0,75 = 93,75$).",
+      "C": "Bukan hasil $25/125$.",
+      "E": "Terlalu kecil ($125 \\times 0,85 = 106,25$)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "30%"
+    },
+    {
+      "id": "B",
+      "text": "25%"
+    },
+    {
+      "id": "C",
+      "text": "22,5%"
+    },
+    {
+      "id": "D",
+      "text": "20%"
+    },
+    {
+      "id": "E",
+      "text": "15%"
+    }
+  ]
+}

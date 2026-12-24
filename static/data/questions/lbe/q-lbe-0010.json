@@ -1,0 +1,69 @@
+{
+  "id": "q-lbe-0010",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts",
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "forum_thread",
+  "stimulus": {
+    "type": "text",
+    "content": "School Forum Thread — Topic: Replacing Single-Use Plastic Cups in the School Canteen\n• Amina: Bringing reusable tumblers saves money long term, though some students forget theirs at home.\n• Budi: A refundable deposit cup system solves the forgetting problem because students simply return borrowed cups to the canteen stall.\n• Clara: Without a dedicated dishwashing station and extra sink staff, reusable stall cups could create long lunch lines.\n• Dito: Single-use cups are convenient, so we shouldn't change anything at all."
+  },
+  "prompt": "Which statement best describes the relationship between Budi's and Clara's comments?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Clara agrees with Dito that reusable cups are completely impossible to clean."
+    },
+    {
+      "id": "B",
+      "text": "Clara points out an operational requirement (dishwashing capacity) that Budi's deposit system would need to avoid delays."
+    },
+    {
+      "id": "C",
+      "text": "Budi opposes Amina's goal of reducing single-use plastic in the canteen."
+    },
+    {
+      "id": "D",
+      "text": "Budi and Clara both argue that students should pay higher tuition for canteen cups."
+    },
+    {
+      "id": "E",
+      "text": "Clara claims that bringing personal tumblers causes longer lines than stall dishwashing."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Read Budi's proposal (refundable deposit cups returned to canteen stalls) and Clara's practical follow-up.",
+    "Does Clara reject reducing plastic entirely, or warn about what infrastructure ('dishwashing station and extra sink staff') is needed?"
+  ],
+  "explanation": {
+    "concept": "Analyzing participant viewpoints and constructive counterpoints in a forum thread.",
+    "steps": [
+      "Budi proposes a canteen-managed deposit cup system to solve Amina's concern about forgetting personal tumblers.",
+      "Clara immediately highlights the practical operational bottleneck of Budi's stall-cup system: dishwashing facilities and staff are required so lunch queues do not back up."
+    ],
+    "option_feedback": {
+      "A": "Clara identifies a staffing/station need, not impossibility.",
+      "C": "Budi supports reducing plastic and offers a fix for Amina's concern.",
+      "D": "Neither mentions tuition fees.",
+      "E": "Clara specifically refers to 'reusable stall cups' creating washing bottlenecks."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

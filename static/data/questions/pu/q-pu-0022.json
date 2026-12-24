@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0022",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 12,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan barisan selang-seling berikut:\n$$4, \\; 15, \\; 7, \\; 12, \\; 10, \\; 9, \\; \\ldots$$"
+  },
+  "prompt": "Suku ketujuh barisan tersebut adalah ....",
+  "answer_key": "E",
+  "hints": [
+    "Pisahkan suku posisi ganjil ($4, 7, 10, \\ldots$) dan suku posisi genap ($15, 12, 9, \\ldots$).",
+    "Prinsip kunci: Barisan larik (selang-seling) terdiri atas dua subbarisan dengan pola masing-masing."
+  ],
+  "explanation": {
+    "concept": "Barisan larik (selang-seling) terdiri atas dua subbarisan dengan pola masing-masing.",
+    "steps": [
+      "Posisi ganjil: $4 \\xrightarrow{+3} 7 \\xrightarrow{+3} 10 \\xrightarrow{+3} 13$ (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Salah beda pada subbarisan ganjil.",
+      "B": "Menambah $+4$ bukan $+3$.",
+      "C": "Salah hitung.",
+      "D": "Angka 6 adalah suku ke-8 (subbarisan genap: $9 - 3 = 6$)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "11"
+    },
+    {
+      "id": "B",
+      "text": "14"
+    },
+    {
+      "id": "C",
+      "text": "12"
+    },
+    {
+      "id": "D",
+      "text": "6"
+    },
+    {
+      "id": "E",
+      "text": "13"
+    }
+  ]
+}

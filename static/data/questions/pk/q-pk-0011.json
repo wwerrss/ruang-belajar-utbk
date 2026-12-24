@@ -1,0 +1,47 @@
+{
+  "id": "q-pk-0011",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 1,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui sistem persamaan linear dua variabel:\n$$3x + 2y = 29$$\n$$x - y = 3$$"
+  },
+  "prompt": "Nilai dari $2x + 5y$ adalah ....",
+  "answer_key": "34",
+  "hints": [
+    "Substitusikan $x = y + 3$ ke persamaan pertama.",
+    "Setelah memperoleh $x$ dan $y$, hitung $2x + 5y$."
+  ],
+  "explanation": {
+    "concept": "Substitusi atau eliminasi SPLDV menentukan nilai unik $x$ dan $y$.",
+    "steps": [
+      "Dari $x - y = 3$, diperoleh $x = y + 3$.",
+      "$3(y + 3) + 2y = 29 \\Rightarrow 5y = 20 \\Rightarrow y = 4, x = 7$.",
+      "$2x + 5y = 2(7) + 5(4) = 14 + 20 = 34$."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 34",
+  "acceptable_answers": [
+    "34"
+  ]
+}

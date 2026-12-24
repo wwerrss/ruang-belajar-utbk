@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0021",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 11,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di balik kemudahan panggilan video, penyimpanan awan, dan pencarian cepat, terdapat gedung-gedung pusat data (data center) yang bekerja tanpa henti sepanjang tahun. (2) Sebagian besar listrik yang masuk ke pusat data tidak hanya menggerakkan peladen (server), tetapi juga menyalakan sistem pendingin agar perangkat elektronik tidak mengalami panas berlebih. (3) Indikator efisiensi energi yang lazim digunakan industri adalah PUE (Power Usage Effectiveness), yakni rasio antara total energi yang dikonsumsi fasilitas dan energi yang benar-benar dipakai perangkat komputasi.\n\n(4) Semakin mendekati angka 1,0, semakin kecil energi tambahan yang terbuang untuk pendinginan dan distribusi listrik. (5) Sebuah pusat data berdesain lama mungkin mencatat PUE 1,9, sedangkan fasilitas modern dengan sirkulasi udara dingin terarah dan pendingin berbasis air daur ulang dapat menekan PUE hingga sekitar 1,2. (6) Walakin, efisiensi perangkat keras tidak otomatis menurunkan total jejak karbon apabila konsumsi layanan digital masyarakat terus berlipat ganda dan sumber listrik regional masih didominasi bahan bakar fosil—sebuah paradoks yang dikenal sebagai efek pantulan (rebound effect)."
+  },
+  "prompt": "Jika sebuah pusat data memiliki nilai PUE tepat sebesar **1,0**, makna kondisi tersebut menurut teks adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Gunakan definisi PUE di kalimat (3): Total energi / Energi perangkat komputasi.",
+    "Bila rasio = 1,0, berarti pembilang sama dengan penyebut."
+  ],
+  "explanation": {
+    "concept": "Rasio A/B = 1 artinya A = B sehingga energi tambahan di luar komputasi bernilai nol.",
+    "steps": [
+      "PUE = Total Energi ÷ Energi Komputasi = 1,0 → Total Energi = Energi Komputasi.",
+      "Artinya secara ideal tidak ada energi terbuang untuk beban tambahan seperti pendinginan (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "PUE = 1 bukan berarti energi nol; penyebutnya tetap energi komputasi aktif.",
+      "B": "Jika energi pendinginan sama dengan peladen, PUE akan menjadi 2,0.",
+      "D": "Jam operasional tidak dibahas oleh nilai PUE.",
+      "E": "Semakin mendekati 1,0 justru semakin efisien secara energi."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "pusat data tidak menggunakan listrik sama sekali"
+    },
+    {
+      "id": "B",
+      "text": "energi pendinginan sama besarnya dengan energi peladen"
+    },
+    {
+      "id": "C",
+      "text": "seluruh energi yang masuk ke fasilitas dipakai perangkat komputasi tanpa terbuang untuk pendinginan atau distribusi"
+    },
+    {
+      "id": "D",
+      "text": "fasilitas tersebut hanya aktif pada siang hari"
+    },
+    {
+      "id": "E",
+      "text": "pusat data menghasilkan emisi karbon dua kali lipat lebih tinggi"
+    }
+  ]
+}

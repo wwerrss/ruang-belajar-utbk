@@ -1,0 +1,75 @@
+{
+  "id": "q-lbi-0018",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 8,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Selama dua tahun terakhir, Kota Lembah Sari mengoperasikan layanan bus pengumpan (feeder) berukuran sedang yang menghubungkan kawasan permukiman pinggiran dengan koridor angkutan utama. (2) Tarif terintegrasi sebesar Rp5.000 berlaku selama 90 menit untuk satu kali pindah armada, sehingga pekerja dan pelajar tidak perlu membayar ulang di halte transit. (3) Survei kepuasan terhadap 600 pengguna rutin menunjukkan 78% responden merasa biaya perjalanan bulanan turun, terutama bagi rumah tangga berpenghasilan menengah ke bawah.\n\n(4) Meski demikian, tingkat keterisian armada di luar jam sibuk masih rendah, yakni berkisar 28%–35%. (5) Kelompok warga lanjut usia juga mengeluhkan trotoar menuju halte yang sempit, bergelombang, dan minim bangku teduh. (6) Seorang pengamat tata kota berpendapat bahwa pengadaan bus baru saja belum cukup menarik pengguna kendaraan pribadi tanpa perbaikan akses pejalan kaki dan kepastian jarak kedatangan antarbus maksimal 10 menit."
+  },
+  "prompt": "Manakah **langkah-langkah** yang paling sesuai dengan rekomendasi pengamat tata kota pada kalimat (6) agar pengguna kendaraan pribadi tertarik beralih ke bus pengumpan? (Pilih semua yang benar.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C"
+  ],
+  "hints": [
+    "Baca kalimat (5) dan (6) secara bersamaan.",
+    "Cari tindakan yang menyasar akses pejalan kaki dan kepastian waktu tunggu."
+  ],
+  "explanation": {
+    "concept": "Multi-pilih menguji kesesuaian beberapa solusi dengan keluhan dan argumen teks.",
+    "steps": [
+      "Kalimat (5) menyoroti trotoar sempit/bergelombang dan minim bangku teduh (A dan B).",
+      "Kalimat (6) menekankan perbaikan akses pejalan kaki serta kepastian headway maksimal 10 menit (C)."
+    ],
+    "option_feedback": {
+      "A": "Sesuai dengan keluhan trotoar sempit dan bergelombang pada kalimat (5)–(6).",
+      "B": "Sesuai dengan keluhan minim bangku teduh bagi lansia pada kalimat (5).",
+      "C": "Sesuai langsung dengan syarat jarak kedatangan maksimal 10 menit pada kalimat (6).",
+      "D": "Bertentangan dengan konsep tarif terintegrasi halte transit.",
+      "E": "Ditolak secara eksplisit oleh kalimat (6): pengadaan bus baru saja belum cukup."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Memperbaiki lebar dan kerataan trotoar menuju halte"
+    },
+    {
+      "id": "B",
+      "text": "Menambah fasilitas bangku teduh bagi pejalan kaki dan lansia"
+    },
+    {
+      "id": "C",
+      "text": "Mengatur jarak kedatangan antarbus maksimal 10 menit"
+    },
+    {
+      "id": "D",
+      "text": "Menghapus halte transit agar penumpang langsung jalan kaki"
+    },
+    {
+      "id": "E",
+      "text": "Menambah jumlah bus semata tanpa membenahi akses pejalan kaki"
+    }
+  ]
+}

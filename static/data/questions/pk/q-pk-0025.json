@@ -1,0 +1,72 @@
+{
+  "id": "q-pk-0025",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 15,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Berapakah nilai bilangan real $k$ jika diketahui $2k - m = 10$?\n\n(1) $m = 4$\n(2) $4k - 2m = 20$"
+  },
+  "prompt": "Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+  "answer_key": "A",
+  "hints": [
+    "Cek apakah persamaan (2) hanya kelipatan dari persamaan awal $2k - m = 10$.",
+    "Prinsip kunci: Dua persamaan linear yang saling kelipatan tidak membentuk sistem bebas sehingga tidak menentukan nilai unik variabel."
+  ],
+  "explanation": {
+    "concept": "Dua persamaan linear yang saling kelipatan tidak membentuk sistem bebas sehingga tidak menentukan nilai unik variabel.",
+    "steps": [
+      "Dari (1): $2k - 4 = 10 \\Rightarrow k = 7$ (unik, cukup).",
+      "Dari (2): $4k - 2m = 20$ setara dengan $2(2k - m) = 20$, persamaan identik dengan soal (tidak cukup).",
+      "Maka pernyataan (1) SAJA cukup (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "(2) hanya pengulangan persamaan soal.",
+      "C": "Tidak perlu (2) karena (1) saja sudah cukup.",
+      "D": "(2) tidak cukup menentukan $k$.",
+      "E": "(1) jelas cukup menghasilkan $k = 7$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "kecukupan_data",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
+    },
+    {
+      "id": "B",
+      "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup."
+    },
+    {
+      "id": "C",
+      "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+    },
+    {
+      "id": "D",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup."
+    },
+    {
+      "id": "E",
+      "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    }
+  ]
+}

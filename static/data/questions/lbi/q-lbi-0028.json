@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0028",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 18,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Jauh sebelum jaringan logistik modern dan gudang berpendingin dikenal luas, sejumlah masyarakat agraria di kepulauan Nusantara telah membangun sistem lumbung pangan komunal di tiap dusun. (2) Bangunan kayu beratap ijuk atau sirap itu didirikan di atas umpak batu agar kelembapan tanah tidak merusak gabah, sementara celah ventilasi di bawah atap menjaga sirkulasi udara tetap kering. (3) Setiap keluarga menyisihkan sebagian hasil panen raya untuk disimpan bersama di bawah pengawasan tetua adat yang mencatat jumlah pinjaman dan pengembalian pada buku register desa.\n\n(4) Mekanisme ini bukan sekadar tempat penyimpanan fisik, melainkan bentuk jaring pengaman sosial ketika kemarau panjang atau serangan hama menggagalkan panen sebagian warga. (5) Warga yang meminjam beras saat paceklik tidak dikenai bunga uang; mereka hanya mengembalikan jumlah serupa ditambah sedikit cadangan bibit pada musim panen berikutnya. (6) Pada era perubahan iklim yang kerap memicu ketidakpastian pangan, adaptasi prinsip lumbung komunal—dipadukan dengan sensor kelembapan modern dan manajemen digital—dinilai dapat memperkuat ketahanan pangan di tingkat desa."
+  },
+  "prompt": "Tentukan apakah pernyataan mengenai adaptasi lumbung komunal berikut **Sesuai** atau **Tidak Sesuai** dengan teks.",
+  "answer_key": {
+    "s1": "Sesuai",
+    "s2": "Tidak Sesuai",
+    "s3": "Sesuai"
+  },
+  "hints": [
+    "Cocokkan tiap pernyataan dengan kalimat (4) dan kalimat (6).",
+    "Apakah teknologi modern menggantikan atau dipadukan?"
+  ],
+  "explanation": {
+    "concept": "Membedakan pernyataan yang selaras dengan nuansa 'adaptasi dan perpaduan' dari pernyataan ekstrem 'menggantikan seluruhnya'.",
+    "steps": [
+      "s1: Sesuai dengan kalimat (4) ('bukan sekadar tempat penyimpanan fisik, melainkan bentuk jaring pengaman sosial').",
+      "s2: Tidak Sesuai, kalimat (6) menyebut dipadukan, bukan menghapus nilai kebersamaan.",
+      "s3: Sesuai langsung dengan kalimat (6)."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, lumbung berfungsi sebagai jaring pengaman sosial warga.",
+      "s2": "Salah, teks mendorong perpaduan prinsip tradisional dan teknologi, bukan penghapusan nilai tradisi.",
+      "s3": "Benar, disebut eksplisit di kalimat (6)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Sesuai",
+    "Tidak Sesuai"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Fungsi lumbung komunal mencakup aspek solidaritas sosial, bukan semata penyimpanan fisik."
+    },
+    {
+      "id": "s2",
+      "text": "Penulis menyarankan agar teknologi modern menggantikan seluruh nilai kebersamaan lumbung desa."
+    },
+    {
+      "id": "s3",
+      "text": "Sensor kelembapan modern dapat dikombinasikan dengan prinsip lumbung komunal menghadapi perubahan iklim."
+    }
+  ]
+}

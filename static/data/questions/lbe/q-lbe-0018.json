@@ -1,0 +1,74 @@
+{
+  "id": "q-lbe-0018",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 8,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "**Online Forum: Are Short Micro-Credentials Replacing Four-Year University Degrees?**\n\n- **Nadia (Data Analyst, 26):** \"When I pivoted from biology into analytics, a six-month portfolio certificate gave me the exact SQL and visualization tools employers tested during interviews. Degrees still matter in regulated professions, but waiting four years to retrain feels unrealistic.\"\n- **Prof. Hendra (Sociologist):** \"Certificates excel at teaching today's software, yet rapid tool turnover makes narrow training fragile. University education trains students to evaluate flawed evidence and adapt when entire job categories shift.\"\n- **Tariq (Hiring Manager):** \"We screen both groups equally on practical case studies. Still, fresh applicants with only short badges sometimes struggle to frame open-ended business problems without close guidance.\"\n- **Maya (High School Counselor):** \"Framing this as an either-or battle misses the point. Combining a broad foundational degree with targeted micro-credentials later offers flexibility without forcing every learner into identical paths.\""
+  },
+  "prompt": "Which **concerns or limitations** about short micro-credentials are raised in the thread? (Select all that apply.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C"
+  ],
+  "hints": [
+    "Gabungkan poin Nadia ('regulated professions'), Prof. Hendra ('rapid tool turnover'), dan Tariq ('open-ended business problems').",
+    "Prinsip kunci: Sintesis poin lintas pembicara dalam teks forum."
+  ],
+  "explanation": {
+    "concept": "Sintesis poin lintas pembicara dalam teks forum.",
+    "steps": [
+      "A dari Prof. Hendra, B dari Tariq, C dari Nadia (A, B, C)."
+    ],
+    "option_feedback": {
+      "A": "Disampaikan oleh Prof. Hendra.",
+      "B": "Disampaikan oleh Tariq.",
+      "C": "Diakui oleh Nadia ('Degrees still matter in regulated professions').",
+      "D": "Biaya tidak dibandingkan dalam forum.",
+      "E": "Tariq menyebut menyaring kedua kelompok secara setara."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "They may age quickly when software tools change."
+    },
+    {
+      "id": "B",
+      "text": "Applicants relying solely on short badges can struggle with open-ended problems."
+    },
+    {
+      "id": "C",
+      "text": "They are less sufficient in regulated professions."
+    },
+    {
+      "id": "D",
+      "text": "They always cost more money than four-year degrees."
+    },
+    {
+      "id": "E",
+      "text": "They are banned by hiring managers during screening."
+    }
+  ]
+}

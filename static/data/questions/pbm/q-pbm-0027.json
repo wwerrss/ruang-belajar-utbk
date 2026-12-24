@@ -1,0 +1,75 @@
+{
+  "id": "q-pbm-0027",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 17,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Gerakan sekolah bebas plastik sekali pakai mulai diterapkan secara bertahap di sejumlah SMA di Kota Senja. (2) Para siswa dianjurkan membawa botol minum sendiri dan menggunakan wadah makan guna ulang saat membeli jajanan di kantin. (3) [...] upaya tersebut menekan volume sampah harian sekolah hingga hampir setengahnya dalam satu semester. (4) Kantin sekolah turut menyediakan stasiun isi ulang air minum gratis yang dapat dipakai setiap jam istirahat. (5) Kebiasaan kecil yang dilakukan secara konsisten di lingkungan belajar diyakini membentuk kesadaran ekologis jangka panjang."
+  },
+  "prompt": "Pilihlah **semua** kata atau frasa yang **sudah ditulis secara baku** menurut KBBI dan EYD V dalam paragraf keempat! (Pilih semua yang benar.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C",
+    "E"
+  ],
+  "hints": [
+    "Periksa penulisan awalan pasif *di-* pada salah satu opsi.",
+    "Prinsip kunci: Imbuhan pasif *di-* wajib ditulis serangkai (*dilakukan*), bukan terpisah."
+  ],
+  "explanation": {
+    "concept": "Imbuhan pasif *di-* wajib ditulis serangkai (*dilakukan*), bukan terpisah.",
+    "steps": [
+      "*sekali pakai*, *dianjurkan*, *kantin*, dan *ekologis* semuanya baku; *di lakukan* salah karena seharusnya serangkai *dilakukan*."
+    ],
+    "option_feedback": {
+      "A": "Baku, gabungan kata terpisah.",
+      "B": "Baku, prefiks pasif *di-* serangkai.",
+      "C": "Baku sesuai KBBI.",
+      "D": "Salah ejaan, verba pasif wajib serangkai: *dilakukan*.",
+      "E": "Baku, kata sifat serapan KBBI."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "*sekali pakai*"
+    },
+    {
+      "id": "B",
+      "text": "*dianjurkan*"
+    },
+    {
+      "id": "C",
+      "text": "*kantin*"
+    },
+    {
+      "id": "D",
+      "text": "*di lakukan*"
+    },
+    {
+      "id": "E",
+      "text": "*ekologis*"
+    }
+  ]
+}

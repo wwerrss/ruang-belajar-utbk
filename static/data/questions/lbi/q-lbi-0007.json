@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0007",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Setiap pukul lima pagi, Pak Darman selalu menyapu halaman balai desa sebelum seorang pun melintas. Bukan karena ia mendapat bayaran tambahan, melainkan karena ia masih ingat pesan mendiang istrinya: 'Tempat yang bersih membuat orang asing pun merasa pulang.' Sesekali, anak-anak sekolah yang lewat menunduk hormat dan menaruh sampah botol plastik mereka ke tong, bukan lagi ke selokan."
+  },
+  "prompt": "Karakter dan nilai tersirat yang PALING TEPAT menggambarkan tokoh Pak Darman dalam kutipan sastra tersebut adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Mengharapkan pujian dari pejabat desa atas pekerjaannya"
+    },
+    {
+      "id": "B",
+      "text": "Keteladanan tulus dalam menjaga ruang bersama yang menular secara alami kepada warga sekitar"
+    },
+    {
+      "id": "C",
+      "text": "Keterpaksaan melakukan tugas karena takut ditegur warga"
+    },
+    {
+      "id": "D",
+      "text": "Kesedihan berkepanjangan yang membuatnya menjauhi anak-anak sekolah"
+    },
+    {
+      "id": "E",
+      "text": "Keinginan menggantikan peran petugas kebersihan resmi demi honor tambahan"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Perhatikan alasan Pak Darman menyapu ('Bukan karena bayaran tambahan, melainkan pesan istrinya...').",
+    "Amati kalimat terakhir: anak-anak sekolah mulai menaruh sampah ke tong karena melihat keteladanan tersebut."
+  ],
+  "explanation": {
+    "concept": "Menafsirkan watak tokoh dan pesan tersirat dalam teks sastra.",
+    "steps": [
+      "Pak Darman membersihkan balai desa secara sukarela (tulus, tanpa bayaran tambahan) demi kenyamanan bersama.",
+      "Tindakannya memberi teladan positif sehingga anak-anak sekolah ikut menjaga kebersihan tanpa perlu dimarahi."
+    ],
+    "option_feedback": {
+      "A": "Teks tidak menyebut harapan pujian atau pejabat desa.",
+      "C": "Bertentangan dengan ketulusannya menjalankan pesan bermakna.",
+      "D": "Anak-anak justru menaruh hormat kepadanya.",
+      "E": "Teks secara tegas menyatakan 'Bukan karena ia mendapat bayaran tambahan'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

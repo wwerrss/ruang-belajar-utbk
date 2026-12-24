@@ -1,0 +1,90 @@
+{
+  "id": "q-pm-0013",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 3,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "PDAM Tirta Sejuk memberlakukan tarif air bulanan progresif dengan biaya admin tetap sebesar **Rp15.000** seperti tercantum pada tabel berikut.",
+    "table": {
+      "headers": [
+        "Golongan Pemakaian",
+        "Tarif per m³"
+      ],
+      "rows": [
+        [
+          "1 – 10 m³ pertama",
+          "Rp3.000"
+        ],
+        [
+          "11 – 20 m³ berikutnya",
+          "Rp5.000"
+        ],
+        [
+          "Di atas 20 m³",
+          "Rp8.000"
+        ]
+      ]
+    }
+  },
+  "prompt": "Tentukan apakah setiap pernyataan mengenai tagihan air tersebut **Benar** atau **Salah**.",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Benar",
+    "s3": "Salah"
+  },
+  "hints": [
+    "Hitung satu per satu: bill(10)=45.000, bill(20)=95.000, bill(25)=135.000.",
+    "Prinsip kunci: Biaya tetap admin dan kenaikan tarif progresif menyebabkan tagihan tidak proporsional lurus terhadap volume."
+  ],
+  "explanation": {
+    "concept": "Biaya tetap admin dan kenaikan tarif progresif menyebabkan tagihan tidak proporsional lurus terhadap volume.",
+    "steps": [
+      "s1: $15.000 + 30.000 = 45.000$. Benar.",
+      "s2: $95.000 + 5(8.000) = 135.000$. Benar.",
+      "s3: $95.000 \\neq 2 \\times 45.000 = 90.000$. Salah."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, admin + 10×3.000.",
+      "s2": "Benar, 20 m³ (95.000) + 5×8.000 = 135.000.",
+      "s3": "Salah, 20 m³ berjumlah Rp95.000 (bukan Rp90.000)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Tagihan untuk pemakaian tepat 10 m³ adalah Rp45.000."
+    },
+    {
+      "id": "s2",
+      "text": "Tagihan untuk pemakaian 25 m³ adalah Rp135.000."
+    },
+    {
+      "id": "s3",
+      "text": "Biaya untuk 20 m³ tepat dua kali lipat biaya untuk 10 m³."
+    }
+  ]
+}

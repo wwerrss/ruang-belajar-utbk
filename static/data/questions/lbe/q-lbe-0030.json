@@ -1,0 +1,98 @@
+{
+  "id": "q-lbe-0030",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 20,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Artificial light at night (ALAN) helps pedestrians feel secure, yet ecologists warn that bright streetlamps disorient nocturnal pollinators such as moths and certain beetles. Drawn away from blossoms toward lamp fixtures, these insects expend vital energy and face higher predation rates. In a controlled field study across four meadow plots, researchers compared nocturnal plant visits and seed production under different lighting regimes.",
+    "table": {
+      "headers": [
+        "Plot Condition",
+        "Avg. Pollinator Visits / Night",
+        "Fruit Set Rate (%)"
+      ],
+      "rows": [
+        [
+          "Dark control (no lamp)",
+          "42",
+          "68"
+        ],
+        [
+          "Amber shielded lamp (low blue)",
+          "35",
+          "61"
+        ],
+        [
+          "White unshielded LED (high blue)",
+          "19",
+          "44"
+        ],
+        [
+          "Part-night LED (off after midnight)",
+          "31",
+          "57"
+        ]
+      ]
+    }
+  },
+  "prompt": "What does the pronoun **these** refer to in the phrase *\"these insects expend vital energy\"*?",
+  "answer_key": "E",
+  "hints": [
+    "Cari kelompok serangga yang disebut pada akhir kalimat pertama.",
+    "Prinsip kunci: Rujukan pronomina *these + nomina* merujuk kembali pada entitas jamak sebelumnya."
+  ],
+  "explanation": {
+    "concept": "Rujukan pronomina *these + nomina* merujuk kembali pada entitas jamak sebelumnya.",
+    "steps": [
+      "'these insects' merujuk pada *nocturnal pollinators such as moths and certain beetles* (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Benda mati.",
+      "B": "Tumbuhan, bukan serangga.",
+      "C": "Ilmuwan, bukan serangga.",
+      "D": "Bukan serangga."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Bright streetlamp fixtures"
+    },
+    {
+      "id": "B",
+      "text": "Meadow blossoms"
+    },
+    {
+      "id": "C",
+      "text": "Ecologists studying meadows"
+    },
+    {
+      "id": "D",
+      "text": "Pedestrians walking at night"
+    },
+    {
+      "id": "E",
+      "text": "Nocturnal pollinators such as moths and certain beetles"
+    }
+  ]
+}

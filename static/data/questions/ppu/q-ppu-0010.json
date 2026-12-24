@@ -1,0 +1,67 @@
+{
+  "id": "q-ppu-0010",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Pada awal diskusi, suasana rapat terasa kaku karena kedua kubu mempertahankan usulan masing-masing. Akan tetapi, setelah moderator memaparkan data lapangan, perdebatan mulai mencair hingga akhirnya tercapai kesepakatan bersama."
+  },
+  "prompt": "Kata 'mencair' pada bacaan tersebut berasosiasi paling dekat dengan makna...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Berubah wujud dari padat menjadi cair akibat suhu panas"
+    },
+    {
+      "id": "B",
+      "text": "Menjadi lebih santai, akrab, dan tidak lagi tegang"
+    },
+    {
+      "id": "C",
+      "text": "Menghilang tanpa meninggalkan kesepakatan apa pun"
+    },
+    {
+      "id": "D",
+      "text": "Berlangsung lebih cepat dari jadwal yang ditetapkan"
+    },
+    {
+      "id": "E",
+      "text": "Berakhir dengan pembubaran seluruh peserta rapat"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Bandingkan kata 'kaku' pada kalimat pertama dengan 'mencair' pada kalimat kedua.",
+    "Karena dikontraskan dengan 'kaku' dan diikuti 'tercapai kesepakatan', maknanya bernuansa positif."
+  ],
+  "explanation": {
+    "concept": "Makna asosiatif/kias kata dalam konteks wacana.",
+    "steps": [
+      "Kalimat 1 menyebut suasana rapat 'kaku' (tegang/sulit berkompromi).",
+      "Konjungsi 'Akan tetapi' menandakan perubahan menuju kebalikan dari kaku: suasana menjadi lebih akrab, santai, dan terbuka untuk kompromi ('mencair')."
+    ],
+    "option_feedback": {
+      "A": "Ini adalah makna harfiah fisika, tidak sesuai konteks diskusi.",
+      "C": "Kalimat justru berakhir dengan kesepakatan bersama.",
+      "D": "Teks tidak menyinggung kecepatan waktu rapat.",
+      "E": "Bertentangan dengan akhir kalimat yang mencapai mufakat."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

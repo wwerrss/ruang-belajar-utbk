@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0011",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 1,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Jika suhu ruang penyimpanan melebihi 8 °C, alarm pendingin berbunyi. Jika alarm pendingin berbunyi, teknisi jaga memeriksa kompresor. Siang ini teknisi jaga **tidak** memeriksa kompresor."
+  },
+  "prompt": "Simpulan yang **PASTI benar** adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Rangkai silogisme: $P \\to Q$ dan $Q \\to R$ menghasilkan $P \\to R$.",
+    "Gunakan modus tollens terhadap fakta $\\neg R$."
+  ],
+  "explanation": {
+    "concept": "Silogisme hipotetis digabung modus tollens: $P \\to Q \\to R$ dan $\\neg R$ memastikan $\\neg P$.",
+    "steps": [
+      "Suhu $>8°C$ ($P$) $\\to$ alarm berbunyi ($Q$) $\\to$ teknisi memeriksa ($R$).",
+      "Fakta: $\\neg R$ (tidak memeriksa) $\\Rightarrow \\neg Q \\Rightarrow \\neg P$ (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Bertentangan dengan premis kedua ($Q \\to R$).",
+      "C": "Informasi perawatan rutin tidak ada di premis.",
+      "D": "Alasan ketidakhadiran teknisi tidak disebutkan.",
+      "E": "Tidak melebihi 8 °C tidak berarti harus tepat 0 °C."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Suhu ruang penyimpanan tidak melebihi 8 °C."
+    },
+    {
+      "id": "B",
+      "text": "Alarm pendingin tetap berbunyi tetapi terabaikan."
+    },
+    {
+      "id": "C",
+      "text": "Kompresor sedang dalam perawatan rutin."
+    },
+    {
+      "id": "D",
+      "text": "Teknisi jaga sedang berada di luar gedung."
+    },
+    {
+      "id": "E",
+      "text": "Suhu ruang penyimpanan tepat berada di 0 °C."
+    }
+  ]
+}

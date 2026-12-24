@@ -1,0 +1,68 @@
+{
+  "id": "q-pu-0004",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Beasiswa prestasi diberikan oleh yayasan hanya kepada mahasiswa yang memiliki IPK minimal 3,50 dan aktif dalam kegiatan pengabdian masyarakat selama minimal dua semester berturut-turut. Sinta adalah mahasiswa dengan IPK 3,82 yang aktif dalam pengabdian masyarakat."
+  },
+  "prompt": "Simpulan: 'Sinta pasti menerima beasiswa prestasi tahun ini.' Nilai yang paling tepat untuk menggambarkan kualitas simpulan tersebut adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Simpulan pasti benar."
+    },
+    {
+      "id": "B",
+      "text": "Simpulan mungkin benar."
+    },
+    {
+      "id": "C",
+      "text": "Simpulan pasti salah."
+    },
+    {
+      "id": "D",
+      "text": "Simpulan tidak relevan dengan informasi."
+    },
+    {
+      "id": "E",
+      "text": "Simpulan tidak dapat dinilai karena informasi tidak cukup."
+    }
+  ],
+  "answer_key": "E",
+  "hints": [
+    "Periksa semua syarat yang diminta: (1) IPK minimal 3,50, (2) aktif pengabdian masyarakat, (3) selama minimal DUA SEMESTER BERTURUT-TURUT.",
+    "Apakah informasi tentang Sinta menyebutkan sudah berapa semester ia aktif mengabdi?"
+  ],
+  "explanation": {
+    "concept": "Menilai kualitas simpulan: bila satu syarat penting tidak diketahui statusnya, simpulan tidak dapat dipastikan karena informasi tidak cukup.",
+    "steps": [
+      "Syarat beasiswa mencakup durasi minimal dua semester berturut-turut.",
+      "Teks hanya menyebut Sinta aktif mengabdi, tanpa informasi apakah sudah berlangsung dua semester berturut-turut atau belum.",
+      "Karena informasi kunci kurang, kualitas simpulan adalah tidak dapat dinilai karena informasi tidak cukup."
+    ],
+    "option_feedback": {
+      "A": "Belum bisa dipastikan benar karena durasi pengabdian Sinta tidak diketahui.",
+      "B": "Meskipun secara umum tampak mungkin, standar penilaian kualitas simpulan UTBK membedakan 'informasi tidak cukup' saat syarat eksplisit hilang.",
+      "C": "Tidak ada bukti bahwa Sinta gagal memenuhi durasi dua semester.",
+      "D": "Simpulan sangat relevan karena membahas kelayakan Sinta terhadap beasiswa."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

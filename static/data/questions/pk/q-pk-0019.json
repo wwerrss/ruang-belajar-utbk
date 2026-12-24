@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0019",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 9,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Dari 40 siswa di suatu kelas, tercatat 24 siswa gemar basket, 19 siswa gemar futsal, dan 5 siswa tidak gemar keduanya."
+  },
+  "prompt": "Banyak siswa yang gemar **kedua** olahraga tersebut adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Siswa yang gemar minimal satu olahraga = $40 - 5 = 35$.",
+    "Gunakan prinsip inklusi-eksklusi: $|B \\cap F| = |B| + |F| - |B \\cup F|$."
+  ],
+  "explanation": {
+    "concept": "Rumus dua himpunan: Total = $|B| + |F| - |B \\cap F| + |\\text{bukan keduanya}|$.",
+    "steps": [
+      "$40 = 24 + 19 - |B \\cap F| + 5$.",
+      "$|B \\cap F| = 48 - 40 = 8$ siswa (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Menjumlahkan $8 + 5$.",
+      "C": "Salah kurangkan dengan $24 + 19 - 39$.",
+      "D": "Lupa mengeluarkan 5 siswa (menghitung $43 - 32$ atau keliru).",
+      "E": "Salah menghitung total tanpa mengikutsertakan 5."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "8"
+    },
+    {
+      "id": "B",
+      "text": "13"
+    },
+    {
+      "id": "C",
+      "text": "4"
+    },
+    {
+      "id": "D",
+      "text": "11"
+    },
+    {
+      "id": "E",
+      "text": "6"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "q-pk-0030",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 20,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Pertidaksamaan nilai mutlak $|2x - 4| \\leq 6$ berlaku untuk bilangan real $x$."
+  },
+  "prompt": "Manakah nilai $x$ berikut yang **memenuhi** pertidaksamaan tersebut? (Pilih semua yang benar.)",
+  "answer_key": [
+    "B",
+    "C",
+    "D"
+  ],
+  "hints": [
+    "Ubah $|2x - 4| \\leq 6$ menjadi $-6 \\leq 2x - 4 \\leq 6$.",
+    "Tambahkan 4 pada ketiga ruas lalu bagi 2."
+  ],
+  "explanation": {
+    "concept": "Penyelesaian $|u| \\leq c$ (dengan $c \\geq 0$) setara dengan $-c \\leq u \\leq c$.",
+    "steps": [
+      "$-6 \\leq 2x - 4 \\leq 6 \\Rightarrow -2 \\leq 2x \\leq 10 \\Rightarrow -1 \\leq x \\leq 5$.",
+      "Dari opsi, yang berada di $[-1, 5]$ adalah $-1, 0,$ dan $5$ (B, C, D)."
+    ],
+    "option_feedback": {
+      "A": "$|2(-2)-4| = 8 > 6$ (tidak memenuhi).",
+      "B": "$|2(-1)-4| = 6 \\leq 6$ (memenuhi).",
+      "C": "$|0-4| = 4 \\leq 6$ (memenuhi).",
+      "D": "$|10-4| = 6 \\leq 6$ (memenuhi).",
+      "E": "$|12-4| = 8 > 6$ (tidak memenuhi)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "$-2$"
+    },
+    {
+      "id": "B",
+      "text": "$-1$"
+    },
+    {
+      "id": "C",
+      "text": "$0$"
+    },
+    {
+      "id": "D",
+      "text": "$5$"
+    },
+    {
+      "id": "E",
+      "text": "$6$"
+    }
+  ]
+}

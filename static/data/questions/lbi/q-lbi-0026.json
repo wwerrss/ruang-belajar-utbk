@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0026",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 16,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Jauh sebelum jaringan logistik modern dan gudang berpendingin dikenal luas, sejumlah masyarakat agraria di kepulauan Nusantara telah membangun sistem lumbung pangan komunal di tiap dusun. (2) Bangunan kayu beratap ijuk atau sirap itu didirikan di atas umpak batu agar kelembapan tanah tidak merusak gabah, sementara celah ventilasi di bawah atap menjaga sirkulasi udara tetap kering. (3) Setiap keluarga menyisihkan sebagian hasil panen raya untuk disimpan bersama di bawah pengawasan tetua adat yang mencatat jumlah pinjaman dan pengembalian pada buku register desa.\n\n(4) Mekanisme ini bukan sekadar tempat penyimpanan fisik, melainkan bentuk jaring pengaman sosial ketika kemarau panjang atau serangan hama menggagalkan panen sebagian warga. (5) Warga yang meminjam beras saat paceklik tidak dikenai bunga uang; mereka hanya mengembalikan jumlah serupa ditambah sedikit cadangan bibit pada musim panen berikutnya. (6) Pada era perubahan iklim yang kerap memicu ketidakpastian pangan, adaptasi prinsip lumbung komunal—dipadukan dengan sensor kelembapan modern dan manajemen digital—dinilai dapat memperkuat ketahanan pangan di tingkat desa."
+  },
+  "prompt": "Tujuan arsitektur menempatkan bangunan lumbung di atas umpak batu dan menyediakan celah ventilasi adalah ....",
+  "answer_key": "B",
+  "hints": [
+    "Temukan kata kunci 'umpak batu' dan 'celah ventilasi' pada kalimat (2).",
+    "Perhatikan alasan sebab-akibat yang tertulis persis setelahnya."
+  ],
+  "explanation": {
+    "concept": "Menemukan informasi tersurat mengenai fungsi atau tujuan struktur tradisional.",
+    "steps": [
+      "Kalimat (2) menjelaskan umpak batu menghindari kelembapan tanah dan ventilasi menjaga sirkulasi udara kering (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Fungsi wisata tidak disebutkan dalam teks.",
+      "C": "Teks membahas era sebelum jaringan logistik modern.",
+      "D": "Buku register desa dicatat oleh tetua adat, bukan disembunyikan di bawah lumbung.",
+      "E": "Tidak ada pernyataan penggantian atap dengan beton."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "memperindah tampak depan dusun sebagai tempat wisata"
+    },
+    {
+      "id": "B",
+      "text": "mencegah kelembapan tanah merusak gabah dan menjaga sirkulasi udara tetap kering"
+    },
+    {
+      "id": "C",
+      "text": "memudahkan kendaraan truk bongkar muat masuk ke bawah bangunan"
+    },
+    {
+      "id": "D",
+      "text": "menyimpan buku register desa agar tidak terlihat warga"
+    },
+    {
+      "id": "E",
+      "text": "menggantikan kebutuhan atap ijuk atau sirap dengan beton"
+    }
+  ]
+}

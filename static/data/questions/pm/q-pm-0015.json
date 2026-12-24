@@ -1,0 +1,71 @@
+{
+  "id": "q-pm-0015",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 5,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_svg",
+    "content": "Sebuah taman komunitas berbentuk persegi panjang berukuran $12\\text{ m} \\times 8\\text{ m}$ memiliki kolam ikan persegi panjang di tengahnya berukuran $8\\text{ m} \\times 4\\text{ m}$ dengan kedalaman merata $1,5\\text{ m}$. Area abu-abu di sekeliling kolam akan dipasangi keramik persegi berukuran $40\\text{ cm} \\times 40\\text{ cm}$.",
+    "svg": "<svg viewBox=\"0 0 280 180\" role=\"img\" aria-label=\"Taman 12m kali 8m dengan kolam 8m kali 4m di tengah\" style=\"max-width:300px;height:auto;\"><rect width=\"280\" height=\"180\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"35\" y=\"25\" width=\"210\" height=\"120\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"70\" y=\"55\" width=\"140\" height=\"60\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><text x=\"140\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0c4a6e\" font-weight=\"700\">Kolam 8m × 4m</text><text x=\"140\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\">12 m</text><text x=\"20\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\">8 m</text></svg>"
+  },
+  "prompt": "Luas area abu-abu di sekeliling kolam yang akan dipasang keramik adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Kurangkan luas kolam dari luas seluruh taman.",
+    "Prinsip kunci: Luas bingkai = Luas luar − Luas dalam."
+  ],
+  "explanation": {
+    "concept": "Luas bingkai = Luas luar − Luas dalam.",
+    "steps": [
+      "Luas taman = $12 \\times 8 = 96\\text{ m}^2$. Luas kolam = $8 \\times 4 = 32\\text{ m}^2$.",
+      "Luas abu-abu = $96 - 32 = 64\\text{ m}^2$ (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Luas seluruh taman tanpa dikurangi kolam.",
+      "B": "Salah hitung.",
+      "D": "Salah pengurangan.",
+      "E": "Luas kolam itu sendiri."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "96 m²"
+    },
+    {
+      "id": "B",
+      "text": "48 m²"
+    },
+    {
+      "id": "C",
+      "text": "64 m²"
+    },
+    {
+      "id": "D",
+      "text": "56 m²"
+    },
+    {
+      "id": "E",
+      "text": "32 m²"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "q-pbm-0001",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan kalimat berikut: 'Dalam laporan tahunan itu menjelaskan berbagai upaya sekolah untuk meningkatkan budaya literasi.'"
+  },
+  "prompt": "Perbaikan yang paling tepat agar kalimat tersebut menjadi kalimat efektif adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Menambahkan tanda koma setelah kata 'itu'."
+    },
+    {
+      "id": "B",
+      "text": "Menghapus kata 'Dalam' di awal kalimat."
+    },
+    {
+      "id": "C",
+      "text": "Mengganti kata 'berbagai' menjadi 'semua'."
+    },
+    {
+      "id": "D",
+      "text": "Menambahkan kata 'yang' sebelum 'menjelaskan'."
+    },
+    {
+      "id": "E",
+      "text": "Mengubah kata 'untuk' menjadi 'agar supaya'."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Cari unsur Subjek (S) dan Predikat (P) pada kalimat tersebut.",
+    "Kata depan 'Dalam' membuat frasa 'Dalam laporan tahunan itu' berfungsi sebagai Keterangan, sehingga kalimat kehilangan Subjek."
+  ],
+  "explanation": {
+    "concept": "Kelengkapan unsur Subjek–Predikat sebagai syarat utama kalimat efektif.",
+    "steps": [
+      "Predikat kalimat adalah 'menjelaskan' (kata kerja aktif transitif).",
+      "Frasa 'Dalam laporan tahunan itu' diawali preposisi 'Dalam', sehingga berstatus Keterangan dan tidak bisa menjadi Subjek.",
+      "Menghapus 'Dalam' mengubah 'Laporan tahunan itu' menjadi Subjek yang sah."
+    ],
+    "option_feedback": {
+      "A": "Menambahkan koma tidak memunculkan Subjek yang hilang.",
+      "C": "Mengganti 'berbagai' tidak memperbaiki struktur S–P.",
+      "D": "Menambahkan 'yang' justru membuat kalimat kehilangan Predikat juga.",
+      "E": "'Agar supaya' bersifat pleonasme (boros kata)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

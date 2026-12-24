@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0033",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 23,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Banyak pelajar meyakini bahwa memangkas waktu tidur demi mengulang materi semalam suntuk akan mendongkrak nilai ujian keesokan harinya. (2) Namun, temuan neurosains kognitif menunjukkan hal yang berbeda: selama fase tidur dalam (deep sleep) dan tidur REM, otak secara aktif menata ulang serta memperkuat koneksi sinapsis yang terbentuk saat belajar pada siang hari. (3) Proses ini disebut konsolidasi memori, yang memindahkan informasi dari penyimpanan jangka pendek di hipokampus menuju jaringan jangka panjang di korteks otak.\n\n(4) Dalam sebuah uji laboratorium kecil terhadap 48 siswa SMA, kelompok yang tidur 7–8 jam setelah mempelajari daftar kosakata baru mampu mengingat rata-rata 82% kata pada pagi hari, sementara kelompok yang hanya tidur 4 jam mengingat 59%. (5) Kendati demikian, para peneliti menegaskan bahwa durasi tidur saja tidak menjelaskan seluruh perbedaan prestasi akademik, karena kebiasaan belajar terjadwal, tingkat stres, dan asupan nutrisi turut berperan. (6) Mengingat jam masuk sekolah yang terlalu pagi kerap berbenturan dengan ritme biologis remaja yang cenderung mengantuk lebih larut, diskusi kebijakan pendidikan mulai menimbang perlunya penyesuaian jadwal belajar pagi."
+  },
+  "prompt": "Selisih persentase rata-rata kata yang diingat antara kelompok tidur 7–8 jam dan kelompok tidur 4 jam adalah ....",
+  "answer_key": "B",
+  "hints": [
+    "Ambil kedua angka persentase pada kalimat (4): 82% dan 59%.",
+    "Hitung selisihnya."
+  ],
+  "explanation": {
+    "concept": "Selisih poin persen = persentase kelompok A − persentase kelompok B.",
+    "steps": [
+      "82% − 59% = 23 poin persen (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "82 − 59 bukan 33.",
+      "C": "82 − 59 bukan 21.",
+      "D": "82 − 59 bukan 29.",
+      "E": "82 − 59 bukan 17."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "33 poin persen"
+    },
+    {
+      "id": "B",
+      "text": "23 poin persen"
+    },
+    {
+      "id": "C",
+      "text": "21 poin persen"
+    },
+    {
+      "id": "D",
+      "text": "29 poin persen"
+    },
+    {
+      "id": "E",
+      "text": "17 poin persen"
+    }
+  ]
+}

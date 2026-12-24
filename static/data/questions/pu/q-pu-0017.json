@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0017",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 7,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Pada suatu turnamen catur, setiap peserta yang menang di babak semifinal melaju ke babak final. Peserta yang kalah di semifinal bertanding memperebutkan juara ketiga. Tini adalah peserta semifinal yang tidak melaju ke babak final."
+  },
+  "prompt": "Berdasarkan aturan tersebut, tentukan apakah tiap pernyataan **Pasti Benar** atau **Tidak Pasti Benar**.",
+  "answer_key": {
+    "s1": "Pasti Benar",
+    "s2": "Tidak Pasti Benar",
+    "s3": "Pasti Benar"
+  },
+  "hints": [
+    "Gunakan kontraposisi untuk s1.",
+    "Memperebutkan juara ketiga berbeda dengan pasti memenangkannya!"
+  ],
+  "explanation": {
+    "concept": "Membedakan konsekuensi pasti dari hasil pertandingan yang masih belum diketahui.",
+    "steps": [
+      "s1: Menang semifinal $\\to$ final; tidak ke final $\\Rightarrow$ tidak menang. Pasti Benar.",
+      "s2: Tidak ada informasi hasil perebutan juara ketiga. Tidak Pasti Benar.",
+      "s3: Kalah semifinal $\\to$ bertanding perebutan juara ketiga. Pasti Benar."
+    ],
+    "statement_feedback": {
+      "s1": "Benar lewat kontraposisi premis pertama.",
+      "s2": "Bertanding bukan berarti otomatis menang.",
+      "s3": "Sesuai aturan kedua bagi peserta yang kalah semifinal."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Pasti Benar",
+    "Tidak Pasti Benar"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Tini tidak menang di babak semifinal."
+    },
+    {
+      "id": "s2",
+      "text": "Tini meraih gelar juara ketiga turnamen tersebut."
+    },
+    {
+      "id": "s3",
+      "text": "Tini bertanding memperebutkan juara ketiga (jika tidak ada hasil seri yang belum selesai)."
+    }
+  ]
+}

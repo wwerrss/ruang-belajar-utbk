@@ -1,0 +1,46 @@
+{
+  "id": "q-pk-0010",
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "isian_singkat",
+  "stimulus": {
+    "type": "text",
+    "content": "Dalam suatu kelas terdapat 36 siswa. Sebanyak 22 siswa gemar matematika, 18 siswa gemar fisika, dan 5 siswa tidak gemar keduanya."
+  },
+  "prompt": "Berapa banyak siswa yang gemar KEDUA pelajaran tersebut? (Tuliskan angka bulat)",
+  "answer_key": "9",
+  "acceptable_answers": [
+    "9"
+  ],
+  "input_placeholder": "Ketik jumlah siswa (angka bulat)",
+  "hints": [
+    "Gunakan prinsip inklusi-eksklusi himpunan: $n(S) = n(M) + n(F) - n(M \\cap F) + n(\\text{tidak keduanya})$.",
+    "Substitusikan $36 = 22 + 18 - x + 5$."
+  ],
+  "explanation": {
+    "concept": "Prinsip inklusi-eksklusi pada dua himpunan.",
+    "steps": [
+      "Siswa yang gemar minimal satu pelajaran = $36 - 5 = 31$ siswa.",
+      "Dengan rumus gabungan himpunan: $n(M \\cup F) = n(M) + n(F) - n(M \\cap F)$.",
+      "$31 = 22 + 18 - x \\Rightarrow 31 = 40 - x \\Rightarrow x = 9$ siswa."
+    ],
+    "option_feedback": {}
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

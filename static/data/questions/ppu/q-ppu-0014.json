@@ -1,0 +1,69 @@
+{
+  "id": "q-ppu-0014",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 4,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-imbuhan-frasa-inti",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Fenomena **hujan buatan** melalui teknologi modifikasi cuaca kian sering diandalkan ketika musim kemarau berkepanjangan mengancam lahan pertanian. (2) Pesawat penyemai menaburkan partikel higroskopis ke dalam awan potensial agar butiran uap air cepat berpadu hingga cukup berat menjadi hujan. (3) Namun, metode ini hanya efektif apabila terdapat bibit awan yang memadai di langit; ia tidak mampu menciptakan hujan dari udara yang sepenuhnya kering. (4) Oleh karena itu, modifikasi cuaca bukanlah solusi ajaib yang dapat menggantikan konservasi daerah tangkapan air. (5) Upaya jangka panjang seperti penghijauan hulu sungai tetap menjadi **benteng** utama ketersediaan air tanah."
+  },
+  "prompt": "Kalimat inti dari kalimat (4) (*Oleh karena itu, modifikasi cuaca bukanlah solusi ajaib yang dapat menggantikan konservasi daerah tangkapan air*) adalah ....",
+  "answer_key": "D",
+  "hints": [
+    "Buang konjungsi antarkalimat (*Oleh karena itu,*), kata sifat (*ajaib*), dan klausa perluasan (*yang dapat menggantikan ...*).",
+    "Prinsip kunci: Kalimat inti mempertahankan Subjek + Predikat inti (+ Objek/Pelengkap wajib) tanpa klausa perluasan."
+  ],
+  "explanation": {
+    "concept": "Kalimat inti mempertahankan Subjek + Predikat inti (+ Objek/Pelengkap wajib) tanpa klausa perluasan.",
+    "steps": [
+      "S = *modifikasi cuaca*, P = *bukanlah*, Pel = *solusi* → *Modifikasi cuaca bukanlah solusi.* (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Memotong subjek utama kalimat.",
+      "B": "Mengubah makna negatif kalimat asli menjadi afirmatif.",
+      "C": "Konjungsi tidak bisa menjadi subjek.",
+      "E": "Memutarbalikkan subjek dan objek."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Solusi ajaib menggantikan daerah."
+    },
+    {
+      "id": "B",
+      "text": "Modifikasi cuaca dapat menggantikan konservasi."
+    },
+    {
+      "id": "C",
+      "text": "Oleh karena itu bukanlah solusi."
+    },
+    {
+      "id": "D",
+      "text": "Modifikasi cuaca bukanlah solusi."
+    },
+    {
+      "id": "E",
+      "text": "Daerah tangkapan air menggantikan solusi."
+    }
+  ]
+}

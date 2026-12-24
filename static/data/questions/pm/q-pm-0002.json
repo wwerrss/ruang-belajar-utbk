@@ -1,0 +1,71 @@
+{
+  "id": "q-pm-0002",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Panitia kegiatan sekolah akan menyewa minibus untuk 86 peserta. Tersedia dua pilihan: Minibus A berkapasitas 15 orang dengan tarif Rp650.000 per unit, dan Minibus B berkapasitas 12 orang dengan tarif Rp540.000 per unit. Semua peserta wajib mendapat kursi."
+  },
+  "prompt": "Berapakah biaya sewa MINIMUM jika panitia boleh menggabungkan kedua jenis minibus?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Rp3.790.000"
+    },
+    {
+      "id": "B",
+      "text": "Rp3.810.000"
+    },
+    {
+      "id": "C",
+      "text": "Rp3.900.000"
+    },
+    {
+      "id": "D",
+      "text": "Rp3.930.000"
+    },
+    {
+      "id": "E",
+      "text": "Rp4.320.000"
+    }
+  ],
+  "answer_key": "A",
+  "hints": [
+    "Cek biaya per kursi dulu: Minibus A lebih hemat (~Rp43.333/kursi) dibanding Minibus B (Rp45.000/kursi).",
+    "Coba maksimalkan Minibus A: jika 6 unit A → 90 kursi (Rp3.900.000). Bagaimana jika 5 unit A (75 kursi) ditambah 1 unit B (12 kursi)?",
+    "Hitung total kursi dan biaya kombinasi 5 unit A + 1 unit B."
+  ],
+  "explanation": {
+    "concept": "Optimasi biaya dengan kendala kapasitas bulat (integer programming sederhana).",
+    "steps": [
+      "Biaya per kursi Minibus A (650.000/15 ≈ 43.333) lebih murah daripada Minibus B (540.000/12 = 45.000).",
+      "Opsi 6 Minibus A: 6 × 15 = 90 kursi, biaya = 6 × 650.000 = Rp3.900.000.",
+      "Opsi 5 Minibus A + 1 Minibus B: 75 + 12 = 87 kursi (≥ 86), biaya = 5(650.000) + 540.000 = 3.250.000 + 540.000 = Rp3.790.000.",
+      "Opsi 4 Minibus A + 3 Minibus B: 60 + 36 = 96 kursi, biaya = Rp4.220.000 (lebih mahal).",
+      "Jadi biaya minimum adalah Rp3.790.000."
+    ],
+    "option_feedback": {
+      "B": "Rp3.810.000 tidak sesuai kombinasi tarif unit A dan B.",
+      "C": "Rp3.900.000 adalah biaya 6 Minibus A saja, belum optimal karena menyisakan 4 kursi kosong lebih mahal.",
+      "D": "Rp3.930.000 adalah biaya 1A + 6B (87 kursi), lebih mahal karena terlalu banyak unit B.",
+      "E": "Rp4.320.000 adalah biaya 8 Minibus B saja (96 kursi)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

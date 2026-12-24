@@ -1,0 +1,21 @@
+{
+  "name": "ruang-belajar-utbk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Platform edukasi mandiri gratis persiapan UTBK-SNBT (PWA Offline-First + Cloudflare Workers & D1).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/unit/*.mjs",
+    "test:content": "py -m unittest discover -s tests/content -v",
+    "validate": "py scripts/validate-content.py",
+    "build:data": "py scripts/build-question-index.py",
+    "build:drills": "py scripts/generate-parametric-bank.py",
+    "build": "py scripts/build-question-index.py && py scripts/build-dist.py",
+    "check": "py scripts/validate-content.py && py scripts/build-question-index.py && py scripts/build-dist.py && py -m unittest discover -s tests/content -v && npm test",
+    "dev:worker": "npx wrangler dev",
+    "db:migrate:local": "npx wrangler d1 migrations apply ruang-belajar-db --local",
+    "db:migrate:remote": "npx wrangler d1 migrations apply ruang-belajar-db --remote",
+    "deploy": "npm run build && npx wrangler deploy"
+  }
+}

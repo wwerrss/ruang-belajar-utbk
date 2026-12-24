@@ -1,0 +1,67 @@
+{
+  "id": "q-ppu-0003",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Frasa 'enam gerbong' pada kalimat 'Kereta lokal itu membawa enam gerbong menuju stasiun akhir' memiliki pola struktur bilangan + kata benda (Numeralia + Nomina)."
+  },
+  "prompt": "Manakah frasa berikut yang memiliki pola pembentukan PALING SERUPA dengan 'enam gerbong'?",
+  "options": [
+    {
+      "id": "A",
+      "text": "gerbong barang"
+    },
+    {
+      "id": "B",
+      "text": "tiga jembatan"
+    },
+    {
+      "id": "C",
+      "text": "menuju stasiun"
+    },
+    {
+      "id": "D",
+      "text": "stasiun baru"
+    },
+    {
+      "id": "E",
+      "text": "sangat panjang"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Identifikasi kelas kata penyusun 'enam gerbong': 'enam' adalah kata bilangan (numeralia) dan 'gerbong' adalah kata benda (nomina).",
+    "Cari opsi yang juga tersusun dari kata bilangan diikuti kata benda."
+  ],
+  "explanation": {
+    "concept": "Kesejajaran pola frasa (Numeralia + Nomina).",
+    "steps": [
+      "'Enam' (Numeralia) + 'gerbong' (Nomina).",
+      "'Tiga' (Numeralia) + 'jembatan' (Nomina) memiliki pola yang identik."
+    ],
+    "option_feedback": {
+      "A": "'Gerbong barang' berpola Nomina + Nomina.",
+      "C": "'Menuju stasiun' berpola Verba + Nomina.",
+      "D": "'Stasiun baru' berpola Nomina + Adjektiva.",
+      "E": "'Sangat panjang' berpola Adverbia + Adjektiva."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

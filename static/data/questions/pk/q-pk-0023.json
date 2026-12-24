@@ -1,0 +1,72 @@
+{
+  "id": "q-pk-0023",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 13,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Lima bilangan bulat diberikan sebagai data: $4, 6, 8, 10, x$, dengan rata-rata hitung sebesar $8$.\n- Kuantitas $P = x$\n- Kuantitas $Q = 12$"
+  },
+  "prompt": "Manakah hubungan yang benar antara kuantitas $P$ dan $Q$?",
+  "answer_key": "C",
+  "hints": [
+    "Jumlah seluruh data = $5 \\times 8 = 40$.",
+    "Prinsip kunci: Nilai datum yang hilang diperoleh dari selisih total data dan jumlah datum yang diketahui."
+  ],
+  "explanation": {
+    "concept": "Nilai datum yang hilang diperoleh dari selisih total data dan jumlah datum yang diketahui.",
+    "steps": [
+      "$4 + 6 + 8 + 10 + x = 5 \\times 8 = 40$.",
+      "$28 + x = 40 \\Rightarrow x = 12$.",
+      "Jadi $P = Q = 12$ (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Salah mengira $x > 12$.",
+      "B": "Salah mengira $x < 12$.",
+      "D": "Nilai $x$ ditentukan secara unik oleh rata-rata.",
+      "E": "$P$ dan $Q$ bilangan real."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "perbandingan_pq",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kuantitas P lebih besar daripada Q"
+    },
+    {
+      "id": "B",
+      "text": "Kuantitas Q lebih besar daripada P"
+    },
+    {
+      "id": "C",
+      "text": "Kuantitas P sama dengan Q"
+    },
+    {
+      "id": "D",
+      "text": "Informasi yang diberikan tidak cukup untuk memutuskan salah satu dari tiga pilihan di atas"
+    },
+    {
+      "id": "E",
+      "text": "Hubungan P dan Q tidak dapat dinyatakan dalam bilangan real"
+    }
+  ]
+}

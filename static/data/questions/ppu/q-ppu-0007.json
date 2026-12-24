@@ -1,0 +1,68 @@
+{
+  "id": "q-ppu-0007",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-imbuhan-frasa-inti",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Kalimat acuan: 'Warga bergotong royong merapikan area pemakaman umum sebelum musim penghujan tiba.'"
+  },
+  "prompt": "Imbuhan peN-an pada kata 'pemakaman' dalam kalimat tersebut memiliki kesamaan makna (menyatakan tempat) dengan kata berimbuhan peN-an dalam kalimat...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pencatatan data penduduk dilakukan setiap awal semester."
+    },
+    {
+      "id": "B",
+      "text": "Penghijauan lereng bukit mengurangi risiko longsor."
+    },
+    {
+      "id": "C",
+      "text": "Bus antarkota berhenti di terminal pemukiman baru."
+    },
+    {
+      "id": "D",
+      "text": "Pembacaan puisi berlangsung khidmat di aula sekolah."
+    },
+    {
+      "id": "E",
+      "text": "Pengiriman bantuan logistik sempat terkendala cuaca."
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Identifikasi fungsi 'pemakaman' dalam 'area pemakaman umum': berarti tempat memakamkan.",
+    "Bandingkan dengan arti proses/kegiatan pada opsi A, B, D, dan E."
+  ],
+  "explanation": {
+    "concept": "Makna gramatikal konfiks peN-an (proses vs tempat).",
+    "steps": [
+      "'Pemakaman' pada kalimat acuan bermakna tempat (lokasi memakamkan).",
+      "'Pemukiman' pada opsi C juga bermakna tempat/lokasi bermukim.",
+      "Opsi A, B, D, dan E bermakna proses/perbuatan mencatat, menghijaukan, membaca, dan mengirim."
+    ],
+    "option_feedback": {
+      "A": "'Pencatatan' menyatakan proses mencatat.",
+      "B": "'Penghijauan' menyatakan proses/perbuatan menghijaukan.",
+      "D": "'Pembacaan' menyatakan kegiatan/proses membaca.",
+      "E": "'Pengiriman' menyatakan proses mengirim."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-ppu-0001",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Di tengah derasnya arus informasi singkat di media sosial, kebiasaan membaca buku utuh sering dianggap lamban. Padahal, bacaan panjang melatih pembaca menimbang konteks sebelum mengambil sikap."
+  },
+  "prompt": "Makna kata 'menimbang' pada kalimat kedua paling dekat dengan...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Mengukur bobot fisik suatu benda"
+    },
+    {
+      "id": "B",
+      "text": "Mempertimbangkan secara cermat"
+    },
+    {
+      "id": "C",
+      "text": "Menghitung jumlah halaman bacaan"
+    },
+    {
+      "id": "D",
+      "text": "Menunda keputusan tanpa batas waktu"
+    },
+    {
+      "id": "E",
+      "text": "Membandingkan harga buku cetak"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Perhatikan objek yang mengikuti kata 'menimbang', yaitu 'konteks sebelum mengambil sikap'.",
+    "Apakah 'konteks' memiliki berat fisik, atau merupakan gagasan yang perlu dipikirkan matang-matang?"
+  ],
+  "explanation": {
+    "concept": "Makna kontekstual kata polisemi ditentukan oleh objek dan gagasan kalimat.",
+    "steps": [
+      "Kata 'menimbang' diikuti oleh 'konteks sebelum mengambil sikap'.",
+      "Dalam konteks pengambilan sikap, 'menimbang' bermakna memikirkan dan menilai baik-buruk atau relevansinya secara cermat."
+    ],
+    "option_feedback": {
+      "A": "Ini adalah makna harfiah, tidak sesuai dengan objek abstrak 'konteks'.",
+      "C": "Teks membahas kedalaman pemahaman, bukan hitungan halaman.",
+      "D": "Mempertimbangkan konteks bukan berarti menunda tanpa batas.",
+      "E": "Tidak ada pembahasan mengenai harga buku dalam teks."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

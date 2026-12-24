@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0001",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Semua anggota klub sains yang mengikuti lomba nasional wajib menyerahkan laporan eksperimen sebelum Jumat. Sebagian anggota klub sains adalah siswa kelas XI. Dini adalah anggota klub sains yang belum menyerahkan laporan eksperimen hingga Jumat malam."
+  },
+  "prompt": "Berdasarkan informasi tersebut, simpulan mana yang PASTI benar?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Dini bukan siswa kelas XI."
+    },
+    {
+      "id": "B",
+      "text": "Dini tidak mengikuti lomba nasional."
+    },
+    {
+      "id": "C",
+      "text": "Sebagian siswa kelas XI tidak mengikuti lomba nasional."
+    },
+    {
+      "id": "D",
+      "text": "Semua siswa kelas XI yang ikut klub sains menyerahkan laporan."
+    },
+    {
+      "id": "E",
+      "text": "Dini akan dikeluarkan dari klub sains."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Ubah kalimat pertama menjadi bentuk syarat: 'Jika mengikuti lomba nasional (P), maka wajib menyerahkan laporan sebelum Jumat (Q)'.",
+    "Cocokkan kondisi Dini dengan Q: Dini belum menyerahkan laporan hingga Jumat malam (berarti bukan Q).",
+    "Gunakan kontraposisi: jika bukan Q terjadi, maka bukan P pasti terjadi."
+  ],
+  "explanation": {
+    "concept": "Kontraposisi pada logika deduktif: pernyataan 'Jika P, maka Q' selalu setara dengan 'Jika bukan Q, maka bukan P'.",
+    "steps": [
+      "Premis 1: Mengikuti lomba nasional (P) → Menyerahkan laporan sebelum Jumat (Q).",
+      "Fakta Dini: Belum menyerahkan laporan hingga Jumat malam (¬Q).",
+      "Karena ¬Q benar, maka ¬P pasti benar: Dini tidak mengikuti lomba nasional."
+    ],
+    "option_feedback": {
+      "A": "Tidak ada informasi yang memastikan apakah Dini kelas XI atau bukan.",
+      "C": "Kita tidak tahu apakah Dini termasuk siswa kelas XI atau kelas lain.",
+      "D": "Premis tidak menyatakan semua siswa kelas XI ikut lomba nasional.",
+      "E": "Konsekuensi sanksi tidak pernah disebutkan dalam teks."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

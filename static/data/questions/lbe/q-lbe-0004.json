@@ -1,0 +1,67 @@
+{
+  "id": "q-lbe-0004",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Remote internships have widened opportunities for university students living outside major capitals, allowing them to collaborate with national teams without relocating. Nevertheless, mentors note that interns working entirely online sometimes miss informal learning moments that happen naturally in shared offices. Hybrid onboarding during the first week has emerged as a practical compromise."
+  },
+  "prompt": "Which of the following can be VALIDLY inferred from the passage?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Remote internships offer no benefits to students outside capital cities."
+    },
+    {
+      "id": "B",
+      "text": "Mentors believe online interns are less talented than in-person interns."
+    },
+    {
+      "id": "C",
+      "text": "Combining brief in-person interaction with remote work can help address the limits of fully online internships."
+    },
+    {
+      "id": "D",
+      "text": "All companies have banned fully remote internships."
+    },
+    {
+      "id": "E",
+      "text": "Relocating to a capital city is free for every university student."
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Focus on the problem in sentence 2 ('miss informal learning moments') and the response in sentence 3 ('Hybrid onboarding... as a practical compromise').",
+    "Eliminate extreme options containing words like 'no benefits' or 'All companies'."
+  ],
+  "explanation": {
+    "concept": "Drawing a measured inference supported directly by the passage's problem-solution structure.",
+    "steps": [
+      "Sentence 2 explains a drawback of 100% online internships (fewer informal learning moments).",
+      "Sentence 3 presents hybrid onboarding in week one as a practical compromise, supporting option C."
+    ],
+    "option_feedback": {
+      "A": "Directly contradicts sentence 1, which highlights widened opportunities.",
+      "B": "Mentors mention missed informal moments, never lack of talent.",
+      "D": "The passage never claims companies banned remote internships.",
+      "E": "Relocation cost is implied to be a barrier, not free."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "q-pm-0022",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 12,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Koperasi kopi sangrai mencatat biaya tetap bulanan sebesar **Rp1.200.000** (sewa alat dan listrik), biaya bahan & kemasan **Rp25.000 per bungkus**, serta harga jual **Rp45.000 per bungkus**."
+  },
+  "prompt": "Manakah **pernyataan yang BENAR** mengenai target keuntungan koperasi pada harga normal? (Pilih semua yang benar.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "hints": [
+    "Uji nilai E: pendapatan kotor BEP = $60 \\times 45.000 = \\text{Rp}2.700.000$.",
+    "Prinsip kunci: Evaluasi sensitivitas BEP dan laba terhadap perubahan volume serta biaya tetap."
+  ],
+  "explanation": {
+    "concept": "Evaluasi sensitivitas BEP dan laba terhadap perubahan volume serta biaya tetap.",
+    "steps": [
+      "A: $50(20k)-1,2jt = -200k$. B: $110(20k)-1,2jt = 1jt$. C: $10 \\times 20k = 200k$. D: $1jt/20k = 50$."
+    ],
+    "option_feedback": {
+      "A": "Benar, rugi Rp200.000.",
+      "B": "Benar, tepat Rp1.000.000.",
+      "C": "Benar, margin kontribusi Rp20.000/bungkus.",
+      "D": "Benar, Rp1.000.000 ÷ Rp20.000 = 50.",
+      "E": "Salah, Rp1.200.000 adalah biaya tetap; omzet BEP Rp2.700.000."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Menjual 50 bungkus masih mengakibatkan rugi Rp200.000."
+    },
+    {
+      "id": "B",
+      "text": "Menjual 110 bungkus menghasilkan laba tepat Rp1.000.000."
+    },
+    {
+      "id": "C",
+      "text": "Setiap tambahan 10 bungkus di atas BEP menambah laba sebesar Rp200.000."
+    },
+    {
+      "id": "D",
+      "text": "Jika biaya tetap turun menjadi Rp1.000.000, titik impas menjadi 50 bungkus."
+    },
+    {
+      "id": "E",
+      "text": "Pendapatan kotor pada titik impas sama dengan Rp1.200.000."
+    }
+  ]
+}

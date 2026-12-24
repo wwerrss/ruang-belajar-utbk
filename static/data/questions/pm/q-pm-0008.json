@@ -1,0 +1,67 @@
+{
+  "id": "q-pm-0008",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Sebuah tempat fotokopi dan cetak tugas menawarkan dua skema harga cetak warna:\n• Paket A: Biaya cetak tetap Rp10.000 per pesanan ditambah Rp800 per lembar.\n• Paket B: Tanpa biaya tetap, tarif Rp1.200 per lembar untuk 20 lembar pertama, dan Rp700 per lembar untuk setiap lembar berikutnya di atas 20 lembar."
+  },
+  "prompt": "Tentukan apakah setiap pernyataan perbandingan biaya berikut BENAR atau SALAH!",
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Untuk mencetak tepat 20 lembar, Paket A lebih mahal Rp2.000 dibandingkan Paket B."
+    },
+    {
+      "id": "S2",
+      "text": "Untuk mencetak 50 lembar, total biaya Paket B adalah Rp45.000."
+    },
+    {
+      "id": "S3",
+      "text": "Untuk mencetak 10 lembar, Paket A lebih murah dibandingkan Paket B."
+    }
+  ],
+  "answer_key": {
+    "S1": "Benar",
+    "S2": "Benar",
+    "S3": "Salah"
+  },
+  "hints": [
+    "Uji masing-masing nilai $n$ ($20$, $50$, $10$) ke kedua model tarif Paket A dan Paket B.",
+    "Pada Paket B untuk $50$ lembar: $20$ lembar pertama bertarif Rp1.200, sedangkan $30$ lembar sisanya bertarif Rp700."
+  ],
+  "explanation": {
+    "concept": "Pemodelan dan perbandingan dua fungsi tarif linear sepotong-sepotong (piecewise).",
+    "steps": [
+      "Untuk 20 lembar: Paket A = $10.000 + 20(800) = 26.000$; Paket B = $20(1.200) = 24.000$. Selisih = Rp2.000 (Paket A lebih mahal) ⇒ S1 Benar.",
+      "Untuk 50 lembar Paket B: $20(1.200) + 30(700) = 24.000 + 21.000 = 45.000$ ⇒ S2 Benar.",
+      "Untuk 10 lembar: Paket A = $10.000 + 8.000 = 18.000$; Paket B = $10(1.200) = 12.000$. Paket A lebih mahal, bukan lebih murah ⇒ S3 Salah."
+    ],
+    "statement_feedback": {
+      "S1": "Benar: Rp26.000 − Rp24.000 = Rp2.000.",
+      "S2": "Benar: 20×1.200 + 30×700 = 24.000 + 21.000 = Rp45.000.",
+      "S3": "Salah: pada 10 lembar, Paket A (Rp18.000) jauh lebih mahal daripada Paket B (Rp12.000)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "pu-deduktif",
+    "subtest_id": "pu",
+    "area": "Penalaran Umum",
+    "name": "Penalaran Deduktif & Analitik",
+    "description": "Menarik simpulan yang pasti benar dari premis serta menyusun urutan atau syarat kombinasi analitik tanpa asumsi liar.",
+    "indicators": [
+      "Mengidentifikasi premis mayor, premis minor, dan batas klaim",
+      "Membedakan simpulan sah dari konvers/invers keliru dan menata urutan syarat"
+    ]
+  },
+  {
+    "id": "pu-induktif-kuantitatif",
+    "subtest_id": "pu",
+    "area": "Penalaran Umum",
+    "name": "Pola Induktif, Evaluasi Argumen, & Penalaran Kuantitatif",
+    "description": "Menemukan pola bilangan/data, mengevaluasi penguatan/pelemahan argumen, dan menganalisis proporsi numerik sederhana.",
+    "indicators": [
+      "Menemukan aturan perubahan pada deret atau tabel sederhana",
+      "Menentukan pernyataan yang paling memperkuat atau memperlemah argumen"
+    ]
+  },
+  {
+    "id": "ppu-makna-konteks",
+    "subtest_id": "ppu",
+    "area": "Pengetahuan dan Pemahaman Umum",
+    "name": "Makna Kata, Imbuhan, & Pola Frasa",
+    "description": "Menentukan makna kata/frasa berdasarkan konteks kalimat serta mengidentifikasi kesamaan imbuhan dan pola struktur frasa.",
+    "indicators": [
+      "Menentukan sinonim kontekstual atau makna kias dalam paragraf",
+      "Mengenali kesamaan fungsi imbuhan dan pola frasa (mis. Num + Nom)"
+    ]
+  },
+  {
+    "id": "ppu-hubungan-gagasan",
+    "subtest_id": "ppu",
+    "area": "Pengetahuan dan Pemahaman Umum",
+    "name": "Hubungan Antarkalimat & Kalimat Inti",
+    "description": "Mengidentifikasi fungsi konjungsi, kalimat inti dari kalimat majemuk bertingkat, serta hubungan logis antarbagian paragraf.",
+    "indicators": [
+      "Menentukan peran suatu kalimat terhadap kalimat sebelumnya",
+      "Meringkas kalimat panjang menjadi inti S–P(–O) yang tetap utuh maknanya"
+    ]
+  },
+  {
+    "id": "pbm-kalimat-efektif",
+    "subtest_id": "pbm",
+    "area": "Pemahaman Bacaan dan Menulis",
+    "name": "Kalimat Efektif & Struktur S–P–O–K–Pel",
+    "description": "Menyusun dan menyunting kalimat agar hemat, logis, sejajar, dan memiliki subjek-predikat serta pola fungsi yang tepat.",
+    "indicators": [
+      "Mendeteksi kalimat tanpa subjek atau predikat akibat preposisi keliru",
+      "Menentukan pola kalimat dan kesejajaran bentuk kata dalam perincian"
+    ]
+  },
+  {
+    "id": "pbm-ejaan-tandabaca",
+    "subtest_id": "pbm",
+    "area": "Pemahaman Bacaan dan Menulis",
+    "name": "EYD V, Tanda Baca, Kepaduan Paragraf, & Judul",
+    "description": "Menerapkan kaidah EYD V, kepaduan kalimat dalam paragraf, serta penentuan judul yang tepat dan baku.",
+    "indicators": [
+      "Membedakan preposisi 'di/ke' dengan prefiks 'di-/ke-' dan penulisan judul baku",
+      "Menerapkan tanda koma dan menyunting kalimat sumbang dalam paragraf"
+    ]
+  },
+  {
+    "id": "pk-aljabar-bilangan",
+    "subtest_id": "pk",
+    "area": "Pengetahuan Kuantitatif",
+    "name": "Operasi Bilangan, Aljabar, & Perbandingan Kuantitatif",
+    "description": "Mengolah persamaan/pertidaksamaan, fungsi sederhana, sifat bilangan, serta membandingkan kuantitas P dan Q.",
+    "indicators": [
+      "Menyelesaikan SPLDV, selisih kuadrat, fungsi, dan pertidaksamaan dasar",
+      "Menentukan hubungan kuantitas P vs Q secara tepat tanpa asumsi sempit"
+    ]
+  },
+  {
+    "id": "pk-geometri-statistika",
+    "subtest_id": "pk",
+    "area": "Pengetahuan Kuantitatif",
+    "name": "Geometri Datar, Statistika, Peluang, & Kecukupan Data",
+    "description": "Menghitung luas/sudut bangun datar, ukuran pemusatan, peluang, serta menguji kecukupan pernyataan (1) dan (2).",
+    "indicators": [
+      "Menghitung sudut/luas bangun datar, rata-rata gabungan, dan peluang kejadian",
+      "Menguji kecukupan pernyataan (1) dan (2) secara mandiri maupun gabungan"
+    ]
+  },
+  {
+    "id": "lbi-inferensi-evaluasi",
+    "subtest_id": "lbi",
+    "area": "Literasi dalam Bahasa Indonesia",
+    "name": "Fakta vs Opini, Bukti Teks, & Inferensi Bacaan",
+    "description": "Membedakan fakta dari opini dan menarik simpulan yang didukung bukti eksplisit dalam teks informasi maupun sastra.",
+    "indicators": [
+      "Memilih pernyataan yang paling didukung bukti teks tanpa melebih-lebihkan",
+      "Memilah kalimat fakta berbasis data dari opini atau anjuran penulis"
+    ]
+  },
+  {
+    "id": "lbi-evaluasi-data-argumen",
+    "subtest_id": "lbi",
+    "area": "Literasi dalam Bahasa Indonesia",
+    "name": "Evaluasi Kelemahan Argumen & Interpretasi Data Teks",
+    "description": "Menilai validitas klaim penulis terhadap tabel/grafik serta mendeteksi celah logika atau informasi yang tidak tercantum.",
+    "indicators": [
+      "Mengidentifikasi kelemahan klaim kausalitas tanpa data kontrol pembanding",
+      "Mencocokkan pernyataan kompleks dengan fakta teks dan data tabel"
+    ]
+  },
+  {
+    "id": "lbe-reading-inference",
+    "subtest_id": "lbe",
+    "area": "Literasi dalam Bahasa Inggris",
+    "name": "Main Idea, Author's Tone, & Valid Inference",
+    "description": "Menangkap gagasan utama, sikap/nada penulis, dan makna tersirat dalam teks berbahasa Inggris.",
+    "indicators": [
+      "Identify the author's primary purpose or attitude from textual cues",
+      "Draw valid inferences strictly grounded in the English passage"
+    ]
+  },
+  {
+    "id": "lbe-vocab-paired-texts",
+    "subtest_id": "lbe",
+    "area": "Literasi dalam Bahasa Inggris",
+    "name": "Vocabulary-in-Context & Multi-Text Comparison",
+    "description": "Menafsirkan kosakata/rujukan berdasarkan konteks serta membandingkan sudut pandang dua teks atau opini pembaca.",
+    "indicators": [
+      "Determine contextual meaning of academic words and pronoun references",
+      "Compare points of agreement or contrast across two passages"
+    ]
+  },
+  {
+    "id": "pm-pemodelan-nyata",
+    "subtest_id": "pm",
+    "area": "Penalaran Matematika",
+    "name": "Pemodelan Tarif, Optimasi, & Pertumbuhan",
+    "description": "Menerjemahkan situasi sehari-hari (tarif progresif, kapasitas, pembobotan, pertumbuhan persentase) menjadi model matematis.",
+    "indicators": [
+      "Menyusun model tarif bertingkat atau optimasi biaya dari deskripsi masalah",
+      "Menghitung pertumbuhan persentase berantai dan pembobotan skor"
+    ]
+  },
+  {
+    "id": "pm-geometri-peluang-data",
+    "subtest_id": "pm",
+    "area": "Penalaran Matematika",
+    "name": "Geometri Terapan, Peluang Kontekstual, & Grafik",
+    "description": "Menerapkan luas/volume/skala, laju tempuh, peluang praktis, dan pembacaan tabel/grafik untuk mengambil keputusan.",
+    "indicators": [
+      "Menghitung kebutuhan bahan/kapasitas pada konteks bangun datar dan ruang",
+      "Menginterpretasikan tabel atau grafik tren untuk menjawab pertanyaan konteks"
+    ]
+  }
+]

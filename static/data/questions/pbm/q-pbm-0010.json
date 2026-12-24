@@ -1,0 +1,68 @@
+{
+  "id": "q-pbm-0010",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Penggunaan transportasi sepeda ke sekolah mulai digiatkan di beberapa kota ramah pelajar. (2) [ ... ] (3) Oleh karena itu, pemerintah daerah perlu menyiapkan jalur khusus sepeda yang terpisah dari kendaraan bermotor."
+  },
+  "prompt": "Kalimat yang PALING TEPAT untuk mengisi bagian rumpang (2) agar paragraf padu adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Harga sepeda lipat impor di toko daring mengalami kenaikan tajam tahun lalu."
+    },
+    {
+      "id": "B",
+      "text": "Namun, banyak siswa masih khawatir soal keselamatan karena harus berbagi lajur dengan truk dan bus."
+    },
+    {
+      "id": "C",
+      "text": "Selain itu, pelajar tingkat akhir biasanya fokus mempersiapkan ujian masuk perguruan tinggi."
+    },
+    {
+      "id": "D",
+      "text": "Dengan demikian, semua jalan raya di pusat kota sebaiknya ditutup total bagi mobil."
+    },
+    {
+      "id": "E",
+      "text": "Sebaliknya, tempat parkir motor di sekolah justru semakin diperluas."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Baca kalimat (3): 'Oleh karena itu, pemerintah daerah perlu menyiapkan jalur khusus sepeda yang terpisah...'",
+    "Kalimat (2) harus menjadi alasan langsung mengapa jalur khusus yang terpisah dari kendaraan bermotor diperlukan."
+  ],
+  "explanation": {
+    "concept": "Melengkapi paragraf rumpang berdasarkan keterkaitan sebab-akibat antarkalimat.",
+    "steps": [
+      "Kalimat (1) memperkenalkan tren bersepeda ke sekolah.",
+      "Kalimat (3) mengusulkan solusi berupa 'jalur khusus sepeda yang terpisah dari kendaraan bermotor'.",
+      "Kalimat (2) yang logis menjembatani keduanya adalah kendala keselamatan berbagi lajur dengan kendaraan bermotor (opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Membahas harga sepeda impor, tidak relevan dengan jalur khusus sepeda.",
+      "C": "Membahas persiapan ujian perguruan tinggi, menyimpang dari topik.",
+      "D": "Kalimat (3) sudah berkonjungsi 'Oleh karena itu', jadi (2) tidak cocok memakai simpulan 'Dengan demikian'.",
+      "E": "Bertolak belakang dengan kalimat (3) tentang jalur sepeda."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "q-lbi-0008",
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi",
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Penelitian terbaru di tiga muara sungai menemukan partikel mikroplastik di dalam tubuh 62% sampel kerang hijau yang dikumpulkan. Sebagian besar partikel tersebut berasal dari serat pakaian sintetis yang terbawa air cucian rumah tangga tanpa penyaringan, bukan semata-mata dari kantong plastik besar. Para peneliti menyarankan pemasangan filter serat mikro pada mesin cuci serta edukasi pengurangan tekstil sekali pakai, sembari menegaskan bahwa pemantauan jangka panjang diperlukan untuk menilai dampak pastinya bagi kesehatan konsumen."
+  },
+  "prompt": "Pilih SEMUA pernyataan yang DIDUKUNG SECARA SAH oleh isi bacaan tersebut!",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kantong plastik besar bukan satu-satunya sumber utama mikroplastik di tiga muara sungai yang diteliti."
+    },
+    {
+      "id": "B",
+      "text": "Seluruh kerang hijau di Indonesia dipastikan berbahaya jika dikonsumsi manusia."
+    },
+    {
+      "id": "C",
+      "text": "Air cucian pakaian berbahan sintetis berkontribusi terhadap pencemaran mikroplastik pada biota muara."
+    },
+    {
+      "id": "D",
+      "text": "Peneliti menilai masih diperlukan studi lanjutan untuk memastikan dampak jangka panjangnya pada kesehatan manusia."
+    },
+    {
+      "id": "E",
+      "text": "Pemasangan filter serat mikro telah terbukti menghapus 100% mikroplastik di sungai."
+    }
+  ],
+  "answer_key": [
+    "A",
+    "C",
+    "D"
+  ],
+  "hints": [
+    "Eliminasi pernyataan mutlak ('Seluruh kerang hijau di Indonesia', 'menghapus 100%').",
+    "Cocokkan masing-masing opsi dengan kalimat kedua dan kalimat ketiga teks."
+  ],
+  "explanation": {
+    "concept": "Uji 3 saringan bukti (cakupan, klaim ekstrem, dukungan kalimat eksplisit) pada teks sains populer.",
+    "steps": [
+      "A didukung teks: sebagian besar berasal dari serat sintetis, 'bukan semata-mata dari kantong plastik besar'.",
+      "B salah: melampaui cakupan sampel ('tiga muara sungai') dan belum terbukti dampaknya pada manusia.",
+      "C didukung teks: serat pakaian sintetis terbawa air cucian rumah tangga dan ditemukan di kerang muara.",
+      "D didukung teks: peneliti menegaskan 'pemantauan jangka panjang diperlukan untuk menilai dampak pastinya'.",
+      "E salah: filter baru sebatas saran, belum ada klaim menghapus 100%."
+    ],
+    "option_feedback": {
+      "A": "Didukung kalimat kedua bacaan.",
+      "B": "Overgeneralisasi ekstrem ('Seluruh... di Indonesia') yang ditolak kalimat terakhir.",
+      "C": "Didukung langsung oleh kalimat pertama dan kedua.",
+      "D": "Didukung kalimat terakhir mengenai perlunya pemantauan jangka panjang.",
+      "E": "Teks hanya menyarankan pemasangan filter, tidak mengklaim menghapus 100%."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

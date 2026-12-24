@@ -1,0 +1,109 @@
+{
+  "id": "q-lbi-0012",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 2,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "(1) Padang lamun di perairan pesisir dangkal sering luput dari perhatian dibandingkan hutan bakau atau terumbu karang, padahal ekosistem ini menyimpan cadangan karbon biru dalam sedimen dasar laut selama ratusan tahun. (2) Menurut kajian ekologi pesisir Nusantara tahun 2025, satu hektare padang lamun sehat mampu mengikat karbon organik di sedimen dengan laju tinggi sekaligus meredam energi gelombang sebelum menghantam pantai. (3) Sayangnya, pembangunan dermaga tanpa analisis arus serta sedimentasi dari limbah daratan membuat tutupan lamun di sejumlah teluk menyusut drastis dalam satu dekade terakhir.\n\n(4) Program rehabilitasi di tiga teluk percontohan mulai menunjukkan pemulihan bertahap setelah masyarakat pesisir menanam ulang tunas lamun bersama pembatasan jangkar kapal wisata. (5) Namun, pemulihan tutupan lamun tidak otomatis mengembalikan seluruh keanekaragaman biota dalam waktu singkat, karena ikan karang dan penyu hijau membutuhkan struktur akar serta kerapatan tajuk yang stabil. (6) Oleh sebab itu, pemerintah daerah sebaiknya menggabungkan perlindungan wilayah yang masih utuh dengan pengendalian limbah dari hulu, alih-alih semata-mata mengandalkan penanaman ulang.",
+    "table": {
+      "headers": [
+        "Lokasi Teluk",
+        "Luas Lamun 2021 (ha)",
+        "Luas Lamun 2025 (ha)",
+        "Laju Serap Karbon (ton C/ha/thn)",
+        "Status Perlindungan"
+      ],
+      "rows": [
+        [
+          "Teluk Biru",
+          "120",
+          "144",
+          "1,8",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Damar",
+          "200",
+          "170",
+          "1,5",
+          "Penanaman ulang saja"
+        ],
+        [
+          "Teluk Rimbun",
+          "80",
+          "92",
+          "2,0",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Senja",
+          "150",
+          "120",
+          "1,2",
+          "Tanpa intervensi"
+        ]
+      ]
+    }
+  },
+  "prompt": "Berdasarkan tabel data, tentukan apakah setiap pernyataan berikut **Sesuai** atau **Tidak Sesuai**.",
+  "answer_key": {
+    "s1": "Sesuai",
+    "s2": "Sesuai",
+    "s3": "Tidak Sesuai"
+  },
+  "hints": [
+    "Hitung persentase perubahan tiap teluk: (Luas 2025 - Luas 2021) / Luas 2021.",
+    "Kalikan Luas 2025 dengan Laju Serap Karbon untuk membandingkan total serapan tahunan."
+  ],
+  "explanation": {
+    "concept": "Evaluasi pernyataan kompleks terhadap data tabel memerlukan perhitungan rasio dan hasil kali yang cermat.",
+    "steps": [
+      "s1: Teluk Biru = +24/120 = +20%, Teluk Rimbun = +12/80 = +15%, Teluk Damar = -15%, Teluk Senja = -20%. Sesuai.",
+      "s2: Teluk Biru 2025 = 144 × 1,8 = 259,2 ton C/thn; Teluk Damar 2025 = 170 × 1,5 = 255,0 ton C/thn. Teluk Biru lebih besar. Sesuai.",
+      "s3: Baik Teluk Biru (+20%) maupun Teluk Rimbun (+15%) justru mengalami perluasan. Tidak Sesuai."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, kenaikan relatif Teluk Biru (+20%) melampaui Teluk Rimbun (+15%).",
+      "s2": "Benar, 259,2 ton C/thn lebih tinggi dari 255,0 ton C/thn.",
+      "s3": "Salah, keduanya justru meningkat luasnya antara 2021 dan 2025."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Sesuai",
+    "Tidak Sesuai"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Teluk Biru mencatat persentase kenaikan luas lamun terbesar dibandingkan teluk lainnya."
+    },
+    {
+      "id": "s2",
+      "text": "Total serapan karbon tahunan Teluk Biru pada tahun 2025 lebih besar daripada Teluk Damar."
+    },
+    {
+      "id": "s3",
+      "text": "Dua teluk yang menerapkan zona lindung dan kontrol limbah sama-sama mengalami penyusutan luas lamun."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "q-pm-0012",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 2,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "PDAM Tirta Sejuk memberlakukan tarif air bulanan progresif dengan biaya admin tetap sebesar **Rp15.000** seperti tercantum pada tabel berikut.",
+    "table": {
+      "headers": [
+        "Golongan Pemakaian",
+        "Tarif per m³"
+      ],
+      "rows": [
+        [
+          "1 – 10 m³ pertama",
+          "Rp3.000"
+        ],
+        [
+          "11 – 20 m³ berikutnya",
+          "Rp5.000"
+        ],
+        [
+          "Di atas 20 m³",
+          "Rp8.000"
+        ]
+      ]
+    }
+  },
+  "prompt": "Jika total tagihan air bulan ini sebesar **Rp175.000**, berapa m³ air yang digunakan? (Tuliskan angkanya saja.)",
+  "answer_key": "30",
+  "hints": [
+    "Tagihan untuk 20 m³ pertama = $15.000 + 30.000 + 50.000 = 95.000$.",
+    "Bagi sisa Rp80.000 dengan tarif di atas 20 m³ (Rp8.000/m³)."
+  ],
+  "explanation": {
+    "concept": "Penyelesaian invers tarif bertingkat mengurangi batas biaya tiap lapisan secara berurutan.",
+    "steps": [
+      "20 m³ pertama = Rp95.000.",
+      "Sisa biaya = $175.000 - 95.000 = \\text{Rp}80.000$.",
+      "Volume tambahan = $80.000 \\div 8.000 = 10\\text{ m}^3$. Total = $20 + 10 = 30\\text{ m}^3$."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 30",
+  "acceptable_answers": [
+    "30",
+    "30 m3"
+  ]
+}

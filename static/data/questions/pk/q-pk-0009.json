@@ -1,0 +1,67 @@
+{
+  "id": "q-pk-0009",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui dua fungsi pada bilangan real: $f(x) = 2x - 3$ dan $g(x) = x^2 + 1$."
+  },
+  "prompt": "Tentukan nilai kebenaran (BENAR atau SALAH) dari masing-masing pernyataan berikut!",
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Nilai fungsi komposisi $f(g(2))$ adalah $7$."
+    },
+    {
+      "id": "S2",
+      "text": "Nilai fungsi invers $f^{-1}(5)$ adalah $4$."
+    },
+    {
+      "id": "S3",
+      "text": "Nilai $g(-1)$ sama dengan $0$."
+    }
+  ],
+  "answer_key": {
+    "S1": "Benar",
+    "S2": "Benar",
+    "S3": "Salah"
+  },
+  "hints": [
+    "Untuk $f(g(2))$, hitung nilai $g(2)$ terlebih dahulu sebelum memasukkannya ke dalam $f$.",
+    "Untuk $f^{-1}(5)$, cari nilai $x$ yang memenuhi $f(x) = 5$. Ingat juga bahwa $(-1)^2 = +1$."
+  ],
+  "explanation": {
+    "concept": "Fungsi komposisi, fungsi invers, dan evaluasi kuadrat bilangan negatif.",
+    "steps": [
+      "S1: $g(2) = 2^2 + 1 = 5$, lalu $f(5) = 2(5) - 3 = 7$ (Benar).",
+      "S2: $f(x) = 5 \\Rightarrow 2x - 3 = 5 \\Rightarrow 2x = 8 \\Rightarrow x = 4$, jadi $f^{-1}(5) = 4$ (Benar).",
+      "S3: $g(-1) = (-1)^2 + 1 = 1 + 1 = 2 \\neq 0$ (Salah)."
+    ],
+    "statement_feedback": {
+      "S1": "Benar: $g(2)=5$ dan $f(5)=7$.",
+      "S2": "Benar: karena $f(4)=2(4)-3=5$, maka $f^{-1}(5)=4$.",
+      "S3": "Salah: $(-1)^2 = 1$, sehingga $g(-1) = 1 + 1 = 2$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

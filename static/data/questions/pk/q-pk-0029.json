@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0029",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 19,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui barisan geometri $2, 6, 18, 54, \\ldots$"
+  },
+  "prompt": "Tentukan nilai kebenaran setiap pernyataan berikut (**Benar** atau **Salah**).",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Benar",
+    "s3": "Salah"
+  },
+  "hints": [
+    "Rasio $r = U_2 / U_1$.",
+    "Jumlahkan $2 + 6 + 18 + 54 + 162$ secara langsung."
+  ],
+  "explanation": {
+    "concept": "Barisan dan deret geometri: $U_n = a r^{n-1}$ dan $S_n = \\frac{a(r^n-1)}{r-1}$.",
+    "steps": [
+      "s1: $6/2 = 3$. Benar.",
+      "s2: $54 \\times 3 = 162$. Benar.",
+      "s3: $2+6+18+54+162 = 242$, bukan $240$. Salah."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, tiap suku dikali 3.",
+      "s2": "Benar, $2 \\times 3^4 = 162$.",
+      "s3": "Salah, jumlah tepatnya adalah $242$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Rasio barisan tersebut adalah $r = 3$."
+    },
+    {
+      "id": "s2",
+      "text": "Suku ke-5 barisan ($U_5$) bernilai $162$."
+    },
+    {
+      "id": "s3",
+      "text": "Jumlah 5 suku pertama ($S_5$) adalah $240$."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "q-lbi-0011",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 1,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_table",
+    "content": "(1) Padang lamun di perairan pesisir dangkal sering luput dari perhatian dibandingkan hutan bakau atau terumbu karang, padahal ekosistem ini menyimpan cadangan karbon biru dalam sedimen dasar laut selama ratusan tahun. (2) Menurut kajian ekologi pesisir Nusantara tahun 2025, satu hektare padang lamun sehat mampu mengikat karbon organik di sedimen dengan laju tinggi sekaligus meredam energi gelombang sebelum menghantam pantai. (3) Sayangnya, pembangunan dermaga tanpa analisis arus serta sedimentasi dari limbah daratan membuat tutupan lamun di sejumlah teluk menyusut drastis dalam satu dekade terakhir.\n\n(4) Program rehabilitasi di tiga teluk percontohan mulai menunjukkan pemulihan bertahap setelah masyarakat pesisir menanam ulang tunas lamun bersama pembatasan jangkar kapal wisata. (5) Namun, pemulihan tutupan lamun tidak otomatis mengembalikan seluruh keanekaragaman biota dalam waktu singkat, karena ikan karang dan penyu hijau membutuhkan struktur akar serta kerapatan tajuk yang stabil. (6) Oleh sebab itu, pemerintah daerah sebaiknya menggabungkan perlindungan wilayah yang masih utuh dengan pengendalian limbah dari hulu, alih-alih semata-mata mengandalkan penanaman ulang.",
+    "table": {
+      "headers": [
+        "Lokasi Teluk",
+        "Luas Lamun 2021 (ha)",
+        "Luas Lamun 2025 (ha)",
+        "Laju Serap Karbon (ton C/ha/thn)",
+        "Status Perlindungan"
+      ],
+      "rows": [
+        [
+          "Teluk Biru",
+          "120",
+          "144",
+          "1,8",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Damar",
+          "200",
+          "170",
+          "1,5",
+          "Penanaman ulang saja"
+        ],
+        [
+          "Teluk Rimbun",
+          "80",
+          "92",
+          "2,0",
+          "Zona lindung + kontrol limbah"
+        ],
+        [
+          "Teluk Senja",
+          "150",
+          "120",
+          "1,2",
+          "Tanpa intervensi"
+        ]
+      ]
+    }
+  },
+  "prompt": "Gagasan utama paragraf kedua teks tersebut adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Perhatikan kalimat (4), (5), dan simpulan di kalimat (6) pada paragraf kedua.",
+    "Hindari opsi yang memakai kata ekstrem seperti 'selalu', 'satu-satunya', atau perbandingan yang tidak dibahas."
+  ],
+  "explanation": {
+    "concept": "Gagasan utama paragraf merangkum inti seluruh kalimat tanpa menambah klaim ekstrem.",
+    "steps": [
+      "Kalimat (4) menyebut pemulihan bertahap dari rehabilitasi.",
+      "Kalimat (5) menjelaskan pemulihan biota belum otomatis cepat.",
+      "Kalimat (6) menyimpulkan perlunya gabungan perlindungan wilayah utuh dan pengendalian limbah hulu (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Teks tidak pernah menyalahkan masyarakat pesisir sebagai satu-satunya pihak.",
+      "C": "Teks tidak merendahkan peran hutan bakau atau terumbu karang.",
+      "D": "Biaya pembatasan jangkar versus dermaga tidak dibahas dalam teks.",
+      "E": "Bertentangan dengan kalimat (5) yang menyatakan pemulihan biota tidak otomatis terjadi singkat."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Pemulihan padang lamun memerlukan waktu dan harus dipadukan dengan perlindungan wilayah serta pengendalian limbah."
+    },
+    {
+      "id": "B",
+      "text": "Masyarakat pesisir merupakan pihak satu-satunya yang bertanggung jawab atas kerusakan ekosistem teluk."
+    },
+    {
+      "id": "C",
+      "text": "Hutan bakau dan terumbu karang tidak lagi penting dibandingkan program rehabilitasi padang lamun."
+    },
+    {
+      "id": "D",
+      "text": "Pembatasan jangkar kapal wisata terbukti lebih mahal dibandingkan pembangunan dermaga baru."
+    },
+    {
+      "id": "E",
+      "text": "Penanaman ulang tunas lamun selalu berhasil mengembalikan seluruh spesies ikan karang dalam setahun."
+    }
+  ]
+}

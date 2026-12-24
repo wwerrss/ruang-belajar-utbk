@@ -1,0 +1,70 @@
+{
+  "id": "q-pm-0024",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 14,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Terminal Melati melayani tiga rute bus komuter dengan jadwal keberangkatan bersama pertama pada pukul **06.00**. Rute A berangkat tiap **12 menit**, Rute B tiap **18 menit**, dan Rute C tiap **24 menit**. Untuk perjalanan antarkota menuju Terminal Fajar yang berjarak **210 km**, bus ekspres dari Melati melaju dengan kecepatan rata-rata **60 km/jam**, sedangkan dari Fajar melaju **80 km/jam**."
+  },
+  "prompt": "Jika dua bus ekspres berangkat bersamaan pukul **08.00** dari Terminal Melati dan Terminal Fajar saling mendekat, pukul berapa keduanya **berpapasan**?",
+  "answer_key": "D",
+  "hints": [
+    "Waktu papasan = Jarak ÷ ($v_1 + v_2$).",
+    "Prinsip kunci: Dua benda saling mendekat menjumlahkan kecepatan relatifnya."
+  ],
+  "explanation": {
+    "concept": "Dua benda saling mendekat menjumlahkan kecepatan relatifnya.",
+    "steps": [
+      "$t = \\frac{210}{60 + 80} = \\frac{210}{140} = 1,5$ jam = 1 jam 30 menit.",
+      "08.00 + 1 jam 30 menit = **09.30** (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Hanya menempuh 140 km.",
+      "B": "Melebihi jarak 210 km.",
+      "C": "Menempuh 175 km.",
+      "E": "Salah membagi 210 dengan kecepatan salah satu bus."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "09.00"
+    },
+    {
+      "id": "B",
+      "text": "09.45"
+    },
+    {
+      "id": "C",
+      "text": "09.15"
+    },
+    {
+      "id": "D",
+      "text": "09.30"
+    },
+    {
+      "id": "E",
+      "text": "10.00"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0026",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 16,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Klaim peneliti: *\"Sekolah yang memasang tanaman hijau di koridor mencatat skor fokus belajar siswa lebih tinggi dibandingkan sekolah tanpa tanaman koridor.\"*"
+  },
+  "prompt": "Tentukan apakah setiap pernyataan berikut **Memperkuat** atau **Tidak Memperkuat** klaim tersebut.",
+  "answer_key": {
+    "s1": "Memperkuat",
+    "s2": "Tidak Memperkuat",
+    "s3": "Memperkuat"
+  },
+  "hints": [
+    "Variabel perancu seperti AC dan kelas lebih kecil justru melemahkan klaim kausalitas tanaman.",
+    "Desain sebelum-sesudah dengan kontrol variabel sama memperkuat klaim."
+  ],
+  "explanation": {
+    "concept": "Membedakan bukti terkendali yang memperkuat klaim dari variabel perancu yang melemahkan.",
+    "steps": [
+      "s1: Mengontrol guru dan materi → Memperkuat.",
+      "s2: Menghadirkan faktor alternatif (AC & rasio kelas) → Tidak Memperkuat (justru memperlemah).",
+      "s3: Mendukung mekanisme kenyamanan visual → Memperkuat."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, membandingkan sekolah yang sama mengendalikan banyak variabel.",
+      "s2": "Salah jika disebut memperkuat; ini justru variabel pengganggu.",
+      "s3": "Mendukung hubungan tanaman dan kenyamanan fokus membaca."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Memperkuat",
+    "Tidak Memperkuat"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Uji ulang pada sekolah yang sama sebelum dan sesudah pemasangan tanaman menunjukkan kenaikan skor fokus dengan guru serta materi yang sama."
+    },
+    {
+      "id": "s2",
+      "text": "Sekolah berkoridor hijau ternyata juga memiliki perpustakaan ber-AC dan jumlah siswa per kelas setengahnya."
+    },
+    {
+      "id": "s3",
+      "text": "Survei persepsi siswa menunjukkan ruangan bertanaman membuat mata terasa lebih sejuk saat membaca."
+    }
+  ]
+}

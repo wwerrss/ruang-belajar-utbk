@@ -1,0 +1,26 @@
+# Dependencies & build output
+node_modules/
+dist/
+.wrangler/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Private / local-only content packs
+local-packs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/

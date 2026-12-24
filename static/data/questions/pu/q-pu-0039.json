@@ -1,0 +1,70 @@
+{
+  "id": "q-pu-0039",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 29,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Harga dasar sebuah printer adalah Rp400.000. Toko memberi diskon **15%**, lalu mengenakan pajak **10%** dari harga setelah diskon."
+  },
+  "prompt": "Harga akhir yang harus dibayar pembeli adalah ....",
+  "answer_key": "B",
+  "hints": [
+    "Langkah 1: $400.000 \\times 0,85 = 340.000$.",
+    "Langkah 2: tambahkan 10% dari Rp340.000."
+  ],
+  "explanation": {
+    "concept": "Diskon dan pajak diterapkan secara berurutan terhadap basis harga berjalan.",
+    "steps": [
+      "Setelah diskon 15%: Rp340.000.",
+      "Setelah pajak 10%: $340.000 \\times 1,10 = \\text{Rp}374.000$ (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Salah kurangkan 10% langsung dari Rp400.000.",
+      "C": "Keliru memakai diskon bersih 5% ($400.000 \\times 0,95$).",
+      "D": "Salah basis pajak.",
+      "E": "Salah hitung $400.000 \\times 0,99$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Rp360.000"
+    },
+    {
+      "id": "B",
+      "text": "Rp374.000"
+    },
+    {
+      "id": "C",
+      "text": "Rp380.000"
+    },
+    {
+      "id": "D",
+      "text": "Rp385.000"
+    },
+    {
+      "id": "E",
+      "text": "Rp396.000"
+    }
+  ]
+}

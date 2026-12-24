@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0014",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 4,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Diberikan fungsi $f(x) = 2x - 3$ dan $g(x) = x^2 + 1$ untuk setiap bilangan real $x$."
+  },
+  "prompt": "Nilai dari $(f \\circ g)(2)$ adalah ....",
+  "answer_key": "B",
+  "hints": [
+    "$(f \\circ g)(2) = f(g(2))$.",
+    "Hitung $g(2)$ terlebih dahulu, lalu masukkan ke $f$."
+  ],
+  "explanation": {
+    "concept": "Komposisi fungsi dikerjakan dari fungsi bagian dalam ke bagian luar.",
+    "steps": [
+      "$g(2) = 2^2 + 1 = 5$.",
+      "$f(5) = 2(5) - 3 = 7$ (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Salah operasi di $f$: $2(5) + 1$.",
+      "C": "Baru menghitung nilai $g(2)$, belum disubstitusi ke $f$.",
+      "D": "Menghitung $(g \\circ f)(2) = g(1) = 2$ (urutan terbalik).",
+      "E": "Salah menjumlahkan menjadi $2(5) - 1$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "11"
+    },
+    {
+      "id": "B",
+      "text": "7"
+    },
+    {
+      "id": "C",
+      "text": "5"
+    },
+    {
+      "id": "D",
+      "text": "2"
+    },
+    {
+      "id": "E",
+      "text": "9"
+    }
+  ]
+}

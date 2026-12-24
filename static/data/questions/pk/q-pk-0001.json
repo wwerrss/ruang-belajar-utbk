@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0001",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui 2x + 3y = 19 dan x + y = 7."
+  },
+  "prompt": "Berapakah nilai dari 3x + 2y?",
+  "options": [
+    {
+      "id": "A",
+      "text": "16"
+    },
+    {
+      "id": "B",
+      "text": "17"
+    },
+    {
+      "id": "C",
+      "text": "18"
+    },
+    {
+      "id": "D",
+      "text": "19"
+    },
+    {
+      "id": "E",
+      "text": "20"
+    }
+  ],
+  "answer_key": "A",
+  "hints": [
+    "Gunakan x + y = 7 untuk mencari nilai y terlebih dahulu dengan mengurangkan 2(x + y) dari 2x + 3y.",
+    "Dari 2x + 3y = 19 dan 2x + 2y = 14, kita langsung dapat y = 5, lalu x = 2.",
+    "Substitusikan x = 2 dan y = 5 ke 3x + 2y."
+  ],
+  "explanation": {
+    "concept": "Eliminasi pada sistem persamaan linear dua variabel (SPLDV).",
+    "steps": [
+      "Kalikan persamaan kedua dengan 2: 2x + 2y = 14.",
+      "Kurangkan dari persamaan pertama: (2x + 3y) − (2x + 2y) = 19 − 14 ⇒ y = 5.",
+      "Substitusi ke x + y = 7 ⇒ x = 7 − 5 = 2.",
+      "Hitung 3x + 2y = 3(2) + 2(5) = 6 + 10 = 16."
+    ],
+    "option_feedback": {
+      "B": "17 muncul jika keliru menghitung 3(2) + 2(5) atau salah mencari x.",
+      "C": "18 hasil jika tertukar nilai x = 4 dan y = 3.",
+      "D": "19 adalah nilai 2x + 3y, bukan 3x + 2y.",
+      "E": "20 hasil jika menukar nilai x = 5 dan y = 2: 3(5)+2(2)=19, masih keliru."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

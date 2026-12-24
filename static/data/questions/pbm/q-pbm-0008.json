@@ -1,0 +1,67 @@
+{
+  "id": "q-pbm-0008",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Evaluasilah keefektifan ketiga kalimat berikut berdasarkan kejelasan Subjek–Predikat, kehematan kata, dan kesejajaran bentuk."
+  },
+  "prompt": "Tentukan apakah setiap kalimat berikut EFEKTIF atau TIDAK EFEKTIF!",
+  "columns": [
+    "Efektif",
+    "Tidak Efektif"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Para hadirin sekalian dimohon berdiri sejenak untuk menyanyikan lagu kebangsaan."
+    },
+    {
+      "id": "S2",
+      "text": "Tugas utama petugas perpustakaan adalah mendata buku baru, merapikan rak, dan melayani peminjaman."
+    },
+    {
+      "id": "S3",
+      "text": "Menurut pengamat pendidikan mengatakan bahwa literasi numerasi harus dilatih sejak dini."
+    }
+  ],
+  "answer_key": {
+    "S1": "Tidak Efektif",
+    "S2": "Efektif",
+    "S3": "Tidak Efektif"
+  },
+  "hints": [
+    "Pada S1, periksa apakah 'para', 'hadirin', dan 'sekalian' menyatakan jamak secara berlebihan (pleonasme).",
+    "Pada S3, periksa apakah kata depan 'Menurut' membuat kalimat kehilangan Subjek sebelum kata 'mengatakan'."
+  ],
+  "explanation": {
+    "concept": "Syarat kalimat efektif: kehematan, kesejajaran, dan kejelasan Subjek–Predikat.",
+    "steps": [
+      "S1 Tidak Efektif: terjadi pleonasme penjamakan ganda ('para hadirin sekalian' cukup 'Hadirin' saja).",
+      "S2 Efektif: rincian berimbuhan aktif me- seluruhnya sejajar (mendata, merapikan, melayani) dan struktur S–P jelas.",
+      "S3 Tidak Efektif: preposisi 'Menurut' di depan 'pengamat pendidikan' membuat kalimat tidak memiliki Subjek sebelum predikat 'mengatakan'."
+    ],
+    "statement_feedback": {
+      "S1": "Tidak Efektif: pleonasme pada 'para hadirin sekalian'.",
+      "S2": "Efektif: memiliki Subjek-Predikat jelas dan rincian sejajar.",
+      "S3": "Tidak Efektif: kehilangan Subjek akibat preposisi 'Menurut' dipasangkan dengan 'mengatakan'."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0002",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Belajar mandiri dengan jeda teratur (spaced practice) membantu memori jangka panjang bekerja lebih efisien dibandingkan belajar maraton semalam sebelum ujian. Meski belajar maraton kadang cukup untuk mengingat hafalan singkat keesokan harinya, sebagian besar informasi cenderung cepat hilang dalam beberapa hari."
+  },
+  "prompt": "Berdasarkan bacaan, mengapa penulis menilai belajar berjeda lebih unggul daripada belajar maraton?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Belajar maraton sama sekali tidak berguna untuk ujian keesokan harinya."
+    },
+    {
+      "id": "B",
+      "text": "Belajar berjeda tidak memerlukan latihan soal sama sekali."
+    },
+    {
+      "id": "C",
+      "text": "Belajar berjeda lebih efektif mempertahankan ingatan untuk jangka panjang."
+    },
+    {
+      "id": "D",
+      "text": "Belajar berjeda hanya cocok untuk pelajaran hafalan singkat."
+    },
+    {
+      "id": "E",
+      "text": "Belajar maraton membutuhkan waktu total lebih lama daripada belajar berjeda."
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Fokus pada kalimat pertama yang langsung membandingkan kedua metode belajar.",
+    "Perhatikan konsesi di kalimat kedua: belajar maraton 'kadang cukup untuk keesokan harinya', tetapi cepat hilang."
+  ],
+  "explanation": {
+    "concept": "Mengidentifikasi alasan utama argumen penulis dengan memperhatikan batasan konsesi.",
+    "steps": [
+      "Kalimat 1 menyatakan keunggulan spaced practice: memori jangka panjang bekerja lebih efisien.",
+      "Kalimat 2 menegaskan kelemahan belajar maraton: informasi cepat hilang dalam beberapa hari."
+    ],
+    "option_feedback": {
+      "A": "Terlalu ekstrem; teks mengakui belajar maraton kadang cukup untuk hafalan singkat keesokan harinya.",
+      "B": "Teks tidak menyatakan latihan soal tidak diperlukan.",
+      "D": "Justru sebaliknya, belajar maraton yang sebatas hafalan singkat.",
+      "E": "Teks tidak membandingkan total durasi belajar."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

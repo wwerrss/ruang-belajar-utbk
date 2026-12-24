@@ -1,0 +1,70 @@
+{
+  "id": "q-pbm-0020",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 10,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pada tahun 2025, tim peneliti dari universitas negeri merancang sensor kualitas udara berbiaya rendah yang mampu memantau partikel debu halus di persimpangan kota. (2) Alat itu dipasang dibeberapa titik rawan kemacetan, seperti kawasan pasar, terminal, dan area sekolah. (3) Data hasil pengukuran dikirimkan secara otomatis ke layar informasi publik sehingga warga dapat mengetahui kondisi udara harian. (4) Meskipun alat tersebut masih dalam tahap uji coba hasil awalnya cukup menjanjikan untuk mendukung kebijakan penghijauan. (5) Oleh karena itu, pemerintah kota berencana memperluas jaringan sensor tersebut pada tahun depan."
+  },
+  "prompt": "Periksa ketepatan penggunaan huruf kapital dan tanda baca dalam kalimat-kalimat berikut (**Benar** atau **Salah**).",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Benar",
+    "s3": "Salah"
+  },
+  "hints": [
+    "EYD V membedakan nama umum ('universitas negeri') dari nama diri ('Universitas Negeri ...').",
+    "Konjungsi antarkalimat di awal kalimat selalu diikuti tanda koma."
+  ],
+  "explanation": {
+    "concept": "Kaedah huruf kapital nama umum vs nama diri, larangan titik dua setelah *seperti*, dan koma sesudah konjungsi antarkalimat.",
+    "steps": [
+      "s1: Benar, bukan nama instansi spesifik.",
+      "s2: Benar, kata *seperti* tidak diikuti titik dua.",
+      "s3: Salah, *Oleh karena itu,* wajib diikuti tanda koma."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, nama jenis ditulis huruf kecil.",
+      "s2": "Benar, penggunaan *seperti* diikuti koma sebelumnya tanpa titik dua.",
+      "s3": "Salah, konjungsi antarkalimat wajib diikuti koma."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Penulisan *universitas negeri* pada kalimat (1) sudah tepat karena tidak merujuk pada nama diri lembaga tertentu."
+    },
+    {
+      "id": "s2",
+      "text": "Frasa *seperti kawasan pasar, terminal, dan area sekolah* pada kalimat (2) sudah benar tanpa tambahan tanda titik dua setelah *seperti*."
+    },
+    {
+      "id": "s3",
+      "text": "Konjungsi antarkalimat *Oleh karena itu* pada kalimat (5) tidak perlu diikuti tanda koma."
+    }
+  ]
+}

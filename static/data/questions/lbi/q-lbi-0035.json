@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0035",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 25,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Banyak pelajar meyakini bahwa memangkas waktu tidur demi mengulang materi semalam suntuk akan mendongkrak nilai ujian keesokan harinya. (2) Namun, temuan neurosains kognitif menunjukkan hal yang berbeda: selama fase tidur dalam (deep sleep) dan tidur REM, otak secara aktif menata ulang serta memperkuat koneksi sinapsis yang terbentuk saat belajar pada siang hari. (3) Proses ini disebut konsolidasi memori, yang memindahkan informasi dari penyimpanan jangka pendek di hipokampus menuju jaringan jangka panjang di korteks otak.\n\n(4) Dalam sebuah uji laboratorium kecil terhadap 48 siswa SMA, kelompok yang tidur 7–8 jam setelah mempelajari daftar kosakata baru mampu mengingat rata-rata 82% kata pada pagi hari, sementara kelompok yang hanya tidur 4 jam mengingat 59%. (5) Kendati demikian, para peneliti menegaskan bahwa durasi tidur saja tidak menjelaskan seluruh perbedaan prestasi akademik, karena kebiasaan belajar terjadwal, tingkat stres, dan asupan nutrisi turut berperan. (6) Mengingat jam masuk sekolah yang terlalu pagi kerap berbenturan dengan ritme biologis remaja yang cenderung mengantuk lebih larut, diskusi kebijakan pendidikan mulai menimbang perlunya penyesuaian jadwal belajar pagi."
+  },
+  "prompt": "Pernyataan yang paling akurat menggambarkan sikap kehati-hatian peneliti pada kalimat (5) adalah ....",
+  "answer_key": "D",
+  "hints": [
+    "Perhatikan kata 'Kendati demikian...' dan daftar faktor tambahan di kalimat (5).",
+    "Apakah peneliti membatalkan temuan atau memperluas perspektif faktor penyebab?"
+  ],
+  "explanation": {
+    "concept": "Sikap ilmiah yang hati-hati mengakui kontribusi faktor lain di luar variabel yang diteliti.",
+    "steps": [
+      "Kalimat (5) menyebutkan belajar terjadwal, stres, dan nutrisi turut berperan sehingga tidak semua perbedaan prestasi hanya akibat durasi tidur (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Tidak ada pembatalan uji coba dalam bacaan.",
+      "B": "Hubungan tidur dan konsolidasi tetap diakui sebagai temuan neurosains.",
+      "C": "Teks tidak mengklaim stres membantu memori.",
+      "E": "Justru disebut turut berperan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Mereka membatalkan hasil uji coba karena seluruh kelompok tidur 4 jam tidak hadir."
+    },
+    {
+      "id": "B",
+      "text": "Mereka menolak kemungkinan tidur berhubungan dengan daya ingat manusia."
+    },
+    {
+      "id": "C",
+      "text": "Mereka menganggap stres tinggi justru membantu konsolidasi memori jangka panjang."
+    },
+    {
+      "id": "D",
+      "text": "Mereka mengakui bahwa prestasi akademik bersifat multifaktorial, tidak hanya ditentukan durasi tidur."
+    },
+    {
+      "id": "E",
+      "text": "Mereka meyakini kebiasaan belajar terjadwal tidak berpengaruh sama sekali."
+    }
+  ]
+}

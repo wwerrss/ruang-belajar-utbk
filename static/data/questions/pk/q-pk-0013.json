@@ -1,0 +1,47 @@
+{
+  "id": "q-pk-0013",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 3,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan pola sisa pembagian perpangkatan bilangan 3 ketika dibagi 7."
+  },
+  "prompt": "Sisa pembagian $3^{2027}$ oleh $7$ adalah ....",
+  "answer_key": "5",
+  "hints": [
+    "Hitung $3^1, 3^2, 3^3, 3^4, 3^5, 3^6$ modulo 7 hingga ketemu sisa 1.",
+    "Bagi eksponen 2027 dengan panjang siklusnya (6)."
+  ],
+  "explanation": {
+    "concept": "Siklus perpangkatan modulo (Teorema Kecil Fermat): sisa $3^6$ dibagi $7$ adalah $1$, sehingga sisa berulang setiap 6 pangkat.",
+    "steps": [
+      "Sisa $3^n$ dibagi 7: $n=1: 3$, $n=2: 2$, $n=3: 6$, $n=4: 4$, $n=5: 5$, $n=6: 1$.",
+      "$2027 = 6 \\times 337 + 5$.",
+      "Maka sisa $3^{2027}$ sama dengan sisa $3^5 = 243$ dibagi 7, yaitu $5$."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 5",
+  "acceptable_answers": [
+    "5"
+  ]
+}

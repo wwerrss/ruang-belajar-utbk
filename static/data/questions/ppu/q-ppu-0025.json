@@ -1,0 +1,69 @@
+{
+  "id": "q-ppu-0025",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 15,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-imbuhan-frasa-inti",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di wilayah kepulauan terpencil, jaringan koperasi nelayan berperan sebagai penopang ekonomi keluarga. (2) Koperasi membeli hasil tangkapan anggota dengan harga transparan sehingga nelayan terhindar dari permainan tengkulak yang merugikan. (3) Selain itu, **tiga perahu fiber** bantuan bersama meningkatkan jangkauan tangkap secara aman saat ombak sedang bersahabat. (4) Keuntungan tahunan koperasi disisihkan sebagian untuk dana darurat perbaikan mesin perahu dan beasiswa anak nelayan. (5) Model solidaritas ekonomi semacam ini memperlihatkan bahwa kemandirian masyarakat dapat tumbuh dari kerja kolektif."
+  },
+  "prompt": "Frasa **tiga perahu fiber** pada kalimat (3) berpola `Num + Nom + Penjelas`. Frasa manakah yang **memiliki pola paling sama**?",
+  "answer_key": "C",
+  "hints": [
+    "Cari frasa yang diawali kata bilangan (numeralia), diikuti kata benda utama, lalu kata penjelas bahan/jenis.",
+    "Prinsip kunci: Pola frasa ditentukan oleh urutan kelas kata setiap unsurnya."
+  ],
+  "explanation": {
+    "concept": "Pola frasa ditentukan oleh urutan kelas kata setiap unsurnya.",
+    "steps": [
+      "*dua* (Num) + *meja* (Nom) + *kayu* (Nom penjelas bahan) tepat sejajar dengan *tiga* + *perahu* + *fiber* (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Pola Verba + Nom + Adj.",
+      "B": "Frasa preposisional.",
+      "D": "Frasa adjektiva.",
+      "E": "Frasa verbal + keterangan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "*membaca buku lama*"
+    },
+    {
+      "id": "B",
+      "text": "*di tepi pantai*"
+    },
+    {
+      "id": "C",
+      "text": "*dua meja kayu*"
+    },
+    {
+      "id": "D",
+      "text": "*sangat cepat sekali*"
+    },
+    {
+      "id": "E",
+      "text": "*pergi ke pasar*"
+    }
+  ]
+}

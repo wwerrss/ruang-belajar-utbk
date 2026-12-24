@@ -1,0 +1,67 @@
+{
+  "id": "q-pu-0003",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Seorang ekonom menyatakan bahwa penurunan minat belanja di pasar tradisional selama dua tahun terakhir terutama dipicu oleh kurangnya area parkir dan kebersihan los pasar, bukan semata-mata karena munculnya aplikasi belanja daring."
+  },
+  "prompt": "Manakah pernyataan berikut yang PALING MEMPERKUAT argumen ekonom tersebut?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pasar tradisional yang direnovasi dengan parkir luas dan sanitasi bersih mengalami kenaikan pengunjung 40% meski belanja daring tetap populer."
+    },
+    {
+      "id": "B",
+      "text": "Sebagian besar pembeli pasar tradisional berusia di atas 45 tahun."
+    },
+    {
+      "id": "C",
+      "text": "Harga bahan pokok di aplikasi belanja daring sering kali disertai promo gratis ongkir."
+    },
+    {
+      "id": "D",
+      "text": "Jumlah pengguna ponsel pintar di daerah tersebut meningkat pesat dalam dua tahun terakhir."
+    },
+    {
+      "id": "E",
+      "text": "Beberapa pedagang pasar tradisional mulai ikut berjualan di media sosial."
+    }
+  ],
+  "answer_key": "A",
+  "hints": [
+    "Identifikasi inti klaim ekonom: penyebab utama penurunan adalah parkir dan kebersihan, bukan semata belanja daring.",
+    "Pernyataan penguat harus menunjukkan bahwa ketika parkir dan kebersihan diperbaiki, pengunjung kembali naik walau belanja daring tetap ada."
+  ],
+  "explanation": {
+    "concept": "Memperkuat argumen sebab-akibat dengan bukti perubahan variabel penyebab yang menghasilkan efek sesuai klaim.",
+    "steps": [
+      "Klaim ekonom: faktor fisik pasar (parkir & kebersihan) adalah pemicu utama.",
+      "Opsi A menunjukkan bukti nyata: perbaikan parkir dan sanitasi menaikkan pengunjung 40% di tengah maraknya belanja daring."
+    ],
+    "option_feedback": {
+      "B": "Profil usia pembeli tidak membuktikan peran parkir atau kebersihan.",
+      "C": "Promo aplikasi daring justru mendukung argumen tandingan, bukan argumen ekonom.",
+      "D": "Kenaikan pengguna ponsel tidak menjelaskan pengaruh fasilitas pasar.",
+      "E": "Pedagang ikut berjualan daring tidak membuktikan dampak renovasi fisik pasar."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

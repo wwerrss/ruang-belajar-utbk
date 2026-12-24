@@ -1,0 +1,70 @@
+{
+  "id": "q-pm-0010",
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data",
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Sebuah halaman taman berbentuk persegi panjang berukuran $8\\text{ m} \\times 6\\text{ m}$. Tepat di bagian tengahnya dibuat kolam ikan berbentuk persegi berukuran $2\\text{ m} \\times 2\\text{ m}$, sedangkan seluruh sisa area taman di sekeliling kolam akan dipasangi ubin batu alam berukuran $50\\text{ cm} \\times 50\\text{ cm}$. Satu dus ubin berisi 8 keping dengan harga Rp80.000 per dus."
+  },
+  "prompt": "Pilih SEMUA pernyataan yang BENAR berdasarkan perhitungan luas dan biaya tersebut!",
+  "options": [
+    {
+      "id": "A",
+      "text": "Luas area taman yang perlu dipasangi ubin batu alam adalah 44 m²."
+    },
+    {
+      "id": "B",
+      "text": "Jumlah keping ubin yang dibutuhkan seluruhnya adalah 160 keping."
+    },
+    {
+      "id": "C",
+      "text": "Minimal dibutuhkan sebanyak 22 dus ubin untuk menutup seluruh area tersebut."
+    },
+    {
+      "id": "D",
+      "text": "Total biaya minimal pembelian ubin adalah Rp1.760.000."
+    }
+  ],
+  "answer_key": [
+    "A",
+    "C",
+    "D"
+  ],
+  "hints": [
+    "Hitung luas total taman ($8 \\times 6$) dikurangi luas kolam ($2 \\times 2$).",
+    "Perhatikan dalam $1\\text{ m}^2$ terdapat tepat $4$ keping ubin berukuran $50\\text{ cm} \\times 50\\text{ cm}$ (karena $0{,}5\\text{ m} \\times 0{,}5\\text{ m} = 0{,}25\\text{ m}^2$)."
+  ],
+  "explanation": {
+    "concept": "Geometri terapan: luas daerah berlubang, konversi satuan ubin, dan pemodelan biaya.",
+    "steps": [
+      "Luas taman = $8 \\times 6 = 48\\text{ m}^2$; luas kolam = $2 \\times 2 = 4\\text{ m}^2$; luas area ubin = $48 - 4 = 44\\text{ m}^2$ ⇒ A Benar.",
+      "Luas 1 ubin = $0{,}5\\text{ m} \\times 0{,}5\\text{ m} = 0{,}25\\text{ m}^2$, jadi tiap $1\\text{ m}^2$ butuh 4 ubin. Total ubin = $44 \\times 4 = 176$ keping ⇒ B Salah.",
+      "Banyak dus = $176 \\div 8 = 22$ dus ⇒ C Benar.",
+      "Total biaya = $22 \\times \\text{Rp80.000} = \\text{Rp1.760.000}$ ⇒ D Benar."
+    ],
+    "option_feedback": {
+      "A": "Benar: $48 - 4 = 44\\text{ m}^2$.",
+      "B": "Salah: $44 \\div 0{,}25 = 176$ keping, bukan 160.",
+      "C": "Benar: $176 \\div 8 = 22$ dus tepat tanpa sisa.",
+      "D": "Benar: $22 \\times 80.000 = \\text{Rp1.760.000}$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "q-ppu-0009",
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-imbuhan-frasa-inti",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Frasa acuan: 'sangat jelas' (Adverbia penanda derajat + Adjektiva)."
+  },
+  "prompt": "Pilih SEMUA frasa berikut yang memiliki pola kelas kata SEJENIS dengan frasa 'sangat jelas'!",
+  "options": [
+    {
+      "id": "A",
+      "text": "agak redup"
+    },
+    {
+      "id": "B",
+      "text": "rumah kaca"
+    },
+    {
+      "id": "C",
+      "text": "lebih cepat"
+    },
+    {
+      "id": "D",
+      "text": "terlalu sempit"
+    },
+    {
+      "id": "E",
+      "text": "membaca buku"
+    }
+  ],
+  "answer_key": [
+    "A",
+    "C",
+    "D"
+  ],
+  "hints": [
+    "Kata pertama pada frasa acuan ('sangat') adalah adverbia derajat yang menerangkan kata sifat ('jelas').",
+    "Cari frasa lain yang berpola Adverbia (agak, lebih, terlalu, paling) + Adjektiva (kata sifat)."
+  ],
+  "explanation": {
+    "concept": "Klasifikasi pola frasa adjektival (Adverbia + Adjektiva).",
+    "steps": [
+      "'Agak redup' = Adverbia + Adjektiva (sepola).",
+      "'Rumah kaca' = Nomina + Nomina (tidak sepola).",
+      "'Lebih cepat' = Adverbia + Adjektiva (sepola).",
+      "'Terlalu sempit' = Adverbia + Adjektiva (sepola).",
+      "'Membaca buku' = Verba + Nomina (tidak sepola)."
+    ],
+    "option_feedback": {
+      "A": "Sepola: 'agak' (Adverbia) + 'redup' (Adjektiva).",
+      "B": "Tidak sepola: Nomina + Nomina.",
+      "C": "Sepola: 'lebih' (Adverbia) + 'cepat' (Adjektiva).",
+      "D": "Sepola: 'terlalu' (Adverbia) + 'sempit' (Adjektiva).",
+      "E": "Tidak sepola: Verba + Nomina."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

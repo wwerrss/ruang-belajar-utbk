@@ -1,0 +1,70 @@
+{
+  "id": "q-pm-0020",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 10,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Koperasi kopi sangrai mencatat biaya tetap bulanan sebesar **Rp1.200.000** (sewa alat dan listrik), biaya bahan & kemasan **Rp25.000 per bungkus**, serta harga jual **Rp45.000 per bungkus**."
+  },
+  "prompt": "Bila koperasi berhasil menjual **100 bungkus** dalam sebulan dengan harga normal, laba bersih bulanan yang diperoleh adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Laba = $100 \\times 20.000 - 1.200.000$.",
+    "Prinsip kunci: Fungsi laba linear: $\\pi(x) = (p - c_v)x - c_f$."
+  ],
+  "explanation": {
+    "concept": "Fungsi laba linear: $\\pi(x) = (p - c_v)x - c_f$.",
+    "steps": [
+      "Margin total = $100 \\times 20.000 = \\text{Rp}2.000.000$.",
+      "Laba = $2.000.000 - 1.200.000 = \\text{Rp}800.000$ (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Total margin sebelum dikurangi biaya tetap.",
+      "C": "Laba bila terjual 110 bungkus.",
+      "D": "Besarnya biaya tetap.",
+      "E": "Salah kurangkan biaya tetap."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Rp800.000"
+    },
+    {
+      "id": "B",
+      "text": "Rp2.000.000"
+    },
+    {
+      "id": "C",
+      "text": "Rp1.000.000"
+    },
+    {
+      "id": "D",
+      "text": "Rp1.200.000"
+    },
+    {
+      "id": "E",
+      "text": "Rp600.000"
+    }
+  ]
+}

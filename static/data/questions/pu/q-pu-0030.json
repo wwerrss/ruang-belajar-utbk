@@ -1,0 +1,104 @@
+{
+  "id": "q-pu-0030",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 20,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Perhatikan kembali tabel hasil panen empat desa berikut.",
+    "table": {
+      "headers": [
+        "Desa",
+        "Luas Lahan (ha)",
+        "Total Panen (ton)",
+        "Biaya Pupuk (juta Rp)"
+      ],
+      "rows": [
+        [
+          "Desa Mawar",
+          "3",
+          "18",
+          "12"
+        ],
+        [
+          "Desa Melati",
+          "4",
+          "28",
+          "18"
+        ],
+        [
+          "Desa Kenanga",
+          "6",
+          "30",
+          "24"
+        ],
+        [
+          "Desa Cempaka",
+          "3",
+          "24",
+          "15"
+        ]
+      ]
+    }
+  },
+  "prompt": "Berdasarkan tabel tersebut, tentukan apakah setiap pernyataan berikut **Benar** atau **Salah**.",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Benar",
+    "s3": "Salah"
+  },
+  "hints": [
+    "Hitung biaya/ha: Mawar 12/3, Melati 18/4, Kenanga 24/6, Cempaka 15/3.",
+    "Hitung biaya/ton: Cempaka 15/24 vs Melati 18/28."
+  ],
+  "explanation": {
+    "concept": "Perbandingan efisiensi dari tabel membutuhkan rasio yang sesuai dengan penyebut (per hektare vs per ton).",
+    "steps": [
+      "s1: Mawar $12/3=4$, Kenanga $24/6=4$, Melati $18/4=4,5$, Cempaka $15/3=5$. Benar.",
+      "s2: Kenanga total 30 ton (terbesar), namun $30/6=5$ ton/ha (terendah). Benar.",
+      "s3: Cempaka $15/24 = 0,625$ juta/ton; Melati $18/28 \\approx 0,643$ juta/ton. Cempaka lebih murah! Salah."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, keduanya Rp4 juta/ha.",
+      "s2": "Benar, volume total tidak sama dengan produktivitas.",
+      "s3": "Salah, biaya per ton Cempaka (0,625 jt) lebih rendah daripada Melati (0,643 jt)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Biaya pupuk per hektare terendah dimiliki Desa Mawar dan Desa Kenanga (sama-sama Rp4 juta/ha)."
+    },
+    {
+      "id": "s2",
+      "text": "Total panen Desa Kenanga adalah yang terbesar, tetapi produktivitas per hektarenya justru paling rendah."
+    },
+    {
+      "id": "s3",
+      "text": "Biaya pupuk per ton panen Desa Cempaka lebih mahal dibandingkan Desa Melati."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-ppu-0004",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan kalimat berikut: 'Kegigihan warga membersihkan saluran air berhasil mencegah genangan saat hujan deras.'"
+  },
+  "prompt": "Bentuk imbuhan ke-an pada kata 'kegigihan' memiliki kesamaan makna (menyatakan hal/sifat) dengan kata berimbuhan ke-an pada kalimat...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Rumah di dekat sungai itu kebanjiran sejak subuh."
+    },
+    {
+      "id": "B",
+      "text": "Rina ketinggalan bus kota karena bangun kesiangan."
+    },
+    {
+      "id": "C",
+      "text": "Kejujuran seorang pemimpin menumbuhkan kepercayaan publik."
+    },
+    {
+      "id": "D",
+      "text": "Baju yang dijemur di halaman kehujanan sore tadi."
+    },
+    {
+      "id": "E",
+      "text": "Adik kepanasan saat berjalan di lapangan tengah hari."
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Kata 'kegigihan' berasal dari kata sifat 'gigih' + ke-an yang membentuk kata benda abstrak (hal/sifat gigih).",
+    "Bedakan dengan ke-an yang bermakna 'terkena/menderita sesuatu secara tidak sengaja' (seperti kebanjiran, kehujanan)."
+  ],
+  "explanation": {
+    "concept": "Makna konfiks ke-an pembentuk nomina abstrak (hal/keadaan sifat) vs makna pasif tidak sengaja.",
+    "steps": [
+      "'Kegigihan' (gigih + ke-an) berarti hal/sifat gigih.",
+      "'Kejujuran' (jujur + ke-an) juga membentuk nomina abstrak yang bermakna hal/sifat jujur."
+    ],
+    "option_feedback": {
+      "A": "'Kebanjiran' bermakna terkena/mengalami banjir.",
+      "B": "'Ketinggalan' bermakna tidak sengaja tertinggal.",
+      "D": "'Kehujanan' bermakna terkena hujan.",
+      "E": "'Kepanasan' bermakna menderita rasa terlalu panas."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

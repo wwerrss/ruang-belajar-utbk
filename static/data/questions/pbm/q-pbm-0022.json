@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0022",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 12,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Koperasi pengrajin rotan di Desa Sukamaju berhasil menembus pasar luar negeri melalui strategi penjualan daring yang terkelola rapi. (2) Ketua koperasi, Dr. Hendra Wijaya, menegaskan bahwa mutu anyaman dan ketepatan waktu pengiriman menjadi kunci kepercayaan pembeli. (3) Selain itu para perajin rutin mengikuti pelatihan desain produk ramah lingkungan setiap dua bulan sekali. (4) Para pengrajin sekarang lebih fokus pada produk rumah tangga, misalnya: keranjang pakaian, kap lampu, dan alas piring. (5) Pendapatan rata-rata anggota meningkat sebesar 25 persen dibandingkan tahun sebelumnya."
+  },
+  "prompt": "Kesalahan pemakaian tanda baca pada kalimat (4) terletak pada ....",
+  "answer_key": "E",
+  "hints": [
+    "Perhatikan apakah perincian menggunakan kata penghubung *misalnya* atau *seperti*.",
+    "Prinsip kunci: Tanda titik dua tidak dipakai jika pemerincian merupakan pelengkap/contoh sesudah kata *seperti*, *misalnya*, atau *antara lain*."
+  ],
+  "explanation": {
+    "concept": "Tanda titik dua tidak dipakai jika pemerincian merupakan pelengkap/contoh sesudah kata *seperti*, *misalnya*, atau *antara lain*.",
+    "steps": [
+      "Cukup hapus tanda titik dua setelah *misalnya* (menjadi *..., misalnya keranjang pakaian, kap lampu, dan alas piring.*) (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Titik akhir kalimat berita sudah tepat.",
+      "B": "Penggunaan kata keterangan waktu *sekarang* wajar.",
+      "C": "Koma sebelum *dan* pada daftar 3 unsur justru memperjelas.",
+      "D": "Frasa baku dan tepat."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "penggunaan tanda titik di akhir kalimat"
+    },
+    {
+      "id": "B",
+      "text": "penggunaan kata *sekarang*"
+    },
+    {
+      "id": "C",
+      "text": "tanda koma sebelum kata *dan*"
+    },
+    {
+      "id": "D",
+      "text": "penggunaan frasa *produk rumah tangga*"
+    },
+    {
+      "id": "E",
+      "text": "penggunaan tanda titik dua tepat setelah kata *misalnya*"
+    }
+  ]
+}

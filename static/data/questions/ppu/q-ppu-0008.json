@@ -1,0 +1,68 @@
+{
+  "id": "q-ppu-0008",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-makna-konteks",
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Transformasi digital membuka akses belajar bagi siswa di daerah terpencil. (2) Namun, ketimpangan infrastruktur jaringan masih menjadi batu sandungan utama di lapangan. (3) Akibatnya, sebagian sekolah memadukan modul cetak luring dengan aplikasi belajar ringan agar proses belajar tetap berjalan."
+  },
+  "prompt": "Tentukan BENAR atau SALAH untuk setiap pernyataan analisis paragraf tersebut!",
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Frasa 'batu sandungan' pada kalimat (2) bermakna harfiah sebagai batu di jalan raya."
+    },
+    {
+      "id": "S2",
+      "text": "Kalimat (2) menyatakan hubungan pertentangan terhadap gagasan pada kalimat (1)."
+    },
+    {
+      "id": "S3",
+      "text": "Kalimat (3) memaparkan dampak sekaligus langkah adaptasi akibat kendala pada kalimat (2)."
+    }
+  ],
+  "answer_key": {
+    "S1": "Salah",
+    "S2": "Benar",
+    "S3": "Benar"
+  },
+  "hints": [
+    "Periksa apakah 'batu sandungan' dipakai sebagai ungkapan/idiom dalam konteks kendala jaringan.",
+    "Cek konjungsi antarkalimat 'Namun,' pada kalimat (2) dan 'Akibatnya,' pada kalimat (3)."
+  ],
+  "explanation": {
+    "concept": "Makna idiomatis kontekstual dan hubungan antarkalimat.",
+    "steps": [
+      "S1 Salah: 'batu sandungan' adalah idiom yang bermakna hambatan/kendala, bukan makna harfiah.",
+      "S2 Benar: konjungsi 'Namun' menandai pertentangan antara peluang (kalimat 1) dan kendala infrastruktur (kalimat 2).",
+      "S3 Benar: konjungsi 'Akibatnya' menjelaskan respons adaptif sekolah terhadap ketimpangan jaringan."
+    ],
+    "statement_feedback": {
+      "S1": "Salah: 'batu sandungan' bermakna kias (hambatan), bukan batu fisik.",
+      "S2": "Benar: ditandai oleh konjungsi pertentangan 'Namun'.",
+      "S3": "Benar: ditandai 'Akibatnya' yang menjelaskan solusi adaptif dari kendala kalimat (2)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

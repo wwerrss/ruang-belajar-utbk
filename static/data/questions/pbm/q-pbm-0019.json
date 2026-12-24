@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0019",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 9,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-koherensi-judul-paragraf",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pada tahun 2025, tim peneliti dari universitas negeri merancang sensor kualitas udara berbiaya rendah yang mampu memantau partikel debu halus di persimpangan kota. (2) Alat itu dipasang dibeberapa titik rawan kemacetan, seperti kawasan pasar, terminal, dan area sekolah. (3) Data hasil pengukuran dikirimkan secara otomatis ke layar informasi publik sehingga warga dapat mengetahui kondisi udara harian. (4) Meskipun alat tersebut masih dalam tahap uji coba hasil awalnya cukup menjanjikan untuk mendukung kebijakan penghijauan. (5) Oleh karena itu, pemerintah kota berencana memperluas jaringan sensor tersebut pada tahun depan."
+  },
+  "prompt": "Penulisan **judul** yang tepat menurut kaidah huruf kapital EYD V untuk teks tersebut adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Dalam judul, semua kata diawali kapital kecuali kata tugas (preposisi/konjungsi seperti *di, ke, dari, dan, yang, untuk*) yang bukan di awal judul.",
+    "Judul tidak diakhiri tanda titik."
+  ],
+  "explanation": {
+    "concept": "EYD V: huruf kapital pada judul berlaku pada seluruh kata konten, sementara kata tugas (*di*) ditulis huruf kecil jika tidak di posisi awal.",
+    "steps": [
+      "Kata *di* ditulis kecil; kata lainnya kapital awal; tanpa titik di akhir → *Pengembangan Sensor Kualitas Udara di Perkotaan* (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Kata tugas *di* tidak boleh kapital di tengah judul.",
+      "B": "Gaya huruf tidak konsisten.",
+      "D": "Huruf *di* salah kapital dan kata konten salah kecil.",
+      "E": "Kata konten tidak kapital dan judul tidak memakai titik di akhir."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Pengembangan Sensor Kualitas Udara Di Perkotaan"
+    },
+    {
+      "id": "B",
+      "text": "PENGEMBANGAN sensor kualitas udara di perkotaan"
+    },
+    {
+      "id": "C",
+      "text": "Pengembangan Sensor Kualitas Udara di Perkotaan"
+    },
+    {
+      "id": "D",
+      "text": "Pengembangan sensor kualitas udara Di perkotaan"
+    },
+    {
+      "id": "E",
+      "text": "Pengembangan sensor kualitas udara di perkotaan."
+    }
+  ]
+}

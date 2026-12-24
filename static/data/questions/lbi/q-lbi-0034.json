@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0034",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 24,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Banyak pelajar meyakini bahwa memangkas waktu tidur demi mengulang materi semalam suntuk akan mendongkrak nilai ujian keesokan harinya. (2) Namun, temuan neurosains kognitif menunjukkan hal yang berbeda: selama fase tidur dalam (deep sleep) dan tidur REM, otak secara aktif menata ulang serta memperkuat koneksi sinapsis yang terbentuk saat belajar pada siang hari. (3) Proses ini disebut konsolidasi memori, yang memindahkan informasi dari penyimpanan jangka pendek di hipokampus menuju jaringan jangka panjang di korteks otak.\n\n(4) Dalam sebuah uji laboratorium kecil terhadap 48 siswa SMA, kelompok yang tidur 7–8 jam setelah mempelajari daftar kosakata baru mampu mengingat rata-rata 82% kata pada pagi hari, sementara kelompok yang hanya tidur 4 jam mengingat 59%. (5) Kendati demikian, para peneliti menegaskan bahwa durasi tidur saja tidak menjelaskan seluruh perbedaan prestasi akademik, karena kebiasaan belajar terjadwal, tingkat stres, dan asupan nutrisi turut berperan. (6) Mengingat jam masuk sekolah yang terlalu pagi kerap berbenturan dengan ritme biologis remaja yang cenderung mengantuk lebih larut, diskusi kebijakan pendidikan mulai menimbang perlunya penyesuaian jadwal belajar pagi."
+  },
+  "prompt": "Mengapa kalimat (6) menyebutkan perlunya diskusi mengenai penyesuaian jadwal belajar pagi bagi remaja?",
+  "answer_key": "C",
+  "hints": [
+    "Baca klausa 'Mengingat...' di awal kalimat (6).",
+    "Cari alasan biologis yang disebutkan terkait jam masuk sekolah."
+  ],
+  "explanation": {
+    "concept": "Klausa alasan ('mengingat...') langsung menjelaskan dasar rekomendasi atau wacana kebijakan.",
+    "steps": [
+      "Kalimat (6) menghubungkan jam masuk terlalu pagi dengan ritme biologis remaja yang mengantuk lebih larut, sehingga perlu dipertimbangkan penyesuaian jadwal (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Penghapusan pelajaran hafalan tidak pernah disebutkan.",
+      "B": "Waktu pemenuhan nutrisi pukul 10.00 tidak disebut.",
+      "D": "Klaim 100% ingatan melebihi bukti teks.",
+      "E": "Tidak masuk akal dan tidak ada di teks."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Karena seluruh peneliti sepakat menghapus pelajaran hafalan di SMA."
+    },
+    {
+      "id": "B",
+      "text": "Karena beban nutrisi siswa hanya dapat dipenuhi setelah pukul 10.00 pagi."
+    },
+    {
+      "id": "C",
+      "text": "Karena jam masuk terlalu pagi berpotensi bertabrakan dengan ritme biologis remaja yang cenderung mengantuk lebih larut."
+    },
+    {
+      "id": "D",
+      "text": "Karena siswa SMA mampu mengingat 100% materi jika sekolah dimulai siang hari."
+    },
+    {
+      "id": "E",
+      "text": "Karena remaja tidak lagi membutuhkan hipokampus saat belajar di sekolah."
+    }
+  ]
+}

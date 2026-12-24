@@ -1,0 +1,99 @@
+{
+  "id": "q-lbe-0027",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 17,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Artificial light at night (ALAN) helps pedestrians feel secure, yet ecologists warn that bright streetlamps disorient nocturnal pollinators such as moths and certain beetles. Drawn away from blossoms toward lamp fixtures, these insects expend vital energy and face higher predation rates. In a controlled field study across four meadow plots, researchers compared nocturnal plant visits and seed production under different lighting regimes.",
+    "table": {
+      "headers": [
+        "Plot Condition",
+        "Avg. Pollinator Visits / Night",
+        "Fruit Set Rate (%)"
+      ],
+      "rows": [
+        [
+          "Dark control (no lamp)",
+          "42",
+          "68"
+        ],
+        [
+          "Amber shielded lamp (low blue)",
+          "35",
+          "61"
+        ],
+        [
+          "White unshielded LED (high blue)",
+          "19",
+          "44"
+        ],
+        [
+          "Part-night LED (off after midnight)",
+          "31",
+          "57"
+        ]
+      ]
+    }
+  },
+  "prompt": "Approximately what **percentage decrease** in average pollinator visits occurred under white unshielded LED compared to the dark control?",
+  "answer_key": "D",
+  "hints": [
+    "Dark control = 42, White LED = 19. Hitung $(42 - 19) / 42 \\times 100\\%$.",
+    "Prinsip kunci: Persentase penurunan dihitung terhadap nilai kontrol awal: $\\frac{\\text{awal}-\\text{akhir}}{\\text{awal}} \\times 100\\%$."
+  ],
+  "explanation": {
+    "concept": "Persentase penurunan dihitung terhadap nilai kontrol awal: $\\frac{\\text{awal}-\\text{akhir}}{\\text{awal}} \\times 100\\%$.",
+    "steps": [
+      "Selisih = $42 - 19 = 23$.",
+      "$23 \\div 42 \\times 100\\% \\approx 54,8\\% \\approx 55\\%$ (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "23 adalah selisih jumlah kunjungan, bukan persen.",
+      "B": "35 adalah kunjungan pada lampu amber.",
+      "C": "44% adalah fruit set rate LED putih.",
+      "E": "68% adalah fruit set rate kontrol gelap."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "23%"
+    },
+    {
+      "id": "B",
+      "text": "35%"
+    },
+    {
+      "id": "C",
+      "text": "44%"
+    },
+    {
+      "id": "D",
+      "text": "55%"
+    },
+    {
+      "id": "E",
+      "text": "68%"
+    }
+  ]
+}

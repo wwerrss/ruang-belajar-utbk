@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0010",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "Diskusi mengenai penggunaan asisten AI di SMA kian hangat. Penulis berpendapat bahwa asisten AI sebaiknya dimanfaatkan sebagai mitra umpan balik formatif bagi siswa—misalnya memeriksa struktur argumen draf tulisan—tetapi dilarang menjadi pengganti penuh proses membaca sumber primer dan menulis esai mandiri."
+  },
+  "prompt": "Tentukan apakah setiap pernyataan berikut MENDUKUNG atau TIDAK MENDUKUNG pandangan penulis!",
+  "columns": [
+    "Mendukung",
+    "Tidak Mendukung"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Siswa diminta membaca buku teks utuh dan menyusun kerangka gagasan sendiri terlebih dahulu, lalu memakai AI untuk mengecek kelemahan logika drafnya."
+    },
+    {
+      "id": "S2",
+      "text": "Guru meminta AI menghasilkan seluruh teks esai siswa agar tugas mingguan dapat dikumpulkan lebih cepat tanpa perlu membaca sumber primer."
+    },
+    {
+      "id": "S3",
+      "text": "Sekolah memblokir semua perangkat digital secara total sehingga AI tidak dapat dipakai bahkan untuk simulasi tanya-jawab konsep."
+    }
+  ],
+  "answer_key": {
+    "S1": "Mendukung",
+    "S2": "Tidak Mendukung",
+    "S3": "Tidak Mendukung"
+  },
+  "hints": [
+    "Pandangan penulis memiliki dua sisi seimbang: (1) AI dipakai sebagai mitra umpan balik, (2) TIDAK menggantikan bacaan dan tulisan mandiri.",
+    "Periksa S3: apakah pemblokiran total selaras dengan sikap penulis yang tetap mengizinkan AI sebagai mitra umpan balik?"
+  ],
+  "explanation": {
+    "concept": "Evaluasi kesesuaian praktik terhadap posisi berimbang penulis teks.",
+    "steps": [
+      "S1 menjaga kemandirian membaca/menulis dan memakai AI hanya untuk umpan balik formatif ⇒ Mendukung.",
+      "S2 menyerahkan seluruh penulisan ke AI dan melewatkan sumber primer ⇒ bertentangan (Tidak Mendukung).",
+      "S3 melarang AI secara total bahkan untuk umpan balik konsep ⇒ bertentangan dengan rekomendasi pertama penulis (Tidak Mendukung)."
+    ],
+    "statement_feedback": {
+      "S1": "Mendukung: sejalan dengan prinsip AI sebagai mitra umpan balik, bukan pengganti penulis.",
+      "S2": "Tidak Mendukung: bertentangan dengan larangan mengganti proses menulis mandiri.",
+      "S3": "Tidak Mendukung: penulis justru menyarankan pemanfaatan AI untuk umpan balik formatif."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

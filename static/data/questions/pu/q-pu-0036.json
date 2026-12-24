@@ -1,0 +1,76 @@
+{
+  "id": "q-pu-0036",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 26,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui bilangan real $x > 0$ dan $0 < y < 1$."
+  },
+  "prompt": "Manakah **semua** pernyataan yang **PASTI benar**? (Pilih semua yang benar.)",
+  "answer_key": [
+    "A",
+    "B",
+    "C"
+  ],
+  "hints": [
+    "Uji dengan $x = 10$ dan $y = 0,5$ untuk menyaring opsi yang gagal.",
+    "Prinsip kunci: Mengalikan bilangan positif dengan pecahan di antara 0 dan 1 memperkecil nilainya, sedangkan membaginya memperbesar nilainya."
+  ],
+  "explanation": {
+    "concept": "Mengalikan bilangan positif dengan pecahan di antara 0 dan 1 memperkecil nilainya, sedangkan membaginya memperbesar nilainya.",
+    "steps": [
+      "A: $xy < x$ (Benar, mis. $5 < 10$).",
+      "B: $x + y > x$ (Benar, karena $y > 0$).",
+      "C: $x/y > x$ (Benar, mis. $10/0,5 = 20 > 10$)."
+    ],
+    "option_feedback": {
+      "A": "Benar karena $0 < y < 1$ dan $x > 0$.",
+      "B": "Benar karena $y$ positif.",
+      "C": "Benar karena membagi dengan $0 < y < 1$ memperbesar bilangan positif.",
+      "D": "Salah, untuk $0<y<1$ berlaku $y^2 < y$.",
+      "E": "Salah, mengurangi bilangan positif $y$ memperkecil $x$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "$x \\cdot y < x$"
+    },
+    {
+      "id": "B",
+      "text": "$x + y > x$"
+    },
+    {
+      "id": "C",
+      "text": "$\\frac{x}{y} > x$"
+    },
+    {
+      "id": "D",
+      "text": "$y^2 > y$"
+    },
+    {
+      "id": "E",
+      "text": "$x - y > x$"
+    }
+  ]
+}

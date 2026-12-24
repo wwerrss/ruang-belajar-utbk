@@ -1,0 +1,76 @@
+{
+  "id": "q-pu-0037",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 27,
+  "version": 1,
+  "status": "published",
+  "type": "multi_select",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Diberikan bilangan bulat positif $420$."
+  },
+  "prompt": "Pilih **semua** bilangan yang **habis membagi** $420$! (Pilih semua yang benar.)",
+  "answer_key": [
+    "A",
+    "C",
+    "D",
+    "E"
+  ],
+  "hints": [
+    "Faktorkan prima $420 = 2^2 \\times 3 \\times 5 \\times 7$.",
+    "Prinsip kunci: Suatu bilangan membagi $N$ jika faktor primanya terkandung dalam faktorisasi prima $N$."
+  ],
+  "explanation": {
+    "concept": "Suatu bilangan membagi $N$ jika faktor primanya terkandung dalam faktorisasi prima $N$.",
+    "steps": [
+      "$420 = 4 \\times 3 \\times 5 \\times 7$.",
+      "Faktor 8 membutuhkan $2^3$, sedangkan 420 hanya memiliki $2^2$ → 8 tidak habis membagi 420."
+    ],
+    "option_feedback": {
+      "A": "$420/6 = 70$.",
+      "B": "$420/8 = 52,5$ (bersisa 4).",
+      "C": "$420/12 = 35$.",
+      "D": "$420/15 = 28$.",
+      "E": "$420/35 = 12$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "6"
+    },
+    {
+      "id": "B",
+      "text": "8"
+    },
+    {
+      "id": "C",
+      "text": "12"
+    },
+    {
+      "id": "D",
+      "text": "15"
+    },
+    {
+      "id": "E",
+      "text": "35"
+    }
+  ]
+}

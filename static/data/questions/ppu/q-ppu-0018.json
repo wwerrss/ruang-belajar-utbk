@@ -1,0 +1,46 @@
+{
+  "id": "q-ppu-0018",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 8,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-imbuhan-frasa-inti",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pengarsipan lisan merupakan tradisi penting dalam menjaga ingatan kolektif masyarakat pesisir. (2) Penutur lanjut usia mewariskan kisah pelayaran, cara membaca arah angin, serta pantangan laut melalui syair dan perbincangan santai pada malam hari. (3) Sayangnya, perubahan gaya hidup modern membuat minat generasi muda terhadap cerita lisan perlahan **memudar**. (4) Sejumlah peneliti muda kini merekam penuturan tersebut ke dalam format audio digital agar tidak punah ditelan zaman. (5) Langkah dokumentasi itu diharapkan mampu menjembatani jurang komunikasi antargenerasi."
+  },
+  "prompt": "Nomor kalimat manakah yang menggunakan konjungsi antarkalimat untuk menyatakan **pertentangan/keadaan yang disayangkan** terhadap tradisi yang diuraikan sebelumnya? (Tuliskan angkanya saja.)",
+  "answer_key": "3",
+  "hints": [
+    "Cari kalimat yang diawali penanda nada menyayangkan (*Sayangnya,*).",
+    "Prinsip kunci: Penanda *Sayangnya,* memperkenalkan fakta berlawanan yang melemahkan harapan atau kelestarian topik sebelumnya."
+  ],
+  "explanation": {
+    "concept": "Penanda *Sayangnya,* memperkenalkan fakta berlawanan yang melemahkan harapan atau kelestarian topik sebelumnya.",
+    "steps": [
+      "Kalimat (3): *Sayangnya, perubahan gaya hidup modern membuat minat generasi muda terhadap cerita lisan perlahan memudar.*"
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 3",
+  "acceptable_answers": [
+    "3",
+    "(3)"
+  ]
+}

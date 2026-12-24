@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0025",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 15,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di balik kemudahan panggilan video, penyimpanan awan, dan pencarian cepat, terdapat gedung-gedung pusat data (data center) yang bekerja tanpa henti sepanjang tahun. (2) Sebagian besar listrik yang masuk ke pusat data tidak hanya menggerakkan peladen (server), tetapi juga menyalakan sistem pendingin agar perangkat elektronik tidak mengalami panas berlebih. (3) Indikator efisiensi energi yang lazim digunakan industri adalah PUE (Power Usage Effectiveness), yakni rasio antara total energi yang dikonsumsi fasilitas dan energi yang benar-benar dipakai perangkat komputasi.\n\n(4) Semakin mendekati angka 1,0, semakin kecil energi tambahan yang terbuang untuk pendinginan dan distribusi listrik. (5) Sebuah pusat data berdesain lama mungkin mencatat PUE 1,9, sedangkan fasilitas modern dengan sirkulasi udara dingin terarah dan pendingin berbasis air daur ulang dapat menekan PUE hingga sekitar 1,2. (6) Walakin, efisiensi perangkat keras tidak otomatis menurunkan total jejak karbon apabila konsumsi layanan digital masyarakat terus berlipat ganda dan sumber listrik regional masih didominasi bahan bakar fosil—sebuah paradoks yang dikenal sebagai efek pantulan (rebound effect)."
+  },
+  "prompt": "Nada penulis (sikap) dalam menyampaikan topik efisiensi pusat data pada teks tersebut adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Perhatikan keseimbangan antara penjelasan peningkatan efisiensi (kalimat 5) dan peringatan efek pantulan (kalimat 6).",
+    "Pilih kata sifat yang menggambarkan gaya penulisan informatif-analitis."
+  ],
+  "explanation": {
+    "concept": "Sikap penulis dilihat dari pilihan diksi serta keseimbangan sudut pandang positif dan catatan keterbatasan.",
+    "steps": [
+      "Penulis menjelaskan fakta teknis PUE secara netral, mengapresiasi kemajuan dari 1,9 ke 1,2, lalu menambahkan catatan kritis mengenai rebound effect (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Tarif internet tidak dibahas.",
+      "C": "Penulis tidak menyerukan penghentian layanan digital.",
+      "D": "Tidak ada ejekan atau sindiran dalam teks.",
+      "E": "Terlalu memuji; penulis memberi peringatan serius di kalimat (6)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "objektif dan kritis karena memaparkan potensi efisiensi sekaligus keterbatasannya"
+    },
+    {
+      "id": "B",
+      "text": "emosional karena khawatir tarif internet masyarakat akan naik"
+    },
+    {
+      "id": "C",
+      "text": "pesimistis dan menyerukan penghentian seluruh panggilan video"
+    },
+    {
+      "id": "D",
+      "text": "sarkastis terhadap pengelola pusat data berdesain lama"
+    },
+    {
+      "id": "E",
+      "text": "antusias tanpa batas terhadap kemajuan penyimpanan awan"
+    }
+  ]
+}

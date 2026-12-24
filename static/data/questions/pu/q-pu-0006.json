@@ -1,0 +1,71 @@
+{
+  "id": "q-pu-0006",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-analitik-argumen",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "lanjut",
+  "sub_type": "penalaran_analitik",
+  "stimulus": {
+    "type": "text",
+    "content": "Lima siswa (Ardi, Bela, Candra, Dina, dan Eka) mendapat jadwal piket laboratorium dari Senin hingga Jumat, masing-masing tepat satu hari. Candra bertugas dua hari setelah Ardi. Dina tidak dapat bertugas pada hari Senin atau Jumat. Eka bertugas tepat satu hari sebelum Bela, sedangkan Bela tidak bertugas pada hari Rabu."
+  },
+  "prompt": "Jika Ardi bertugas pada hari Senin, siapakah yang bertugas pada hari Kamis?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Bela"
+    },
+    {
+      "id": "B",
+      "text": "Candra"
+    },
+    {
+      "id": "C",
+      "text": "Dina"
+    },
+    {
+      "id": "D",
+      "text": "Eka"
+    },
+    {
+      "id": "E",
+      "text": "Tidak dapat ditentukan"
+    }
+  ],
+  "answer_key": "D",
+  "hints": [
+    "Tempatkan posisi yang sudah pasti dulu: Ardi = Senin, maka Candra (dua hari setelah Ardi) = Rabu.",
+    "Tersisa hari Selasa, Kamis, dan Jumat untuk Bela, Dina, dan Eka. Ingat Eka tepat satu hari sebelum Bela (pasangan berurutan Eka–Bela).",
+    "Di antara Selasa, Kamis, Jumat, pasangan berurutan dua hari hanya bisa diletakkan di Kamis–Jumat."
+  ],
+  "explanation": {
+    "concept": "Penalaran analitik urutan jadwal dengan kendala berpasangan.",
+    "steps": [
+      "Ardi = Senin. Candra dua hari setelah Ardi ⇒ Candra = Rabu.",
+      "Sisa slot kosong adalah Selasa, Kamis, dan Jumat untuk Dina, Eka, dan Bela.",
+      "Syarat Eka tepat satu hari sebelum Bela berarti pasangan (Eka, Bela) harus menempati dua hari berurutan ⇒ satu-satunya dua hari berurutan yang tersisa adalah Kamis dan Jumat.",
+      "Jadi Eka = Kamis, Bela = Jumat (memenuhi syarat Bela ≠ Rabu), dan Dina = Selasa (memenuhi Dina ≠ Senin/Jumat)."
+    ],
+    "option_feedback": {
+      "A": "Bela bertugas pada hari Jumat (tepat setelah Eka).",
+      "B": "Candra bertugas pada hari Rabu (dua hari setelah Ardi).",
+      "C": "Dina bertugas pada hari Selasa.",
+      "E": "Urutan jadwal untuk seluruh hari dapat ditentukan secara tunggal."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "q-lbe-0006",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "lanjut",
+  "sub_type": "paired_passage",
+  "stimulus": {
+    "type": "text",
+    "content": "Text 1: Indoor vertical farms allow cities to harvest leafy greens year-round using up to 90% less water than open fields. By growing food near supermarkets, urban farms shorten supply chains and reduce spoilage during transport.\n\nText 2: While indoor vertical farms excel at producing fast-growing herbs and lettuce with minimal water, their reliance on continuous LED lighting drives up electricity demand. Consequently, energy analysts warn that vertical farms complement—rather than replace—sun-powered rural agriculture for calorie-dense staple crops like rice and wheat."
+  },
+  "prompt": "How does Text 2 primarily respond to the argument presented in Text 1?",
+  "options": [
+    {
+      "id": "A",
+      "text": "It completely rejects the water-saving claim made in Text 1."
+    },
+    {
+      "id": "B",
+      "text": "It acknowledges the water efficiency of vertical farms while highlighting energy and crop-type limits."
+    },
+    {
+      "id": "C",
+      "text": "It argues that rural farming consumes less electricity than indoor LED farming and should be banned."
+    },
+    {
+      "id": "D",
+      "text": "It proves that supermarkets prefer spoiled vegetables from distant rural farms."
+    },
+    {
+      "id": "E",
+      "text": "It claims that rice and wheat grow faster inside urban vertical farms."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Look at the opening clause of Text 2: 'While indoor vertical farms excel at producing fast-growing herbs and lettuce with minimal water...'",
+    "What two practical constraints does Text 2 introduce afterward?"
+  ],
+  "explanation": {
+    "concept": "Paired Passages: recognizing partial agreement plus nuanced qualification.",
+    "steps": [
+      "Text 2 explicitly concedes Text 1's point ('excel at producing fast-growing herbs... with minimal water').",
+      "It then adds two boundaries: high electricity demand from LED lighting and unsuitability to replace staple calorie crops like rice and wheat."
+    ],
+    "option_feedback": {
+      "A": "Text 2 agrees that vertical farms use 'minimal water'.",
+      "C": "Text 2 says vertical farms complement rural agriculture, never calling for a ban.",
+      "D": "Unsupported and illogical.",
+      "E": "Text 2 explicitly states staple crops like rice and wheat remain suited to rural sun-powered farms."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

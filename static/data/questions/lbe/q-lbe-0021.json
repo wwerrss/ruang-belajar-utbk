@@ -1,0 +1,70 @@
+{
+  "id": "q-lbe-0021",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 11,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "**Text 1**\nPublic libraries are experimenting with algorithmic recommendation feeds to help patrons discover forgotten titles inside vast digital catalogs. Supporters emphasize that automated suggestions lower search fatigue, surface diverse genres beyond bestseller lists, and encourage younger readers to borrow books tailored to their evolving interests. Crucially, librarians still oversee the underlying taxonomy so that public-interest materials remain visible.\n\n**Text 2**\nAlgorithmic curation risks turning civic reading spaces into narrow echo chambers modeled on commercial streaming platforms. Because recommendation models reward prior clicks, readers are repeatedly nudged toward familiar viewpoints rather than encountering challenging works chosen by trained human librarians. A library should widen horizons through serendipitous browsing, not merely optimize engagement metrics."
+  },
+  "prompt": "What is the primary relationship between Text 1 and Text 2?",
+  "answer_key": "D",
+  "hints": [
+    "Bandingkan 'lower search fatigue, surface diverse genres' (Text 1) dengan 'narrow echo chambers' (Text 2).",
+    "Prinsip kunci: Analisis hubungan dua teks memetakan apakah keduanya saling mendukung, memperluas, atau bertentangan."
+  ],
+  "explanation": {
+    "concept": "Analisis hubungan dua teks memetakan apakah keduanya saling mendukung, memperluas, atau bertentangan.",
+    "steps": [
+      "Text 1 menyoroti manfaat rekomendasi algoritmik; Text 2 memperingatkan risiko ruang gema dan hilangnya *serendipity* (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Text 1 justru memuji katalog digital.",
+      "B": "Bukan ulasan buku.",
+      "C": "Biaya pembangunan tidak dibahas.",
+      "E": "Tidak ada statistik historis."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "paired_passage",
+  "options": [
+    {
+      "id": "A",
+      "text": "Both texts reject digital catalogs completely."
+    },
+    {
+      "id": "B",
+      "text": "Text 1 summarizes a book review written by Text 2."
+    },
+    {
+      "id": "C",
+      "text": "Both texts focus exclusively on library construction costs."
+    },
+    {
+      "id": "D",
+      "text": "Text 2 offers a critical counterpoint to the optimism expressed in Text 1."
+    },
+    {
+      "id": "E",
+      "text": "Text 2 provides historical statistics supporting Text 1."
+    }
+  ]
+}

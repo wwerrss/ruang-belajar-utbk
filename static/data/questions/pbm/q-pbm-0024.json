@@ -1,0 +1,70 @@
+{
+  "id": "q-pbm-0024",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 14,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Koperasi pengrajin rotan di Desa Sukamaju berhasil menembus pasar luar negeri melalui strategi penjualan daring yang terkelola rapi. (2) Ketua koperasi, Dr. Hendra Wijaya, menegaskan bahwa mutu anyaman dan ketepatan waktu pengiriman menjadi kunci kepercayaan pembeli. (3) Selain itu para perajin rutin mengikuti pelatihan desain produk ramah lingkungan setiap dua bulan sekali. (4) Para pengrajin sekarang lebih fokus pada produk rumah tangga, misalnya: keranjang pakaian, kap lampu, dan alas piring. (5) Pendapatan rata-rata anggota meningkat sebesar 25 persen dibandingkan tahun sebelumnya."
+  },
+  "prompt": "Tentukan ketepatan kaidah penulisan pada kalimat (2) dan (5) (**Benar** atau **Salah**).",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Salah",
+    "s3": "Benar"
+  },
+  "hints": [
+    "Gelar akademik diikuti tanda titik; aposisi diapit koma.",
+    "Bilangan dua kata atau lebih (seperti *25 persen*) lazim ditulis dengan angka."
+  ],
+  "explanation": {
+    "concept": "EYD V: aposisi nama tokoh diapit koma, dan bilangan yang lebih dari dua kata (atau persentase statistik) ditulis memakai angka.",
+    "steps": [
+      "s1: Benar, *Ketua koperasi, Dr. Hendra Wijaya, menegaskan...*.",
+      "s2: Salah, *25 persen* atau *25%* tepat memakai angka.",
+      "s3: Benar, *kepercayaan pembeli* berada di dalam klausa *bahwa ...*."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, gelar *Dr.* bertitik dan posisi aposisi diapit sepasang koma.",
+      "s2": "Salah, penulisan persentase *25 persen* justru baku.",
+      "s3": "Benar, berada pada anak kalimat objektif."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Penulisan gelar *Dr. Hendra Wijaya* diapit tanda koma sebagai keterangan aposisi sudah sesuai EYD V."
+    },
+    {
+      "id": "s2",
+      "text": "Penulisan *25 persen* pada kalimat (5) tidak baku karena angka harus ditulis huruf *dua puluh lima*."
+    },
+    {
+      "id": "s3",
+      "text": "Frasa *pembeli* pada kalimat (2) berperan di dalam klausa bawahan setelah konjungsi *bahwa*."
+    }
+  ]
+}

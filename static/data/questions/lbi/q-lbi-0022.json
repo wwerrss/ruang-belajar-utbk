@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0022",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 12,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di balik kemudahan panggilan video, penyimpanan awan, dan pencarian cepat, terdapat gedung-gedung pusat data (data center) yang bekerja tanpa henti sepanjang tahun. (2) Sebagian besar listrik yang masuk ke pusat data tidak hanya menggerakkan peladen (server), tetapi juga menyalakan sistem pendingin agar perangkat elektronik tidak mengalami panas berlebih. (3) Indikator efisiensi energi yang lazim digunakan industri adalah PUE (Power Usage Effectiveness), yakni rasio antara total energi yang dikonsumsi fasilitas dan energi yang benar-benar dipakai perangkat komputasi.\n\n(4) Semakin mendekati angka 1,0, semakin kecil energi tambahan yang terbuang untuk pendinginan dan distribusi listrik. (5) Sebuah pusat data berdesain lama mungkin mencatat PUE 1,9, sedangkan fasilitas modern dengan sirkulasi udara dingin terarah dan pendingin berbasis air daur ulang dapat menekan PUE hingga sekitar 1,2. (6) Walakin, efisiensi perangkat keras tidak otomatis menurunkan total jejak karbon apabila konsumsi layanan digital masyarakat terus berlipat ganda dan sumber listrik regional masih didominasi bahan bakar fosil—sebuah paradoks yang dikenal sebagai efek pantulan (rebound effect)."
+  },
+  "prompt": "Sebuah pusat data lama (PUE 1,9) dan fasilitas modern (PUE 1,2) sama-sama mengonsumsi **100 MW** untuk perangkat komputasinya. Kira-kira berapa persen penghematan **total energi** fasilitas modern dibandingkan desain lama?",
+  "answer_key": "D",
+  "hints": [
+    "Total energi lama = 1,9 × 100 MW = 190 MW; modern = 1,2 × 100 MW = 120 MW.",
+    "Persentase penghematan dihitung terhadap total energi awal (190 MW)."
+  ],
+  "explanation": {
+    "concept": "Persentase penurunan = (Nilai lama - Nilai baru) ÷ Nilai lama × 100%.",
+    "steps": [
+      "Selisih total energi = 190 MW - 120 MW = 70 MW.",
+      "Persentase penghematan = 70 ÷ 190 × 100% ≈ 36,8% (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Pembagi yang tepat adalah 190 MW (lama), bukan angka lain.",
+      "B": "20 MW adalah beban tambahan pada fasilitas modern, bukan persentase penghematan.",
+      "C": "70 adalah selisih MW, bukan 70% dari 190 MW.",
+      "E": "70 ÷ 120 = 58,3% salah memakai nilai baru sebagai pembagi."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "45,5%"
+    },
+    {
+      "id": "B",
+      "text": "20,0%"
+    },
+    {
+      "id": "C",
+      "text": "70,0%"
+    },
+    {
+      "id": "D",
+      "text": "36,8%"
+    },
+    {
+      "id": "E",
+      "text": "58,3%"
+    }
+  ]
+}

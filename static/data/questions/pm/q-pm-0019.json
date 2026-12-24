@@ -1,0 +1,45 @@
+{
+  "id": "q-pm-0019",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 9,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Koperasi kopi sangrai mencatat biaya tetap bulanan sebesar **Rp1.200.000** (sewa alat dan listrik), biaya bahan & kemasan **Rp25.000 per bungkus**, serta harga jual **Rp45.000 per bungkus**."
+  },
+  "prompt": "Berapa bungkus kopi minimal yang harus terjual dalam sebulan agar koperasi mencapai **titik impas (balik modal)**? (Tuliskan angkanya saja.)",
+  "answer_key": "60",
+  "hints": [
+    "Margin per bungkus = Rp45.000 − Rp25.000 = Rp20.000.",
+    "Bagi biaya tetap oleh margin per bungkus."
+  ],
+  "explanation": {
+    "concept": "Titik impas (BEP): $Q = \\frac{\\text{Biaya Tetap}}{\\text{Harga Jual} - \\text{Biaya Variabel}}$.",
+    "steps": [
+      "$Q = 1.200.000 \\div (45.000 - 25.000) = 1.200.000 \\div 20.000 = 60$ bungkus."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 60",
+  "acceptable_answers": [
+    "60"
+  ]
+}

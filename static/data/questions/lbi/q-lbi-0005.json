@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0005",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Dalam dua tahun terakhir, beberapa sekolah mulai melarang siswa membawa ponsel ke ruang kelas. Pihak sekolah langsung menyatakan bahwa kebijakan tersebut efektif meningkatkan prestasi belajar. Namun, sepanjang bacaan tidak dijelaskan bagaimana nilai siswa sebelum dan sesudah larangan dibandingkan, maupun apakah ada faktor lain seperti perubahan metode mengajar guru."
+  },
+  "prompt": "Berdasarkan informasi tersebut, apa KELEMAHAN utama dari klaim pihak sekolah?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pihak sekolah tidak menyebutkan merek ponsel yang dilarang."
+    },
+    {
+      "id": "B",
+      "text": "Klaim efektivitas tidak disertai data pembanding sebelum-sesudah serta kontrol faktor lain."
+    },
+    {
+      "id": "C",
+      "text": "Siswa tidak menyukai kebijakan larangan membawa ponsel."
+    },
+    {
+      "id": "D",
+      "text": "Kebijakan tersebut baru berjalan selama dua minggu."
+    },
+    {
+      "id": "E",
+      "text": "Sekolah tidak memiliki ruang kelas yang cukup luas."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Perhatikan kalimat terakhir yang secara eksplisit menyoroti bukti apa yang hilang dari klaim sekolah.",
+    "Untuk membuktikan kebijakan efektif, perlu data pembanding sebelum-sesudah dan pertimbangan faktor lain."
+  ],
+  "explanation": {
+    "concept": "Mengevaluasi kelemahan argumen akibat ketiadaan bukti pembanding dan variabel pengganggu.",
+    "steps": [
+      "Klaim sekolah: larangan ponsel efektif menaikkan prestasi.",
+      "Kelemahan: tidak ada data pembanding nilai sebelum vs sesudah dan tidak mempertimbangkan faktor lain seperti metode mengajar."
+    ],
+    "option_feedback": {
+      "A": "Merek ponsel tidak relevan terhadap validitas klaim efektivitas belajar.",
+      "C": "Ketidaksukaan siswa tidak disinggung dan bukan kelemahan bukti utama.",
+      "D": "Teks menyebut 'dua tahun terakhir', bukan dua minggu.",
+      "E": "Luas ruang kelas tidak dibahas dalam bacaan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

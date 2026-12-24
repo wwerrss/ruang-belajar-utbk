@@ -1,0 +1,68 @@
+{
+  "id": "q-pu-0009",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "tabel_benar_salah",
+  "stimulus": {
+    "type": "text",
+    "content": "Premis 1: Jika curah hujan di wilayah hulu tinggi, maka debit air sungai meningkat.\nPremis 2: Jika debit air sungai meningkat, maka pintu air bendungan dibuka.\nFakta: Hari ini pintu air bendungan tidak dibuka."
+  },
+  "prompt": "Berdasarkan premis dan fakta di atas, tentukan apakah setiap simpulan berikut BENAR atau SALAH!",
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Debit air sungai hari ini tidak meningkat."
+    },
+    {
+      "id": "S2",
+      "text": "Curah hujan di wilayah hulu hari ini tidak tinggi."
+    },
+    {
+      "id": "S3",
+      "text": "Jika curah hujan di hulu tidak tinggi, maka pintu air bendungan tidak pernah dibuka."
+    }
+  ],
+  "answer_key": {
+    "S1": "Benar",
+    "S2": "Benar",
+    "S3": "Salah"
+  },
+  "hints": [
+    "Gunakan kontraposisi berantai dari fakta 'pintu air bendungan tidak dibuka' (¬R).",
+    "Hati-hati pada S3: apakah invers ('Jika bukan P, maka bukan R') dijamin pasti benar?"
+  ],
+  "explanation": {
+    "concept": "Silogisme hipotetik dan kontraposisi berantai.",
+    "steps": [
+      "Misalkan P = curah hujan hulu tinggi, Q = debit sungai meningkat, R = pintu air dibuka. Premis: P → Q → R.",
+      "Fakta ¬R (pintu air tidak dibuka) mengakibatkan ¬Q (S1 Benar) dan seterusnya ¬P (S2 Benar) melalui kontraposisi.",
+      "S3 berbentuk invers (¬P → ¬R) yang tidak sah secara logika karena pintu air bisa saja dibuka untuk pemeliharaan meski hujan tidak tinggi."
+    ],
+    "statement_feedback": {
+      "S1": "Benar: kontraposisi langsung dari Q → R dan fakta ¬R.",
+      "S2": "Benar: kontraposisi lanjutan dari P → Q dan ¬Q.",
+      "S3": "Salah: ¬P → ¬R adalah invers yang tidak ekuivalen dengan P → R."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

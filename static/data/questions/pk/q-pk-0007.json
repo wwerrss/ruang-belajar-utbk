@@ -1,0 +1,64 @@
+{
+  "id": "q-pk-0007",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "lanjut",
+  "sub_type": "perbandingan_pq",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui $-2 < x < 2$ dan $x \\neq 0$. Perhatikan dua kuantitas berikut:\n$P = x^2$\n$Q = 2x$"
+  },
+  "prompt": "Manakah hubungan yang tepat antara kuantitas $P$ dan $Q$ berdasarkan informasi yang diberikan?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Kuantitas $P$ lebih besar daripada $Q$ ($P > Q$)"
+    },
+    {
+      "id": "B",
+      "text": "Kuantitas $Q$ lebih besar daripada $P$ ($Q > P$)"
+    },
+    {
+      "id": "C",
+      "text": "Kuantitas $P$ sama dengan $Q$ ($P = Q$)"
+    },
+    {
+      "id": "D",
+      "text": "Informasi yang diberikan tidak cukup untuk memutuskan salah satu dari tiga pilihan di atas"
+    }
+  ],
+  "answer_key": "D",
+  "hints": [
+    "Jangan hanya menguji satu bilangan positif! Coba uji nilai $x$ negatif di dalam interval $-2 < x < 2$.",
+    "Bandingkan hasil untuk $x = 1$ versus $x = -1$."
+  ],
+  "explanation": {
+    "concept": "Perbandingan kuantitatif $P$ dan $Q$ dengan uji batas negatif dan positif.",
+    "steps": [
+      "Uji $x = 1$ (memenuhi $-2 < x < 2, x \\neq 0$): $P = 1^2 = 1$ dan $Q = 2(1) = 2$, sehingga $P < Q$.",
+      "Uji $x = -1$ (memenuhi $-2 < x < 2, x \\neq 0$): $P = (-1)^2 = 1$ dan $Q = 2(-1) = -2$, sehingga $P > Q$.",
+      "Karena hubungan $P$ dan $Q$ berubah tergantung nilai $x$, informasi tidak cukup untuk memutuskan hubungan tunggal (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Hanya berlaku jika $x < 0$, tidak berlaku saat $x = 1$.",
+      "B": "Hanya berlaku jika $0 < x < 2$, tidak berlaku saat $x = -1$.",
+      "C": "$x^2 = 2x$ pada interval tersebut hanya terjadi saat $x = 0$, padahal $x \\neq 0$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

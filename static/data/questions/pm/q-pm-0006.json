@@ -1,0 +1,47 @@
+{
+  "id": "q-pm-0006",
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "isian_singkat",
+  "stimulus": {
+    "type": "svg",
+    "content": "Sebuah bak penampungan air berbentuk balok dengan panjang $10\\text{ m}$, lebar $6\\text{ m}$, dan kedalaman seragam $1{,}5\\text{ m}$ dalam keadaan kosong. Bak tersebut diisi secara bersamaan oleh dua pipa: Pipa A berdebit $3\\text{ m}^3/\\text{jam}$ dan Pipa B berdebit $2\\text{ m}^3/\\text{jam}$.",
+    "svg": "<svg viewBox='0 0 320 155' role='img' aria-label='Sketsa bak balok panjang 10m lebar 6m tinggi 1.5m' style='max-width:340px;width:100%;height:auto;display:block;margin:8px auto;'><polygon points='40,55 210,55 270,25 100,25' fill='rgba(35,92,78,0.12)' stroke='currentColor' stroke-width='2'/><polygon points='40,55 210,55 210,120 40,120' fill='rgba(35,92,78,0.08)' stroke='currentColor' stroke-width='2'/><polygon points='210,55 270,25 270,90 210,120' fill='rgba(35,92,78,0.18)' stroke='currentColor' stroke-width='2'/><text x='110' y='138' fill='currentColor' font-size='13' font-weight='700'>p = 10 m</text><text x='246' y='114' fill='currentColor' font-size='13' font-weight='700'>l = 6 m</text><text x='8' y='92' fill='currentColor' font-size='12' font-weight='700'>t = 1,5 m</text></svg>"
+  },
+  "prompt": "Berapa JAM waktu yang dibutuhkan hingga bak penampungan terisi penuh? (Ketik angka bulat)",
+  "answer_key": "18",
+  "acceptable_answers": [
+    "18"
+  ],
+  "input_placeholder": "Ketik jumlah jam (angka bulat)",
+  "hints": [
+    "Hitung volume total bak balok: $V = p \\times l \\times t$.",
+    "Jumlahkan debit kedua pipa ($3 + 2 = 5\\text{ m}^3/\\text{jam}$), lalu bagi volume dengan debit gabungan."
+  ],
+  "explanation": {
+    "concept": "Volume bangun ruang balok dan laju pengisian gabungan.",
+    "steps": [
+      "Volume bak = $10 \\times 6 \\times 1{,}5 = 90\\text{ m}^3$.",
+      "Debit gabungan Pipa A + Pipa B = $3 + 2 = 5\\text{ m}^3/\\text{jam}$.",
+      "Waktu pengisian penuh = $90 \\div 5 = 18$ jam."
+    ],
+    "option_feedback": {}
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

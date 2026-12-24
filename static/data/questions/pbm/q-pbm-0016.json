@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0016",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 6,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pada tahun 2025, tim peneliti dari universitas negeri merancang sensor kualitas udara berbiaya rendah yang mampu memantau partikel debu halus di persimpangan kota. (2) Alat itu dipasang dibeberapa titik rawan kemacetan, seperti kawasan pasar, terminal, dan area sekolah. (3) Data hasil pengukuran dikirimkan secara otomatis ke layar informasi publik sehingga warga dapat mengetahui kondisi udara harian. (4) Meskipun alat tersebut masih dalam tahap uji coba hasil awalnya cukup menjanjikan untuk mendukung kebijakan penghijauan. (5) Oleh karena itu, pemerintah kota berencana memperluas jaringan sensor tersebut pada tahun depan."
+  },
+  "prompt": "Perbaikan ejaan untuk frasa *dibeberapa* pada kalimat (2) yang sesuai dengan kaidah EYD V adalah ....",
+  "answer_key": "E",
+  "hints": [
+    "Apakah *beberapa* merupakan kata kerja pasif atau penunjuk jumlah/lokasi?",
+    "Prinsip kunci: Kata depan *di* yang mendahului penunjuk tempat/jumlah tidak diserangkaikan dengan kata berikutnya."
+  ],
+  "explanation": {
+    "concept": "Kata depan *di* yang mendahului penunjuk tempat/jumlah tidak diserangkaikan dengan kata berikutnya.",
+    "steps": [
+      "*beberapa* bukan verba pasif → wajib ditulis terpisah: *di beberapa* titik rawan kemacetan (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Pemakaian dua preposisi sekaligus (*pada di*) tidak baku.",
+      "B": "Tanda hubung tidak digunakan untuk preposisi *di*.",
+      "C": "Tidak perlu huruf kapital di tengah kalimat.",
+      "D": "Salah karena *beberapa* bukan kata kerja."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "*pada di beberapa*"
+    },
+    {
+      "id": "B",
+      "text": "*di-beberapa*"
+    },
+    {
+      "id": "C",
+      "text": "*di Beberapa*"
+    },
+    {
+      "id": "D",
+      "text": "*dibeberapa* (sudah benar)"
+    },
+    {
+      "id": "E",
+      "text": "*di beberapa*"
+    }
+  ]
+}

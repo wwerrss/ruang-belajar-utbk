@@ -1,0 +1,70 @@
+{
+  "id": "q-lbe-0025",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 15,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "**Text 1**\nPublic libraries are experimenting with algorithmic recommendation feeds to help patrons discover forgotten titles inside vast digital catalogs. Supporters emphasize that automated suggestions lower search fatigue, surface diverse genres beyond bestseller lists, and encourage younger readers to borrow books tailored to their evolving interests. Crucially, librarians still oversee the underlying taxonomy so that public-interest materials remain visible.\n\n**Text 2**\nAlgorithmic curation risks turning civic reading spaces into narrow echo chambers modeled on commercial streaming platforms. Because recommendation models reward prior clicks, readers are repeatedly nudged toward familiar viewpoints rather than encountering challenging works chosen by trained human librarians. A library should widen horizons through serendipitous browsing, not merely optimize engagement metrics."
+  },
+  "prompt": "According to Text 2, **why** do recommendation models risk creating echo chambers?",
+  "answer_key": "B",
+  "hints": [
+    "Cari klausa '*Because recommendation models reward...*' di Text 2.",
+    "Prinsip kunci: Menemukan mekanisme sebab-akibat yang dinyatakan eksplisit pada Text 2."
+  ],
+  "explanation": {
+    "concept": "Menemukan mekanisme sebab-akibat yang dinyatakan eksplisit pada Text 2.",
+    "steps": [
+      "Model memberi bobot pada klik sebelumnya sehingga terus menyodorkan pandangan yang familier (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Penghapusan buku tidak disebut.",
+      "C": "Tidak membahas penolakan buku fisik.",
+      "D": "Tidak ada biaya langganan.",
+      "E": "Bahasa asing tidak dibahas."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "paired_passage",
+  "options": [
+    {
+      "id": "A",
+      "text": "Because they delete challenging books from digital storage."
+    },
+    {
+      "id": "B",
+      "text": "Because they reward prior clicks and repeatedly suggest familiar viewpoints."
+    },
+    {
+      "id": "C",
+      "text": "Because younger readers refuse to borrow physical novels."
+    },
+    {
+      "id": "D",
+      "text": "Because libraries charge subscription fees equal to streaming apps."
+    },
+    {
+      "id": "E",
+      "text": "Because taxonomy tags are written in foreign languages."
+    }
+  ]
+}

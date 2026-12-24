@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0009",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Paragraf 1: Program bank sampah sekolah melatih siswa memilah kertas, botol plastik, dan kardus bekas sebelum ditimbang setiap Jumat. Dana hasil penjualan sampah terpilah dikelola transparan untuk membeli bibit tanaman dan buku pojok baca kelas.\n\nParagraf 2: Meski sempat dianggap merepotkan pada bulan pertama, keterlibatan siswa justru meningkat setelah setiap kelas dapat melihat langsung manfaat hasil tabungannya."
+  },
+  "prompt": "Hubungan isi Paragraf 2 terhadap Paragraf 1 adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Paragraf 2 membantah sistem pencatatan dana transparan pada Paragraf 1."
+    },
+    {
+      "id": "B",
+      "text": "Paragraf 2 memaparkan perubahan respons siswa terhadap program yang dijelaskan pada Paragraf 1."
+    },
+    {
+      "id": "C",
+      "text": "Paragraf 2 berisi rincian harga jual kertas dan botol plastik yang belum disebut di Paragraf 1."
+    },
+    {
+      "id": "D",
+      "text": "Paragraf 2 menyimpulkan bahwa bank sampah sekolah sebaiknya dihentikan."
+    },
+    {
+      "id": "E",
+      "text": "Paragraf 2 menjelaskan aturan hukum pengelolaan sampah kota."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Paragraf 1 menjelaskan mekanisme dan tujuan program bank sampah sekolah.",
+    "Paragraf 2 membahas reaksi awal ('sempat dianggap merepotkan') lalu perkembangannya ('keterlibatan siswa justru meningkat')."
+  ],
+  "explanation": {
+    "concept": "Menentukan hubungan gagasan antarparagraf dalam teks informasi.",
+    "steps": [
+      "Paragraf 1 memaparkan cara kerja program bank sampah dan pemanfaatan dananya.",
+      "Paragraf 2 mengulas dinamika sikap/partisipasi siswa dari awalnya ragu hingga meningkat setelah melihat hasil nyata."
+    ],
+    "option_feedback": {
+      "A": "Tidak ada bantahan terhadap transparansi dana.",
+      "C": "Tidak ada rincian harga jual barang dalam Paragraf 2.",
+      "D": "Justru partisipasi meningkat, bukan dihentikan.",
+      "E": "Paragraf 2 tidak membahas hukum sampah kota."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

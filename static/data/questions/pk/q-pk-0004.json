@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0004",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Bandingkan kelima nilai persentase berikut tanpa menghitung secara berbelit."
+  },
+  "prompt": "Manakah nilai berikut yang PALING KECIL?",
+  "options": [
+    {
+      "id": "A",
+      "text": "12% dari 5"
+    },
+    {
+      "id": "B",
+      "text": "8% dari 7"
+    },
+    {
+      "id": "C",
+      "text": "15% dari 4"
+    },
+    {
+      "id": "D",
+      "text": "9% dari 6"
+    },
+    {
+      "id": "E",
+      "text": "20% dari 3"
+    }
+  ],
+  "answer_key": "D",
+  "hints": [
+    "Ingat bahwa a% dari b sama dengan (a × b) / 100. Karena pembaginya sama (100), cukup bandingkan hasil perkalian a × b!",
+    "Hitung cepat: 12×5=60, 8×7=56, 15×4=60, 9×6=54, 20×3=60."
+  ],
+  "explanation": {
+    "concept": "Perbandingan persentase cepat dengan membandingkan pembilang a × b ketika penyebut sama (100).",
+    "steps": [
+      "A: 12 × 5 = 60 → 0,60.",
+      "B: 8 × 7 = 56 → 0,56.",
+      "C: 15 × 4 = 60 → 0,60.",
+      "D: 9 × 6 = 54 → 0,54 (terkecil).",
+      "E: 20 × 3 = 60 → 0,60."
+    ],
+    "option_feedback": {
+      "A": "0,60 lebih besar daripada 0,54.",
+      "B": "0,56 masih sedikit lebih besar daripada 0,54.",
+      "C": "0,60 lebih besar daripada 0,54.",
+      "E": "0,60 lebih besar daripada 0,54."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0002",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-induktif-kuantitatif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Jumlah pengunjung perpustakaan desa selama lima hari berturut-turut tercatat sebagai berikut: 14, 17, 23, 32, 44."
+  },
+  "prompt": "Jika pola kenaikan harian tetap berlanjut, berapa jumlah pengunjung pada hari keenam?",
+  "options": [
+    {
+      "id": "A",
+      "text": "53"
+    },
+    {
+      "id": "B",
+      "text": "56"
+    },
+    {
+      "id": "C",
+      "text": "59"
+    },
+    {
+      "id": "D",
+      "text": "60"
+    },
+    {
+      "id": "E",
+      "text": "62"
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Hitung selisih antara setiap dua angka yang berurutan terlebih dahulu.",
+    "Perhatikan barisan selisihnya: +3, +6, +9, +12. Pola apa yang terlihat?",
+    "Tambahkan selisih berikutnya (+15) ke angka terakhir (44)."
+  ],
+  "explanation": {
+    "concept": "Deret aritmetika bertingkat (selisih tingkat kedua tetap).",
+    "steps": [
+      "Hitung selisih antar suku: 17−14 = 3, 23−17 = 6, 32−23 = 9, 44−32 = 12.",
+      "Selisih bertambah tetap sebesar +3 setiap hari, sehingga selisih berikutnya adalah 12 + 3 = 15.",
+      "Pengunjung hari keenam = 44 + 15 = 59."
+    ],
+    "option_feedback": {
+      "A": "53 hanya menambah +9, padahal selisih sebelumnya sudah +12.",
+      "B": "56 menganggap selisih tetap +12, mengabaikan kenaikan +3 tiap langkah.",
+      "D": "60 hasil dari 44 + 16, tidak mengikuti kelipatan 3.",
+      "E": "62 hasil dari 44 + 18, melompati satu tingkat kenaikan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

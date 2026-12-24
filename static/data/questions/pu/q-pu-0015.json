@@ -1,0 +1,69 @@
+{
+  "id": "q-pu-0015",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 5,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pu",
+  "topic_id": "pu-logika-deduktif",
+  "competency_ids": [
+    "pu-deduktif"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Untuk memperoleh sertifikat kelulusan praktikum, mahasiswa **hanya perlu** menuntaskan laporan akhir **dan** lulus uji lab. Raka lulus uji lab."
+  },
+  "prompt": "Manakah pernyataan yang **pasti benar**?",
+  "answer_key": "E",
+  "hints": [
+    "Syarat cukup gabungan: (Laporan $\\land$ Uji Lab) $\\to$ Sertifikat.",
+    "Raka sudah memenuhi bagian Uji Lab."
+  ],
+  "explanation": {
+    "concept": "Konjungsi dua syarat cukup menghasilkan implikasi kondisional apabila satu syarat telah terpenuhi.",
+    "steps": [
+      "Karena Uji Lab sudah benar, tersisa syarat laporan akhir: jika Raka menuntaskannya, kedua syarat lengkap sehingga ia memperoleh sertifikat (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Tidak ada larangan menuntaskan laporan.",
+      "B": "Status laporan akhir Raka belum diketahui.",
+      "C": "Tingkat kesulitan tidak dibahas.",
+      "D": "Lulus uji lab saja belum cukup."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Raka tidak mungkin menuntaskan laporan akhir."
+    },
+    {
+      "id": "B",
+      "text": "Raka pasti memperoleh sertifikat kelulusan praktikum."
+    },
+    {
+      "id": "C",
+      "text": "Uji lab lebih sulit dibandingkan laporan akhir."
+    },
+    {
+      "id": "D",
+      "text": "Semua mahasiswa yang lulus uji lab memperoleh sertifikat."
+    },
+    {
+      "id": "E",
+      "text": "Jika Raka menuntaskan laporan akhir, ia memperoleh sertifikat kelulusan praktikum."
+    }
+  ]
+}

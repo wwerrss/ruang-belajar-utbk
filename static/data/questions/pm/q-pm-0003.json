@@ -1,0 +1,69 @@
+{
+  "id": "q-pm-0003",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Nilai akhir seleksi siswa teladan ditentukan dengan bobot 70% nilai akademik dan 30% nilai proyek sosial. Berikut data tiga kandidat: Andi (akademik 80, proyek 90), Bela (akademik 86, proyek 70), dan Candra (akademik 84, proyek 80)."
+  },
+  "prompt": "Siapakah kandidat dengan nilai akhir TERTINGGI beserta nilainya?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Andi dengan nilai 83,0"
+    },
+    {
+      "id": "B",
+      "text": "Bela dengan nilai 81,2"
+    },
+    {
+      "id": "C",
+      "text": "Candra dengan nilai 82,8"
+    },
+    {
+      "id": "D",
+      "text": "Andi dengan nilai 85,0"
+    },
+    {
+      "id": "E",
+      "text": "Candra dengan nilai 83,2"
+    }
+  ],
+  "answer_key": "A",
+  "hints": [
+    "Hitung nilai berbobot tiap kandidat: 0,7 × (akademik) + 0,3 × (proyek).",
+    "Andi: 0,7(80) + 0,3(90) = 56 + 27 = 83,0. Bandingkan dengan Bela dan Candra!"
+  ],
+  "explanation": {
+    "concept": "Pemodelan rata-rata berbobot (weighted average) dalam pengambilan keputusan.",
+    "steps": [
+      "Andi = 0,7(80) + 0,3(90) = 56 + 27 = 83,0.",
+      "Bela = 0,7(86) + 0,3(70) = 60,2 + 21 = 81,2.",
+      "Candra = 0,7(84) + 0,3(80) = 58,8 + 24 = 82,8.",
+      "Nilai tertinggi adalah Andi (83,0)."
+    ],
+    "option_feedback": {
+      "B": "81,2 milik Bela adalah yang terendah di antara ketiga kandidat.",
+      "C": "82,8 milik Candra berada di urutan kedua, sedikit di bawah 83,0.",
+      "D": "85,0 adalah rata-rata biasa (50:50), bukan bobot 70:30.",
+      "E": "Perhitungan 0,7(84)+0,3(80) menghasilkan 82,8, bukan 83,2."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

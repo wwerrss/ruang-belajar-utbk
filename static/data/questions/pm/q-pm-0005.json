@@ -1,0 +1,68 @@
+{
+  "id": "q-pm-0005",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Harga satu buku catatan lebih mahal Rp4.000 dibandingkan harga satu pulpen. Dimas membeli 2 buku catatan dan 3 pulpen dengan total pembayaran Rp43.000."
+  },
+  "prompt": "Berapakah harga 1 buku catatan?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Rp7.000"
+    },
+    {
+      "id": "B",
+      "text": "Rp9.000"
+    },
+    {
+      "id": "C",
+      "text": "Rp11.000"
+    },
+    {
+      "id": "D",
+      "text": "Rp12.000"
+    },
+    {
+      "id": "E",
+      "text": "Rp15.000"
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Misalkan harga pulpen = p, maka harga buku catatan = p + 4.000.",
+    "Susun persamaan total belanja: 2(p + 4.000) + 3p = 43.000, selesaikan untuk p, lalu jangan lupa tambahkan 4.000 untuk harga buku!"
+  ],
+  "explanation": {
+    "concept": "Pemodelan sistem persamaan linear satu/dua variabel dari masalah transaksi sehari-hari.",
+    "steps": [
+      "Misal pulpen = p, buku = p + 4.000.",
+      "2(p + 4.000) + 3p = 43.000 ⇒ 5p + 8.000 = 43.000 ⇒ 5p = 35.000 ⇒ p = 7.000.",
+      "Harga 1 buku catatan = 7.000 + 4.000 = Rp11.000."
+    ],
+    "option_feedback": {
+      "A": "Rp7.000 adalah harga 1 pulpen, bukan harga buku catatan.",
+      "B": "Rp9.000 tidak memenuhi 2(9.000) + 3(5.000) = 33.000 ≠ 43.000.",
+      "D": "Rp12.000 menghasilkan total 2(12.000) + 3(8.000) = 48.000.",
+      "E": "Rp15.000 menghasilkan total 2(15.000) + 3(11.000) = 63.000."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

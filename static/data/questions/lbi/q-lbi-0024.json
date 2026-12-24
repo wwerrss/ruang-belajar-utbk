@@ -1,0 +1,70 @@
+{
+  "id": "q-lbi-0024",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 14,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di balik kemudahan panggilan video, penyimpanan awan, dan pencarian cepat, terdapat gedung-gedung pusat data (data center) yang bekerja tanpa henti sepanjang tahun. (2) Sebagian besar listrik yang masuk ke pusat data tidak hanya menggerakkan peladen (server), tetapi juga menyalakan sistem pendingin agar perangkat elektronik tidak mengalami panas berlebih. (3) Indikator efisiensi energi yang lazim digunakan industri adalah PUE (Power Usage Effectiveness), yakni rasio antara total energi yang dikonsumsi fasilitas dan energi yang benar-benar dipakai perangkat komputasi.\n\n(4) Semakin mendekati angka 1,0, semakin kecil energi tambahan yang terbuang untuk pendinginan dan distribusi listrik. (5) Sebuah pusat data berdesain lama mungkin mencatat PUE 1,9, sedangkan fasilitas modern dengan sirkulasi udara dingin terarah dan pendingin berbasis air daur ulang dapat menekan PUE hingga sekitar 1,2. (6) Walakin, efisiensi perangkat keras tidak otomatis menurunkan total jejak karbon apabila konsumsi layanan digital masyarakat terus berlipat ganda dan sumber listrik regional masih didominasi bahan bakar fosil—sebuah paradoks yang dikenal sebagai efek pantulan (rebound effect)."
+  },
+  "prompt": "Berdasarkan teks, tentukan status kebenaran setiap pernyataan berikut (**Benar** atau **Salah**).",
+  "answer_key": {
+    "s1": "Salah",
+    "s2": "Benar",
+    "s3": "Benar"
+  },
+  "hints": [
+    "Cek urutan pembilang dan penyebut PUE pada kalimat (3).",
+    "Untuk s3, jika energi komputasi = 1 bagian, total = 1,9 bagian, maka beban nonkomputasi = 0,9 bagian."
+  ],
+  "explanation": {
+    "concept": "Verifikasi urutan rumus rasio dan implikasi logis pernyataan dari teks sains.",
+    "steps": [
+      "s1: Terbalik! PUE = Total energi ÷ Energi komputasi, bukan sebaliknya. Salah.",
+      "s2: Sesuai langsung dengan efek pantulan pada kalimat (6). Benar.",
+      "s3: 1,9 - 1,0 = 0,9 bagian = 90% dari energi komputasi. Benar."
+    ],
+    "statement_feedback": {
+      "s1": "Salah, pembilang dan penyebutnya tertukar.",
+      "s2": "Benar, ini inti peringatan pada kalimat (6).",
+      "s3": "Benar, jika komputasi = E maka total = 1,9E sehingga nonkomputasi = 0,9E (90% dari E)."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "PUE dihitung dengan membagi energi komputasi oleh total energi gedung."
+    },
+    {
+      "id": "s2",
+      "text": "Penurunan PUE saja tidak menjamin penurunan emisi karbon apabila permintaan layanan tumbuh pesat dengan listrik berbasis fosil."
+    },
+    {
+      "id": "s3",
+      "text": "Pada pusat data ber-PUE 1,9, energi nonkomputasi mencapai 90% dari energi yang dipakai perangkat komputasi."
+    }
+  ]
+}

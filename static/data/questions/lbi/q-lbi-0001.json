@@ -1,0 +1,67 @@
+{
+  "id": "q-lbi-0001",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Penelitian di empat kabupaten pesisir menunjukkan bahwa rehabilitasi mangrove selama lima tahun menurunkan abrasi pantai hingga 35 persen di lokasi yang rutin dirawat warga. Namun, di lokasi yang hanya ditanami bibit tanpa pemantauan berkala, tingkat keberhasilan tumbuh bibit berada di bawah 30 persen."
+  },
+  "prompt": "Pernyataan manakah yang PALING didukung oleh isi bacaan tersebut?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Penanaman bibit mangrove selalu gagal mencegah abrasi di semua wilayah."
+    },
+    {
+      "id": "B",
+      "text": "Keberhasilan rehabilitasi mangrove sangat dipengaruhi oleh perawatan dan pemantauan berkelanjutan."
+    },
+    {
+      "id": "C",
+      "text": "Abrasi pantai di seluruh Indonesia turun 35 persen dalam lima tahun terakhir."
+    },
+    {
+      "id": "D",
+      "text": "Warga pesisir tidak mampu menanam bibit mangrove tanpa bantuan alat berat."
+    },
+    {
+      "id": "E",
+      "text": "Pemantauan berkala menjamin 100 persen bibit mangrove dapat bertahan hidup."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Bandingkan dua kondisi dalam teks: lokasi yang rutin dirawat warga vs lokasi tanpa pemantauan berkala.",
+    "Eliminasi opsi yang mengandung kata ekstrem seperti 'selalu', 'seluruh Indonesia', atau '100 persen'."
+  ],
+  "explanation": {
+    "concept": "Menarik inferensi yang proporsional dan didukung bukti perbandingan dalam teks.",
+    "steps": [
+      "Teks membandingkan dua perlakuan: dirawat rutin (abrasi turun hingga 35%) vs tanpa pemantauan (tumbuh < 30%).",
+      "Perbandingan itu mendukung simpulan bahwa perawatan dan pemantauan berkelanjutan berperan penting bagi keberhasilan rehabilitasi."
+    ],
+    "option_feedback": {
+      "A": "Bertentangan dengan fakta bahwa lokasi terawat berhasil menurunkan abrasi hingga 35%.",
+      "C": "Data hanya berasal dari empat kabupaten pesisir, bukan seluruh Indonesia.",
+      "D": "Teks tidak menyinggung alat berat atau ketidakmampuan warga.",
+      "E": "Teks tidak pernah mengklaim tingkat bertahan hidup 100%."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

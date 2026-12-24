@@ -1,0 +1,70 @@
+{
+  "id": "q-pm-0001",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-pemodelan-masalah-nyata",
+  "competency_ids": [
+    "pm-pemodelan-nyata"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Sebuah layanan pengiriman paket menerapkan tarif Rp12.000 untuk 2 kg pertama dan Rp4.500 untuk setiap kilogram berikutnya (kelebihan berat kurang dari 1 kg dibulatkan ke atas menjadi 1 kg)."
+  },
+  "prompt": "Jika Rina mengirim paket seberat 5,3 kg, berapa total biaya pengiriman yang harus dibayar?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Rp25.500"
+    },
+    {
+      "id": "B",
+      "text": "Rp27.000"
+    },
+    {
+      "id": "C",
+      "text": "Rp30.000"
+    },
+    {
+      "id": "D",
+      "text": "Rp34.500"
+    },
+    {
+      "id": "E",
+      "text": "Rp39.000"
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Terapkan aturan pembulatan terlebih dahulu: 5,3 kg dibulatkan ke atas menjadi berapa kg?",
+    "Setelah dibulatkan menjadi 6 kg, kurangi 2 kg pertama untuk mendapatkan jumlah kilogram tambahan.",
+    "Hitung Rp12.000 + (4 × Rp4.500)."
+  ],
+  "explanation": {
+    "concept": "Pemodelan tarif bertingkat dengan syarat pembulatan ke atas (ceiling).",
+    "steps": [
+      "Berat 5,3 kg dibulatkan ke atas menjadi 6 kg.",
+      "2 kg pertama dikenakan biaya Rp12.000.",
+      "Sisa berat tambahan = 6 − 2 = 4 kg, biaya tambahan = 4 × Rp4.500 = Rp18.000.",
+      "Total biaya = Rp12.000 + Rp18.000 = Rp30.000."
+    ],
+    "option_feedback": {
+      "A": "Rp25.500 muncul jika membulatkan 5,3 kg ke bawah menjadi 5 kg (3 kg tambahan).",
+      "B": "Rp27.000 adalah hasil 6 × Rp4.500 tanpa tarif awal 2 kg pertama.",
+      "D": "Rp34.500 keliru memakai 5 kg tambahan (seolah tarif awal hanya 1 kg).",
+      "E": "Rp39.000 menghitung seluruh 6 kg dikali Rp4.500 lalu ditambah Rp12.000."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "q-ppu-0006",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-imbuhan-frasa-inti",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "kalimat_inti",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan kalimat berikut: 'Pemerintah daerah di kawasan pesisir selatan, yang selama tiga tahun terakhir menghadapi ancaman abrasi cukup berat, mulai membangun sabuk hijau mangrove bersama kelompok nelayan setempat.'"
+  },
+  "prompt": "Inti kalimat tersebut adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pemerintah daerah menghadapi ancaman abrasi."
+    },
+    {
+      "id": "B",
+      "text": "Kawasan pesisir selatan menghadapi abrasi berat."
+    },
+    {
+      "id": "C",
+      "text": "Pemerintah daerah mulai membangun sabuk hijau mangrove."
+    },
+    {
+      "id": "D",
+      "text": "Kelompok nelayan setempat membangun sabuk hijau."
+    },
+    {
+      "id": "E",
+      "text": "Pemerintah daerah dan nelayan menghadapi abrasi."
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Singkirkan dulu keterangan tempat ('di kawasan pesisir selatan') dan klausa perluasan di antara dua koma ('yang selama tiga tahun terakhir...').",
+    "Cari Subjek utama dan Predikat aktif utama setelah tanda koma penutup."
+  ],
+  "explanation": {
+    "concept": "Mengekstrak kalimat inti (S + P + O) dari kalimat majemuk bertingkat.",
+    "steps": [
+      "Subjek inti: 'Pemerintah daerah'. Frasa 'di kawasan pesisir selatan' dan 'yang selama tiga tahun terakhir...' adalah perluasan Subjek.",
+      "Predikat inti: 'mulai membangun'.",
+      "Objek inti: 'sabuk hijau mangrove'. Frasa 'bersama kelompok nelayan setempat' adalah keterangan penyerta.",
+      "Jadi kalimat intinya: 'Pemerintah daerah mulai membangun sabuk hijau mangrove.'"
+    ],
+    "option_feedback": {
+      "A": "'Menghadapi ancaman abrasi' berada di dalam anak kalimat perluasan subjek (yang...).",
+      "B": "Kawasan pesisir selatan bukan subjek kalimat.",
+      "D": "Nelayan adalah bagian keterangan penyerta, bukan subjek inti.",
+      "E": "Mengubah keterangan penyerta dan anak kalimat menjadi inti kalimat."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

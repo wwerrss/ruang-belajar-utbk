@@ -1,0 +1,69 @@
+{
+  "id": "q-ppu-0026",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 16,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Di wilayah kepulauan terpencil, jaringan koperasi nelayan berperan sebagai penopang ekonomi keluarga. (2) Koperasi membeli hasil tangkapan anggota dengan harga transparan sehingga nelayan terhindar dari permainan tengkulak yang merugikan. (3) Selain itu, **tiga perahu fiber** bantuan bersama meningkatkan jangkauan tangkap secara aman saat ombak sedang bersahabat. (4) Keuntungan tahunan koperasi disisihkan sebagian untuk dana darurat perbaikan mesin perahu dan beasiswa anak nelayan. (5) Model solidaritas ekonomi semacam ini memperlihatkan bahwa kemandirian masyarakat dapat tumbuh dari kerja kolektif."
+  },
+  "prompt": "Yang dimaksud dengan **tengkulak** pada kalimat (2) adalah ....",
+  "answer_key": "D",
+  "hints": [
+    "Konteks menyebutkan koperasi memberi harga transparan sehingga nelayan terhindar dari 'permainan tengkulak yang merugikan'.",
+    "Prinsip kunci: Makna kata sosial-ekonomi disimpulkan dari fungsi kontrasnya terhadap koperasi."
+  ],
+  "explanation": {
+    "concept": "Makna kata sosial-ekonomi disimpulkan dari fungsi kontrasnya terhadap koperasi.",
+    "steps": [
+      "Tengkulak adalah perantara pembeli hasil tangkapan yang kerap menetapkan harga tidak transparan/merugikan nelayan (Opsi D)."
+    ],
+    "option_feedback": {
+      "A": "Beasiswa ditujukan untuk anak nelayan.",
+      "B": "Bukan mekanik.",
+      "C": "Tidak relevan dengan harga tangkapan.",
+      "E": "Tidak membahas wisata."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "anggota koperasi penerima beasiswa"
+    },
+    {
+      "id": "B",
+      "text": "mekanik khusus perbaikan mesin perahu"
+    },
+    {
+      "id": "C",
+      "text": "petugas penjaga mercusuar pulau"
+    },
+    {
+      "id": "D",
+      "text": "pedagang perantara yang membeli hasil produksi langsung dari produsen sering dengan harga menekan"
+    },
+    {
+      "id": "E",
+      "text": "pemilik kapal wisata antarpulau"
+    }
+  ]
+}

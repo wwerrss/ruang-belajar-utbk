@@ -1,0 +1,69 @@
+{
+  "id": "q-lbe-0024",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 14,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "**Text 1**\nPublic libraries are experimenting with algorithmic recommendation feeds to help patrons discover forgotten titles inside vast digital catalogs. Supporters emphasize that automated suggestions lower search fatigue, surface diverse genres beyond bestseller lists, and encourage younger readers to borrow books tailored to their evolving interests. Crucially, librarians still oversee the underlying taxonomy so that public-interest materials remain visible.\n\n**Text 2**\nAlgorithmic curation risks turning civic reading spaces into narrow echo chambers modeled on commercial streaming platforms. Because recommendation models reward prior clicks, readers are repeatedly nudged toward familiar viewpoints rather than encountering challenging works chosen by trained human librarians. A library should widen horizons through serendipitous browsing, not merely optimize engagement metrics."
+  },
+  "prompt": "Determine whether each statement comparing Text 1 and Text 2 is **True** or **False**.",
+  "answer_key": {
+    "s1": "True",
+    "s2": "False",
+    "s3": "False"
+  },
+  "hints": [
+    "Baca ulang kalimat (2) dan (3) Text 1 serta kalimat (2) Text 2.",
+    "Prinsip kunci: Evaluasi klaim silang antar dua teks secara cermat terhadap kata negasi."
+  ],
+  "explanation": {
+    "concept": "Evaluasi klaim silang antar dua teks secara cermat terhadap kata negasi.",
+    "steps": [
+      "s1: True (Text 1: 'surface diverse genres beyond bestseller lists'). s2: False (Text 2 justru bilang 'nudged toward familiar viewpoints'). s3: False (Text 1: 'librarians still oversee')."
+    ],
+    "statement_feedback": {
+      "s1": "Sesuai langsung dengan Text 1.",
+      "s2": "Terbalik; model justru mendorong sudut pandang familier.",
+      "s3": "Bertentangan dengan kalimat terakhir Text 1."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "paired_passage",
+  "columns": [
+    "True",
+    "False"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Text 1 argues that automated suggestions can expose readers to titles beyond bestseller lists."
+    },
+    {
+      "id": "s2",
+      "text": "Text 2 claims that recommendation models discourage readers from staying in familiar viewpoints."
+    },
+    {
+      "id": "s3",
+      "text": "Text 1 states that librarians no longer oversee the catalog taxonomy."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0003",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-kalimat-efektif"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Perhatikan kalimat berikut: 'Pada hari Minggu pagi, warga kampung membersihkan saluran irigasi.'"
+  },
+  "prompt": "Pola penyusun kalimat tersebut secara berurutan adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "S–P–O–K"
+    },
+    {
+      "id": "B",
+      "text": "K–S–P–O"
+    },
+    {
+      "id": "C",
+      "text": "K–S–P–Pel"
+    },
+    {
+      "id": "D",
+      "text": "S–P–K–O"
+    },
+    {
+      "id": "E",
+      "text": "K–S–P–O–K"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Pisahkan unsur kalimatnya: 'Pada hari Minggu pagi' (keterangan waktu), 'warga kampung' (pelaku), 'membersihkan' (tindakan), 'saluran irigasi' (sasaran).",
+    "Uji apakah 'saluran irigasi' bisa dijadikan subjek kalimat pasif ('Saluran irigasi dibersihkan...'). Jika bisa, itu adalah Objek (O)."
+  ],
+  "explanation": {
+    "concept": "Analisis pola kalimat dasar: Keterangan (K) – Subjek (S) – Predikat (P) – Objek (O).",
+    "steps": [
+      "'Pada hari Minggu pagi' = Keterangan waktu (K).",
+      "'warga kampung' = Subjek (S).",
+      "'membersihkan' = Predikat verba aktif transitif (P).",
+      "'saluran irigasi' = Objek (O) karena dapat dipasifkan menjadi subjek."
+    ],
+    "option_feedback": {
+      "A": "Kalimat diawali Keterangan waktu, bukan Subjek.",
+      "C": "'Saluran irigasi' adalah Objek (bisa dipasifkan), bukan Pelengkap.",
+      "D": "Urutan unsur tidak dimulai oleh Subjek.",
+      "E": "Tidak ada Keterangan kedua di akhir kalimat."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

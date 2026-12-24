@@ -1,0 +1,67 @@
+{
+  "id": "q-lbe-0008",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Youth science clubs in rural districts often struggle to afford lab equipment. To bridge this gap, university volunteers pack portable microscope kits into backpacks and visit village schools twice a month. Teachers report that these hands-on visits spark curiosity far more effectively than memorizing textbook diagrams."
+  },
+  "prompt": "In the passage, the phrase 'this gap' refers to...",
+  "options": [
+    {
+      "id": "A",
+      "text": "the physical distance between university campuses and cities"
+    },
+    {
+      "id": "B",
+      "text": "the lack of affordable laboratory equipment in rural youth science clubs"
+    },
+    {
+      "id": "C",
+      "text": "the time interval between two monthly volunteer visits"
+    },
+    {
+      "id": "D",
+      "text": "the difference between biology and physics textbooks"
+    },
+    {
+      "id": "E",
+      "text": "the cost of manufacturing student backpacks"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Read the sentence immediately preceding 'To bridge this gap...'.",
+    "What problem is introduced in Sentence 1 that portable microscope kits are designed to solve?"
+  ],
+  "explanation": {
+    "concept": "Reference resolution ('this gap' / cohesive noun phrases) in English reading.",
+    "steps": [
+      "Sentence 1 introduces the problem: rural youth science clubs struggle to afford lab equipment.",
+      "Sentence 2 begins 'To bridge this gap, university volunteers pack portable microscope kits...', directly linking 'this gap' to the equipment shortage."
+    ],
+    "option_feedback": {
+      "A": "The gap is about lab access/equipment, not physical highway distance.",
+      "C": "Visits happen twice a month as the solution, not the problem gap.",
+      "D": "Textbooks are contrasted with hands-on visits, not compared across subjects.",
+      "E": "Backpacks are simply used to carry the kits."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

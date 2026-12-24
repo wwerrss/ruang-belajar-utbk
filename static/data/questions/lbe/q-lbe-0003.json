@@ -1,0 +1,67 @@
+{
+  "id": "q-lbe-0003",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Many coastal communities are restoring seagrass meadows because these underwater plants trap carbon much faster than tropical forests of the same area. In addition, dense seagrass beds shelter young fish and soften wave energy during storms."
+  },
+  "prompt": "In the passage, the word 'soften' is closest in meaning to...",
+  "options": [
+    {
+      "id": "A",
+      "text": "amplify"
+    },
+    {
+      "id": "B",
+      "text": "reduce"
+    },
+    {
+      "id": "C",
+      "text": "ignore"
+    },
+    {
+      "id": "D",
+      "text": "measure"
+    },
+    {
+      "id": "E",
+      "text": "create"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Look at the object of 'soften': 'wave energy during storms'.",
+    "If dense underwater plants protect coasts during storms, do they make wave energy stronger or weaker?"
+  ],
+  "explanation": {
+    "concept": "Determining vocabulary meaning from contextual clues in an English passage.",
+    "steps": [
+      "Seagrass beds protect coasts by sheltering fish and 'softening wave energy during storms'.",
+      "Making wave impact weaker means to 'reduce' its force."
+    ],
+    "option_feedback": {
+      "A": "'Amplify' means to increase, the opposite of what protective seagrass does.",
+      "C": "Plants physically interact with waves; they do not 'ignore' energy.",
+      "D": "'Measure' does not fit a natural physical barrier.",
+      "E": "Seagrass absorbs rather than creates storm wave energy."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

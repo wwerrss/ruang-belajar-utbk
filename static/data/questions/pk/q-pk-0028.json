@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0028",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 18,
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Diberikan fungsi kuadrat $f(x) = x^2 - 4x + 3$."
+  },
+  "prompt": "Tentukan apakah setiap pernyataan berikut **Benar** atau **Salah**.",
+  "answer_key": {
+    "s1": "Benar",
+    "s2": "Salah",
+    "s3": "Benar"
+  },
+  "hints": [
+    "Faktorkan $x^2 - 4x + 3 = (x - 1)(x - 3)$.",
+    "Hitung sumbu simetri $x = -b/(2a)$ lalu substitusi ke $f(x)$."
+  ],
+  "explanation": {
+    "concept": "Analisis titik potong sumbu-$x$, sumbu simetri, dan nilai ekstrem parabola.",
+    "steps": [
+      "s1: $(x-1)(x-3)=0 \\Rightarrow x=1$ dan $x=3$. Benar.",
+      "s3: $x = 4/2 = 2$. Benar.",
+      "s2: $f(2) = 4 - 8 + 3 = -1$, bukan $-2$. Salah."
+    ],
+    "statement_feedback": {
+      "s1": "Benar, $f(1) = 0$ dan $f(3) = 0$.",
+      "s2": "Salah, nilai minimumnya adalah $f(2) = -1$.",
+      "s3": "Benar, $x = -(-4)/(2\\cdot 1) = 2$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "columns": [
+    "Benar",
+    "Salah"
+  ],
+  "statements": [
+    {
+      "id": "s1",
+      "text": "Grafik $f(x)$ memotong sumbu-$x$ di titik $(1, 0)$ dan $(3, 0)$."
+    },
+    {
+      "id": "s2",
+      "text": "Nilai minimum fungsi $f(x)$ adalah $-2$."
+    },
+    {
+      "id": "s3",
+      "text": "Sumbu simetri parabola berada pada garis $x = 2$."
+    }
+  ]
+}

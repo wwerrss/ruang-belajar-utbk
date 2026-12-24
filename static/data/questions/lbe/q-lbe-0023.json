@@ -1,0 +1,70 @@
+{
+  "id": "q-lbe-0023",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 13,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-paired-vocab-purpose",
+  "competency_ids": [
+    "lbe-vocab-paired-texts"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "**Text 1**\nPublic libraries are experimenting with algorithmic recommendation feeds to help patrons discover forgotten titles inside vast digital catalogs. Supporters emphasize that automated suggestions lower search fatigue, surface diverse genres beyond bestseller lists, and encourage younger readers to borrow books tailored to their evolving interests. Crucially, librarians still oversee the underlying taxonomy so that public-interest materials remain visible.\n\n**Text 2**\nAlgorithmic curation risks turning civic reading spaces into narrow echo chambers modeled on commercial streaming platforms. Because recommendation models reward prior clicks, readers are repeatedly nudged toward familiar viewpoints rather than encountering challenging works chosen by trained human librarians. A library should widen horizons through serendipitous browsing, not merely optimize engagement metrics."
+  },
+  "prompt": "The word **serendipitous** in Text 2 is closest in meaning to ....",
+  "answer_key": "A",
+  "hints": [
+    "Lawan dari rekomendasi berbasis klik masa lalu yang terlalu terprediksi.",
+    "Prinsip kunci: *Serendipity* merujuk pada penemuan berharga secara kebetulan saat menjelajah rak."
+  ],
+  "explanation": {
+    "concept": "*Serendipity* merujuk pada penemuan berharga secara kebetulan saat menjelajah rak.",
+    "steps": [
+      "Menjelajah bebas (*browsing*) memungkinkan penemuan tak terduga yang menyenangkan (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Bukan makna terkait biaya.",
+      "C": "Tidak berarti dilarang.",
+      "D": "Berlawanan dengan sifat bebas browsing.",
+      "E": "Justru kebalikan dari predictable."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "sub_type": "paired_passage",
+  "options": [
+    {
+      "id": "A",
+      "text": "accidental and fortunate"
+    },
+    {
+      "id": "B",
+      "text": "expensive and slow"
+    },
+    {
+      "id": "C",
+      "text": "strictly prohibited"
+    },
+    {
+      "id": "D",
+      "text": "mechanically forced"
+    },
+    {
+      "id": "E",
+      "text": "statistically predictable"
+    }
+  ]
+}

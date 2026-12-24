@@ -1,0 +1,69 @@
+{
+  "id": "q-ppu-0016",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 6,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-makna-konteks"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Pengarsipan lisan merupakan tradisi penting dalam menjaga ingatan kolektif masyarakat pesisir. (2) Penutur lanjut usia mewariskan kisah pelayaran, cara membaca arah angin, serta pantangan laut melalui syair dan perbincangan santai pada malam hari. (3) Sayangnya, perubahan gaya hidup modern membuat minat generasi muda terhadap cerita lisan perlahan **memudar**. (4) Sejumlah peneliti muda kini merekam penuturan tersebut ke dalam format audio digital agar tidak punah ditelan zaman. (5) Langkah dokumentasi itu diharapkan mampu menjembatani jurang komunikasi antargenerasi."
+  },
+  "prompt": "Antonim (lawan makna) paling tepat untuk kata **memudar** pada kalimat (3) dalam konteks minat generasi muda adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Dalam konteks minat, *memudar* berarti melemah atau berkurang.",
+    "Prinsip kunci: Antonim kontekstual dicari dari makna kata dalam kalimat, bukan arti warna semata."
+  ],
+  "explanation": {
+    "concept": "Antonim kontekstual dicari dari makna kata dalam kalimat, bukan arti warna semata.",
+    "steps": [
+      "Lawan kata 'minat yang melemah/berkurang' adalah 'minat yang menguat' (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Sinonim kias dari melemah.",
+      "C": "Sinonim dari memudar.",
+      "D": "Tingkat lebih parah dari memudar.",
+      "E": "Sinonim dari menurun."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "menguat"
+    },
+    {
+      "id": "B",
+      "text": "melayu"
+    },
+    {
+      "id": "C",
+      "text": "redup"
+    },
+    {
+      "id": "D",
+      "text": "menghilang"
+    },
+    {
+      "id": "E",
+      "text": "merosot"
+    }
+  ]
+}

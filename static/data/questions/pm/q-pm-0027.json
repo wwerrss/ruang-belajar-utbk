@@ -1,0 +1,97 @@
+{
+  "id": "q-pm-0027",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 17,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text_table",
+    "content": "Sebuah survei kebugaran terhadap **150 siswa** SMA memetakan kebiasaan olahraga dan hasil tes kebugaran jasmani seperti pada tabel kontingensi berikut.",
+    "table": {
+      "headers": [
+        "Kebiasaan",
+        "Bugar",
+        "Kurang Bugar",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Olahraga Rutin",
+          "60",
+          "20",
+          "80"
+        ],
+        [
+          "Jarang Olahraga",
+          "30",
+          "40",
+          "70"
+        ],
+        [
+          "Total",
+          "90",
+          "60",
+          "150"
+        ]
+      ]
+    }
+  },
+  "prompt": "Jika dipilih satu siswa secara acak dari kelompok yang **berolahraga rutin**, berapa peluang siswa tersebut termasuk kategori **bugar**?",
+  "answer_key": "B",
+  "hints": [
+    "Ruang sampel bersyarat adalah total siswa olahraga rutin (80 orang).",
+    "Prinsip kunci: Peluang bersyarat: $P(B \\mid R) = \\frac{n(B \\cap R)}{n(R)}$."
+  ],
+  "explanation": {
+    "concept": "Peluang bersyarat: $P(B \\mid R) = \\frac{n(B \\cap R)}{n(R)}$.",
+    "steps": [
+      "$P(\\text{Bugar} \\mid \\text{Rutin}) = \\frac{60}{80} = \\frac{3}{4}$ (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "$60/150 = 2/5$ adalah peluang gabungan dari seluruh siswa.",
+      "C": "$90/150 = 3/5$ adalah peluang bugar total.",
+      "D": "$60/90 = 2/3$ adalah $P(\\text{Rutin} \\mid \\text{Bugar})$ (syarat terbalik).",
+      "E": "Salah penyederhanaan."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "$\\frac{2}{5}$"
+    },
+    {
+      "id": "B",
+      "text": "$\\frac{3}{4}$"
+    },
+    {
+      "id": "C",
+      "text": "$\\frac{3}{5}$"
+    },
+    {
+      "id": "D",
+      "text": "$\\frac{2}{3}$"
+    },
+    {
+      "id": "E",
+      "text": "$\\frac{4}{5}$"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "q-lbe-0001",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Public libraries have evolved far beyond quiet rooms filled with printed shelves. In many towns, they now provide free internet access, community workshops, and study spaces for students who lack quiet environments at home. Although digital devices are widespread, libraries remain vital because they offer equitable access regardless of household income."
+  },
+  "prompt": "What is the main idea of the passage?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Printed books are no longer needed because everyone owns digital devices."
+    },
+    {
+      "id": "B",
+      "text": "Public libraries continue to play an essential role by providing inclusive learning resources."
+    },
+    {
+      "id": "C",
+      "text": "Students should stop studying at home and move to community workshops."
+    },
+    {
+      "id": "D",
+      "text": "Free internet access is the only service offered by modern libraries."
+    },
+    {
+      "id": "E",
+      "text": "Libraries are becoming too noisy for readers who prefer printed books."
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Look at the opening sentence and the final sentence starting with 'Although...'.",
+    "The passage highlights how libraries expanded their services and why they remain vital for equitable access."
+  ],
+  "explanation": {
+    "concept": "Identifying the central claim (main idea) that covers the entire paragraph.",
+    "steps": [
+      "Sentence 1 introduces how libraries evolved beyond printed shelves.",
+      "Sentence 2 gives examples (free internet, workshops, study spaces).",
+      "Sentence 3 states the core conclusion: libraries remain vital for equitable access regardless of income."
+    ],
+    "option_feedback": {
+      "A": "Contradicts the passage; the author argues libraries are still vital despite digital devices.",
+      "C": "Overstates a detail; libraries help students who lack quiet spaces, not everyone.",
+      "D": "Too narrow; internet is only one of several services mentioned.",
+      "E": "The text never complains that libraries are too noisy."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

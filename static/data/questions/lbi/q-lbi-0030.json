@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0030",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 20,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Jauh sebelum jaringan logistik modern dan gudang berpendingin dikenal luas, sejumlah masyarakat agraria di kepulauan Nusantara telah membangun sistem lumbung pangan komunal di tiap dusun. (2) Bangunan kayu beratap ijuk atau sirap itu didirikan di atas umpak batu agar kelembapan tanah tidak merusak gabah, sementara celah ventilasi di bawah atap menjaga sirkulasi udara tetap kering. (3) Setiap keluarga menyisihkan sebagian hasil panen raya untuk disimpan bersama di bawah pengawasan tetua adat yang mencatat jumlah pinjaman dan pengembalian pada buku register desa.\n\n(4) Mekanisme ini bukan sekadar tempat penyimpanan fisik, melainkan bentuk jaring pengaman sosial ketika kemarau panjang atau serangan hama menggagalkan panen sebagian warga. (5) Warga yang meminjam beras saat paceklik tidak dikenai bunga uang; mereka hanya mengembalikan jumlah serupa ditambah sedikit cadangan bibit pada musim panen berikutnya. (6) Pada era perubahan iklim yang kerap memicu ketidakpastian pangan, adaptasi prinsip lumbung komunal—dipadukan dengan sensor kelembapan modern dan manajemen digital—dinilai dapat memperkuat ketahanan pangan di tingkat desa."
+  },
+  "prompt": "Judul yang paling tepat dan sesuai kaidah untuk teks tersebut adalah ....",
+  "answer_key": "E",
+  "hints": [
+    "Judul terbaik mencakup inti paragraf 1 (konsep lumbung komunal) dan paragraf 2 (peran ketahanan pangan masa kini).",
+    "Periksa apakah pilihan terlalu sempit atau bertentangan dengan isi teks."
+  ],
+  "explanation": {
+    "concept": "Judul ideal merepresentasikan topik menyeluruh dan gagasan utama teks secara akurat.",
+    "steps": [
+      "Paragraf 1 menjelaskan desain & pengelolaan lumbung komunal tradisional; paragraf 2 membahas nilai sosial dan adaptasinya untuk ketahanan pangan desa (Opsi E)."
+    ],
+    "option_feedback": {
+      "A": "Teks tidak memberi panduan membangun gudang berpendingin murah.",
+      "B": "Bertentangan dengan peran positif tetua adat sebagai pengawas.",
+      "C": "Terlalu sempit dan salah fokus pada bangunan kayu modern.",
+      "D": "Tidak membahas kerusakan atap ijuk akibat iklim."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Cara Membangun Gudang Berpendingin Termurah"
+    },
+    {
+      "id": "B",
+      "text": "Penghapusan Peran Tetua Adat dalam Distribusi Beras"
+    },
+    {
+      "id": "C",
+      "text": "Sejarah Sirkulasi Udara pada Bangunan Kayu Modern"
+    },
+    {
+      "id": "D",
+      "text": "Dampak Buruk Perubahan Iklim terhadap Atap Ijuk"
+    },
+    {
+      "id": "E",
+      "text": "Menghidupkan Kembali Lumbung Komunal untuk Ketahanan Pangan Desa"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "q-pm-0016",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 6,
+  "version": 1,
+  "status": "published",
+  "type": "short_answer",
+  "subtest_id": "pm",
+  "topic_id": "pm-geometri-peluang-grafik",
+  "competency_ids": [
+    "pm-geometri-peluang-data"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text_svg",
+    "content": "Sebuah taman komunitas berbentuk persegi panjang berukuran $12\\text{ m} \\times 8\\text{ m}$ memiliki kolam ikan persegi panjang di tengahnya berukuran $8\\text{ m} \\times 4\\text{ m}$ dengan kedalaman merata $1,5\\text{ m}$. Area abu-abu di sekeliling kolam akan dipasangi keramik persegi berukuran $40\\text{ cm} \\times 40\\text{ cm}$.",
+    "svg": "<svg viewBox=\"0 0 280 180\" role=\"img\" aria-label=\"Taman 12m kali 8m dengan kolam 8m kali 4m di tengah\" style=\"max-width:300px;height:auto;\"><rect width=\"280\" height=\"180\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"35\" y=\"25\" width=\"210\" height=\"120\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"70\" y=\"55\" width=\"140\" height=\"60\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><text x=\"140\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0c4a6e\" font-weight=\"700\">Kolam 8m × 4m</text><text x=\"140\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\">12 m</text><text x=\"20\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\">8 m</text></svg>"
+  },
+  "prompt": "Berapa **minimal** banyak keping keramik ($40\\text{ cm} \\times 40\\text{ cm}$) yang dibutuhkan untuk menutup seluruh area abu-abu tersebut? (Tuliskan angkanya saja.)",
+  "answer_key": "400",
+  "hints": [
+    "Konversikan 40 cm = 0,4 m sehingga luas 1 keping = $0,16\\text{ m}^2$.",
+    "Bagi luas area 64 m² oleh $0,16\\text{ m}^2$."
+  ],
+  "explanation": {
+    "concept": "Samakan satuan panjang/luas ke meter persegi sebelum membagi.",
+    "steps": [
+      "Luas 1 keramik = $0,4 \\times 0,4 = 0,16\\text{ m}^2$.",
+      "Jumlah = $64 \\div 0,16 = 400$ keping."
+    ]
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "input_placeholder": "Contoh: 400",
+  "acceptable_answers": [
+    "400"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "q-ppu-0002",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "ppu",
+  "topic_id": "ppu-makna-dan-koherensi",
+  "competency_ids": [
+    "ppu-hubungan-gagasan"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Penggunaan transportasi umum dapat menekan kemacetan dan emisi karbon di kota besar. (2) [ ... ], warga sering enggan beralih dari kendaraan pribadi jika jadwal angkutan tidak pasti dan akses halte jauh dari permukiman."
+  },
+  "prompt": "Konjungsi antarkalimat yang paling tepat untuk mengisi bagian rumpang pada kalimat (2) adalah...",
+  "options": [
+    {
+      "id": "A",
+      "text": "Oleh karena itu"
+    },
+    {
+      "id": "B",
+      "text": "Selain itu"
+    },
+    {
+      "id": "C",
+      "text": "Meskipun demikian"
+    },
+    {
+      "id": "D",
+      "text": "Dengan demikian"
+    },
+    {
+      "id": "E",
+      "text": "Selanjutnya"
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Bandingkan isi kalimat (1) dan kalimat (2): apakah keduanya searah atau saling bertolak belakang?",
+    "Kalimat (1) menjelaskan manfaat transportasi umum, sedangkan kalimat (2) menjelaskan keengganan warga. Hubungan ini bersifat pertentangan."
+  ],
+  "explanation": {
+    "concept": "Koherensi antarkalimat melalui pemilihan konjungsi yang sesuai dengan relasi makna.",
+    "steps": [
+      "Kalimat (1) menyampaikan sisi positif transportasi umum.",
+      "Kalimat (2) menyampaikan hambatan nyata yang membuat warga enggan menggunakannya.",
+      "Relasi pertentangan/konsesif paling tepat dihubungkan dengan 'Meskipun demikian'."
+    ],
+    "option_feedback": {
+      "A": "'Oleh karena itu' menandai hubungan sebab-akibat, bukan pertentangan.",
+      "B": "'Selain itu' menandai penambahan informasi yang searah.",
+      "D": "'Dengan demikian' digunakan untuk simpulan akhir.",
+      "E": "'Selanjutnya' menandai urutan waktu atau langkah."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

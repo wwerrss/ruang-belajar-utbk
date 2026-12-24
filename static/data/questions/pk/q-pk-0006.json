@@ -1,0 +1,71 @@
+{
+  "id": "q-pk-0006",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-aljabar-bilangan",
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "kecukupan_data",
+  "stimulus": {
+    "type": "text",
+    "content": "Diketahui $x$ dan $y$ adalah bilangan real. Berapakah nilai dari $x - y$?\n\nPernyataan (1): $x^2 - y^2 = 36$\nPernyataan (2): $x + y = 9$"
+  },
+  "prompt": "Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut!",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
+    },
+    {
+      "id": "B",
+      "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup."
+    },
+    {
+      "id": "C",
+      "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+    },
+    {
+      "id": "D",
+      "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup."
+    },
+    {
+      "id": "E",
+      "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    }
+  ],
+  "answer_key": "C",
+  "hints": [
+    "Uji (1) saja: $x^2 - y^2 = 36$ memiliki banyak pasangan solusi (mis. $x=10, y=8$ memberi $x-y=2$, atau $x=6, y=0$ memberi $x-y=6$).",
+    "Uji (2) saja: $x + y = 9$ juga punya banyak nilai $x - y$. Sekarang ingat faktorisasi $x^2 - y^2 = (x - y)(x + y)$!"
+  ],
+  "explanation": {
+    "concept": "Kecukupan Data dan identitas selisih kuadrat $x^2 - y^2 = (x - y)(x + y)$.",
+    "steps": [
+      "Pernyataan (1) saja tidak cukup: $(x=6, y=0) \\Rightarrow x-y=6$, sedangkan $(x=10, y=8) \\Rightarrow x-y=2$.",
+      "Pernyataan (2) saja tidak cukup: $(x=5, y=4) \\Rightarrow x-y=1$, sedangkan $(x=9, y=0) \\Rightarrow x-y=9$.",
+      "Jika digabungkan: $x^2 - y^2 = (x - y)(x + y) \\Rightarrow 36 = (x - y)(9) \\Rightarrow x - y = 4$ (tunggal!).",
+      "Jadi dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Pernyataan (1) saja masih menghasilkan banyak kemungkinan nilai $x - y$.",
+      "B": "Pernyataan (2) saja tidak menentukan nilai $x - y$ secara tunggal.",
+      "D": "Masing-masing pernyataan saja belum cukup.",
+      "E": "Gabungan keduanya langsung menghasilkan $x - y = 4$ secara pasti."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

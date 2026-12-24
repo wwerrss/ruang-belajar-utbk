@@ -1,0 +1,69 @@
+{
+  "id": "q-pbm-0023",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 13,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pbm",
+  "topic_id": "pbm-kalimat-efektif-eyd",
+  "competency_ids": [
+    "pbm-ejaan-tandabaca"
+  ],
+  "difficulty_editorial": "lanjut",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Koperasi pengrajin rotan di Desa Sukamaju berhasil menembus pasar luar negeri melalui strategi penjualan daring yang terkelola rapi. (2) Ketua koperasi, Dr. Hendra Wijaya, menegaskan bahwa mutu anyaman dan ketepatan waktu pengiriman menjadi kunci kepercayaan pembeli. (3) Selain itu para perajin rutin mengikuti pelatihan desain produk ramah lingkungan setiap dua bulan sekali. (4) Para pengrajin sekarang lebih fokus pada produk rumah tangga, misalnya: keranjang pakaian, kap lampu, dan alas piring. (5) Pendapatan rata-rata anggota meningkat sebesar 25 persen dibandingkan tahun sebelumnya."
+  },
+  "prompt": "Manakah **bentuk kata baku** KBBI yang paling tepat untuk menggantikan kata tidak baku *pengrajin* pada kalimat (1)?",
+  "answer_key": "A",
+  "hints": [
+    "Bandingkan dengan pembentukan *petani*, *pesilat*, dan *pelukis* dari akar kata bukan *meN-*.",
+    "Prinsip kunci: Kata baku KBBI untuk orang yang pekerjaannya membuat barang kerajinan adalah *perajin* (bukan *pengrajin*)."
+  ],
+  "explanation": {
+    "concept": "Kata baku KBBI untuk orang yang pekerjaannya membuat barang kerajinan adalah *perajin* (bukan *pengrajin*).",
+    "steps": [
+      "Kalimat (3) pada paragraf sudah memakai *perajin*, sedangkan kalimat (1) tidak konsisten memakai *pengrajin*. Bentuk baku KBBI adalah *perajin* (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Salah ejaan.",
+      "C": "Tidak menggunakan tanda hubung.",
+      "D": "Tidak terdapat di KBBI.",
+      "E": "Bukan kata benda pelaku."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "*perajin*"
+    },
+    {
+      "id": "B",
+      "text": "*pengragin*"
+    },
+    {
+      "id": "C",
+      "text": "*peng-rajin*"
+    },
+    {
+      "id": "D",
+      "text": "*pemerajin*"
+    },
+    {
+      "id": "E",
+      "text": "*kerajin*"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-lbe-0005",
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbe",
+  "topic_id": "lbe-main-idea-inference",
+  "competency_ids": [
+    "lbe-reading-inference"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Before adopting any new study app, learners should ask whether the tool supports active recall rather than passive highlighting. Research in cognitive psychology repeatedly demonstrates that testing oneself from memory strengthens retention far more than rereading highlighted notes."
+  },
+  "prompt": "What is the primary purpose of the passage?",
+  "options": [
+    {
+      "id": "A",
+      "text": "To advertise a specific commercial study application"
+    },
+    {
+      "id": "B",
+      "text": "To encourage learners to evaluate study tools based on evidence-backed memory strategies"
+    },
+    {
+      "id": "C",
+      "text": "To argue that digital apps should never be used for studying"
+    },
+    {
+      "id": "D",
+      "text": "To explain the history of cognitive psychology since the 19th century"
+    },
+    {
+      "id": "E",
+      "text": "To prove that highlighting notes is illegal in classrooms"
+    }
+  ],
+  "answer_key": "B",
+  "hints": [
+    "Notice the opening recommendation ('learners should ask whether...') followed by the reason from cognitive psychology.",
+    "Is the author rejecting all apps, or advising how to choose effective ones?"
+  ],
+  "explanation": {
+    "concept": "Identifying the author's primary purpose from advisory framing and supporting evidence.",
+    "steps": [
+      "Sentence 1 advises learners on a criterion before adopting a study app (active recall vs passive highlighting).",
+      "Sentence 2 supports that criterion with cognitive psychology findings, matching option B."
+    ],
+    "option_feedback": {
+      "A": "No commercial app is named or promoted.",
+      "C": "The author gives criteria for choosing apps, not a blanket rejection.",
+      "D": "There is no historical timeline of psychology.",
+      "E": "Highlighting is described as less effective, not illegal."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar (Paket Pilot R7)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}

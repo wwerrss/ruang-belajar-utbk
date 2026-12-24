@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0020",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 10,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-aljabar-statistika-inti",
+  "competency_ids": [
+    "pk-aljabar-bilangan"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "Suatu barisan aritmetika memiliki suku pertama $a = 5$ dan beda $b = 3$."
+  },
+  "prompt": "Jumlah 12 suku pertama ($S_{12}$) barisan tersebut adalah ....",
+  "answer_key": "B",
+  "hints": [
+    "Gunakan rumus $S_n = \\frac{n}{2}(2a + (n-1)b)$.",
+    "Prinsip kunci: Deret aritmetika memiliki selisih konstan $b$ sehingga jumlahnya $S_n = \\frac{n}{2}(a + U_n)$."
+  ],
+  "explanation": {
+    "concept": "Deret aritmetika memiliki selisih konstan $b$ sehingga jumlahnya $S_n = \\frac{n}{2}(a + U_n)$.",
+    "steps": [
+      "$U_{12} = 5 + 11(3) = 38$.",
+      "$S_{12} = \\frac{12}{2}(5 + 38) = 6 \\times 43 = 258$ (Opsi B)."
+    ],
+    "option_feedback": {
+      "A": "Menggunakan $U_{12}=41$ (salah tambah).",
+      "C": "Menggunakan $n-1=10$ bukannya $11$ atau salah hitung $6 \\times 36$.",
+      "D": "Salah mengalikan $6 \\times 40$.",
+      "E": "Mengalikan $12 \\times 25,5$."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "276"
+    },
+    {
+      "id": "B",
+      "text": "258"
+    },
+    {
+      "id": "C",
+      "text": "216"
+    },
+    {
+      "id": "D",
+      "text": "240"
+    },
+    {
+      "id": "E",
+      "text": "306"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "q-lbi-0031",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 21,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-evaluasi-argumen",
+  "competency_ids": [
+    "lbi-inferensi-evaluasi"
+  ],
+  "difficulty_editorial": "dasar",
+  "stimulus": {
+    "type": "text",
+    "content": "(1) Banyak pelajar meyakini bahwa memangkas waktu tidur demi mengulang materi semalam suntuk akan mendongkrak nilai ujian keesokan harinya. (2) Namun, temuan neurosains kognitif menunjukkan hal yang berbeda: selama fase tidur dalam (deep sleep) dan tidur REM, otak secara aktif menata ulang serta memperkuat koneksi sinapsis yang terbentuk saat belajar pada siang hari. (3) Proses ini disebut konsolidasi memori, yang memindahkan informasi dari penyimpanan jangka pendek di hipokampus menuju jaringan jangka panjang di korteks otak.\n\n(4) Dalam sebuah uji laboratorium kecil terhadap 48 siswa SMA, kelompok yang tidur 7–8 jam setelah mempelajari daftar kosakata baru mampu mengingat rata-rata 82% kata pada pagi hari, sementara kelompok yang hanya tidur 4 jam mengingat 59%. (5) Kendati demikian, para peneliti menegaskan bahwa durasi tidur saja tidak menjelaskan seluruh perbedaan prestasi akademik, karena kebiasaan belajar terjadwal, tingkat stres, dan asupan nutrisi turut berperan. (6) Mengingat jam masuk sekolah yang terlalu pagi kerap berbenturan dengan ritme biologis remaja yang cenderung mengantuk lebih larut, diskusi kebijakan pendidikan mulai menimbang perlunya penyesuaian jadwal belajar pagi."
+  },
+  "prompt": "Menurut bacaan, peran utama **konsolidasi memori** saat tidur adalah ....",
+  "answer_key": "A",
+  "hints": [
+    "Periksa kalimat (3) pada paragraf pertama.",
+    "Perhatikan kata kerja 'memindahkan informasi dari ... menuju ...'."
+  ],
+  "explanation": {
+    "concept": "Memahami proses ilmiah yang didefinisikan secara eksplisit di dalam bacaan.",
+    "steps": [
+      "Kalimat (3) menjelaskan konsolidasi memori memindahkan informasi dari hipokampus (jangka pendek) ke korteks otak (jangka panjang) (Opsi A)."
+    ],
+    "option_feedback": {
+      "B": "Tidur memperkuat hasil belajar siang hari, bukan menggantikannya.",
+      "C": "Pengurangan ukuran hipokampus tidak disebut.",
+      "D": "Hasil uji menunjukkan kelompok tidur 4 jam hanya mengingat 59% (lebih rendah 23 poin persen).",
+      "E": "Justru memperkuat koneksi sinapsis, bukan menghapus materi belajar."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "memindahkan informasi dari penyimpanan jangka pendek ke jaringan jangka panjang di otak"
+    },
+    {
+      "id": "B",
+      "text": "menggantikan aktivitas membaca dan mengulang materi pada siang hari"
+    },
+    {
+      "id": "C",
+      "text": "mengurangi ukuran hipokampus selama fase tidur REM"
+    },
+    {
+      "id": "D",
+      "text": "membuat siswa dapat belajar cukup 4 jam tidur tanpa penurunan daya ingat"
+    },
+    {
+      "id": "E",
+      "text": "menghapus seluruh kosakata asing agar otak beristirahat total"
+    }
+  ]
+}

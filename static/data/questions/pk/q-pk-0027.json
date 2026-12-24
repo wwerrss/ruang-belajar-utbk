@@ -1,0 +1,70 @@
+{
+  "id": "q-pk-0027",
+  "pack_id": "ori01",
+  "pack_title": "TO Orisinal SNBT #1",
+  "q_num_in_pack": 17,
+  "version": 1,
+  "status": "published",
+  "type": "single_choice",
+  "subtest_id": "pk",
+  "topic_id": "pk-geometri-kecukupan-data",
+  "competency_ids": [
+    "pk-geometri-statistika"
+  ],
+  "difficulty_editorial": "menengah",
+  "stimulus": {
+    "type": "text",
+    "content": "Di dalam sebuah kotak terdapat 5 bola merah, 3 bola biru, dan 2 bola hijau. Dua bola diambil sekaligus secara acak tanpa pengembalian."
+  },
+  "prompt": "Peluang terambilnya **kedua bola berwarna merah** adalah ....",
+  "answer_key": "C",
+  "hints": [
+    "Gunakan kombinasi: $\\frac{\\binom{5}{2}}{\\binom{10}{2}}$ atau perkalian peluang $\\frac{5}{10} \\times \\frac{4}{9}$.",
+    "Prinsip kunci: Pengambilan tanpa pengembalian mengurangi ruang sampel pada bola kedua."
+  ],
+  "explanation": {
+    "concept": "Pengambilan tanpa pengembalian mengurangi ruang sampel pada bola kedua.",
+    "steps": [
+      "Total bola = $5+3+2=10$.",
+      "$P(\\text{MM}) = \\frac{5}{10} \\times \\frac{4}{9} = \\frac{20}{90} = \\frac{2}{9}$ (Opsi C)."
+    ],
+    "option_feedback": {
+      "A": "Salah menyederhanakan pecahan.",
+      "B": "Keliru memakai pengembalian ($\\frac{5}{10} \\times \\frac{5}{10} = \\frac{1}{4}$).",
+      "D": "Bukan hasil kombinasi $\\binom{5}{2}/\\binom{10}{2}$.",
+      "E": "Salah hitung pembilang."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Kontributor Ruang Belajar (Orisinal)"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "tim-ruangbelajar",
+    "reviewer": "verifikasi-python",
+    "reviewed_at": "2026-12-23"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "$\\frac{1}{5}$"
+    },
+    {
+      "id": "B",
+      "text": "$\\frac{1}{4}$"
+    },
+    {
+      "id": "C",
+      "text": "$\\frac{2}{9}$"
+    },
+    {
+      "id": "D",
+      "text": "$\\frac{3}{10}$"
+    },
+    {
+      "id": "E",
+      "text": "$\\frac{5}{18}$"
+    }
+  ]
+}

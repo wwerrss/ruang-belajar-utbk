@@ -1,0 +1,92 @@
+{
+  "id": "q-lbi-0006",
+  "version": 1,
+  "status": "published",
+  "type": "complex_table",
+  "subtest_id": "lbi",
+  "topic_id": "lbi-teks-data-kritik",
+  "competency_ids": [
+    "lbi-evaluasi-data-argumen"
+  ],
+  "difficulty_editorial": "menengah",
+  "sub_type": "tabel_benar_salah",
+  "stimulus": {
+    "type": "table",
+    "content": "Laporan transisi energi daerah mencatat pertumbuhan kapasitas pembangkit listrik tenaga surya (PLTS) atap di tiga wilayah selama dua tahun. Perhatikan bahwa wilayah yang memiliki pertumbuhan persentase tertinggi belum tentu memiliki penambahan kapasitas absolut terbesar.",
+    "table": {
+      "headers": [
+        "Wilayah",
+        "2024 (MW)",
+        "2025 (MW)"
+      ],
+      "rows": [
+        [
+          "Pesisir Utara",
+          "20",
+          "35"
+        ],
+        [
+          "Lembah Tengah",
+          "80",
+          "112"
+        ],
+        [
+          "Kepulauan Timur",
+          "10",
+          "19"
+        ]
+      ]
+    }
+  },
+  "prompt": "Berdasarkan teks dan tabel di atas, tentukan apakah setiap pernyataan berikut SESUAI atau TIDAK SESUAI!",
+  "columns": [
+    "Sesuai",
+    "Tidak Sesuai"
+  ],
+  "statements": [
+    {
+      "id": "S1",
+      "text": "Kepulauan Timur mencatat persentase pertumbuhan PLTS tertinggi di antara ketiga wilayah."
+    },
+    {
+      "id": "S2",
+      "text": "Penambahan kapasitas absolut (MW) di Pesisir Utara lebih besar daripada di Lembah Tengah."
+    },
+    {
+      "id": "S3",
+      "text": "Persentase pertumbuhan di Lembah Tengah sebesar 40% dari kapasitas tahun 2024."
+    }
+  ],
+  "answer_key": {
+    "S1": "Sesuai",
+    "S2": "Tidak Sesuai",
+    "S3": "Sesuai"
+  },
+  "hints": [
+    "Hitung persentase naik tiap wilayah: Kepulauan Timur = (19-10)/10 = 90%; Pesisir Utara = (35-20)/20 = 75%; Lembah Tengah = (112-80)/80 = 40%.",
+    "Bandingkan penambahan absolut (selisih MW): Pesisir Utara +15 MW, sedangkan Lembah Tengah +32 MW."
+  ],
+  "explanation": {
+    "concept": "Membedakan pertumbuhan persentase dan penambahan nilai absolut pada data tabel.",
+    "steps": [
+      "Kepulauan Timur naik 9 MW dari 10 MW = 90% (tertinggi dibanding 75% dan 40%) ⇒ S1 Sesuai.",
+      "Penambahan absolut Pesisir Utara = 15 MW, lebih kecil daripada Lembah Tengah (32 MW) ⇒ S2 Tidak Sesuai.",
+      "Lembah Tengah naik 32 MW dari 80 MW = 32/80 = 40% ⇒ S3 Sesuai."
+    ],
+    "statement_feedback": {
+      "S1": "Sesuai: persentase Kepulauan Timur adalah 90% (tertinggi).",
+      "S2": "Tidak Sesuai: 15 MW lebih kecil dari 32 MW.",
+      "S3": "Sesuai: 32 / 80 = 0,40 = 40%."
+    }
+  },
+  "source": {
+    "type": "original",
+    "reference": "Tim Editorial Ruang Belajar"
+  },
+  "license": "CC-BY-SA-4.0",
+  "review": {
+    "author": "editor-ruangbelajar",
+    "reviewer": "reviewer-akademik",
+    "reviewed_at": "2026-12-13"
+  }
+}
