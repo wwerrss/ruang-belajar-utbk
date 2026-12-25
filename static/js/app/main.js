@@ -177,6 +177,7 @@ const state = {
   storageQuota: { supported: false, usage: 0, quota: 0, percent: 0 },
   prefs: storage.getPreferences(),
   ui: {
+    homeFeedTab: 'all',
     catalogSearch: '',
     catalogFilter: 'all',
     catalogOfflineOnly: false,
@@ -503,6 +504,13 @@ async function render({ preserveScroll = true } = {}) {
   const route = getRoute();
   const routeChanged = route !== lastRouteKey;
   lastRouteKey = route;
+  const pageKind =
+    route === '/' || route === ''
+      ? 'home'
+      : route.startsWith('/tryout/sesi/') || route.startsWith('/latihan/sesi/') || route.startsWith('/diagnostik/sesi/')
+        ? 'exam'
+        : 'app';
+  document.body.dataset.page = pageKind;
   updateActiveNav(route);
   const ctx = { ...state, activeSession: getActiveSession() };
 
@@ -803,6 +811,13 @@ document.addEventListener('click', async (event) => {
     clearInterval(pomoTimerId);
     pomoTimerId = null;
     state.ui.lab.pomoRemaining = 1500;
+    render({ preserveScroll: true });
+    return;
+  }
+
+  // Home editorial feed tabs
+  if (action === 'home-feed-tab') {
+    state.ui.homeFeedTab = actionEl.dataset.tab || 'all';
     render({ preserveScroll: true });
     return;
   }

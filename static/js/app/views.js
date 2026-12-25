@@ -84,7 +84,7 @@ function fmtIdNum(n) {
 }
 
 export function renderHome(ctx) {
-  const { catalog, questions, drillManifest, answers, completedLessons, mistakes, activeSession, diagnostics, reviews, tryouts } = ctx;
+  const { catalog, questions, drillManifest, answers, completedLessons, mistakes, activeSession, diagnostics, reviews, tryouts, tryoutCatalog, ui } = ctx;
   const bank = getBankStats(questions, drillManifest);
   const subtests = flattenSubtests(catalog.exam_config);
   const completedSet = new Set(completedLessons.map((l) => l.id));
@@ -95,120 +95,227 @@ export function renderHome(ctx) {
   const latestDiag = (diagnostics || []).find((d) => d.status === 'submitted');
   const activeTryout = (tryouts || []).find((t) => t.status === 'in_progress' && !t.locked);
   const activeDays7 = computeActiveDaysLast7(answers);
+  const activeTab = ui?.homeFeedTab || 'all';
+  const featuredTryout = (tryoutCatalog?.tryouts || []).find((t) => t.category === 'full_160') || (tryoutCatalog?.tryouts || [])[0] || null;
+  const recentLessons = (catalog.lessons || []).slice(0, 6);
+
+  const showRec = activeTab === 'all' || activeTab === 'rec';
+  const showTryout = activeTab === 'all' || activeTab === 'tryout';
+  const showSubtests = activeTab === 'all' || activeTab === 'subtest';
+  const showLessons = activeTab === 'lesson';
 
   return `
-    <div class="stack-lg">
-      <section class="hero">
-        <span class="badge hero-badge">UTBK-SNBT 2026 &bull; ${fmtIdNum(bank.totalCount)} Soal &bull; Gratis</span>
-        <h1>Siap UTBK-SNBT dengan latihan terarah.</h1>
-        <p>7 subtes resmi, pembahasan lengkap, dan simulasi Blocking Time 160 soal.</p>
-        <div class="row">
-          <button class="btn btn-accent" data-route="/latihan">Mulai Latihan</button>
-          <button class="btn hero-ghost-btn" data-route="/tryout">Tryout 160 Soal</button>
-          <button class="btn hero-ghost-btn" data-route="/diagnostik">${latestDiag ? 'Diagnostik' : 'Tes Diagnostik'}</button>
+    <div class="np-home">
+      <section class="np-hero">
+        <div class="np-kicker-bar">
+          <span><span class="np-kicker-dot">&#9679;</span> EDISI UTBK-SNBT 2026 &bull; RUANG BELAJAR</span>
+          <span>${fmtIdNum(bank.totalCount)} SOAL ORISINAL &bull; GRATIS &amp; OFFLINE</span>
         </div>
-      </section>
 
-      ${activeTryout ? `
-        <section class="card" style="border-left:4px solid var(--warning);">
-          <div class="row-between">
-            <div>
-              <span class="badge badge-warning">Tryout aktif</span>
-              <h3 style="margin:4px 0 2px;">${esc(activeTryout.tryout_title)}</h3>
-              <span class="muted small">Sisa waktu: <strong>${formatClock(computeRemainingSeconds(activeTryout))}</strong></span>
-            </div>
-            <button class="btn btn-primary btn-sm" data-route="/tryout/sesi/${esc(activeTryout.id)}">Lanjutkan</button>
+        <h1 class="np-hero-title">Belajar UTBK dengan <em>tenang</em>, terarah, dan bebas distraksi.</h1>
+        <p class="np-hero-deck">7 subtes resmi SNPMB, ${fmtIdNum(bank.totalCount)} soal orisinal terverifikasi lengkap pembahasan, dan simulasi CBT <em>Blocking Time</em> 160 soal.</p>
+
+        <div class="row" style="gap:10px;">
+          <button class="btn np-btn-ink" data-route="/latihan">Mulai Latihan</button>
+          <button class="btn np-btn-outline" data-route="/tryout">Tryout 160 Soal</button>
+          <button class="btn np-btn-ghost" data-route="/diagnostik">${latestDiag ? 'Lihat Diagnostik' : 'Tes Diagnostik Awal'}</button>
+        </div>
+
+        <div class="np-ledger">
+          <div class="np-ledger-item">
+            <span class="np-ledger-label">Bank Soal Orisinal</span>
+            <strong class="np-ledger-val">${fmtIdNum(bank.totalCount)}</strong>
+            <span class="np-ledger-sub">${bank.curatedCount} kurasi editorial${bank.drillTotal ? ` &middot; ${fmtIdNum(bank.drillTotal)} drill terverifikasi` : ''}</span>
           </div>
-        </section>
-      ` : ''}
-
-      ${activeSession ? `
-        <section class="card" style="border-left:4px solid var(--brand);">
-          <div class="row-between">
-            <div>
-              <span class="badge badge-brand">Sesi terakhir</span>
-              <h3 style="margin:4px 0 2px;">${esc(activeSession.title)}</h3>
-              <span class="muted small">Soal ${activeSession.currentIndex + 1} dari ${activeSession.questionIds.length}</span>
-            </div>
-            <button class="btn btn-primary btn-sm" data-route="/latihan/sesi/${esc(activeSession.id)}">Lanjutkan</button>
+          <div class="np-ledger-item">
+            <span class="np-ledger-label">Konsistensi 7 Hari</span>
+            <strong class="np-ledger-val">${activeDays7} / 7 hari</strong>
+            <span class="np-ledger-sub">${answers.length} soal dikerjakan &middot; ${completedSet.size}/${catalog.lessons.length} materi</span>
           </div>
-        </section>
-      ` : ''}
-
-      <section class="grid-3">
-        <div class="card kpi-card">
-          <span class="muted small">Bank Soal &amp; Materi</span>
-          <strong class="kpi-value">${fmtIdNum(bank.totalCount)} Soal</strong>
-          <span class="muted small">${bank.drillTotal > 0 ? `${bank.curatedCount} kurasi &bull; ${fmtIdNum(bank.drillTotal)} drill` : `${completedSet.size}/${catalog.lessons.length} materi selesai`}</span>
-        </div>
-        <div class="card kpi-card">
-          <span class="muted small">Konsistensi 7 Hari</span>
-          <strong class="kpi-value">${activeDays7} / 7 Hari</strong>
-          <span class="muted small">${answers.length} soal dikerjakan</span>
-        </div>
-        <div class="card kpi-card">
-          <span class="muted small">Catatan &amp; Review</span>
-          <strong class="kpi-value">${pendingMistakes.length} Catatan</strong>
-          <div class="row" style="margin-top:4px;gap:6px;">
-            <button class="btn btn-sm" data-route="/catatan">Catatan</button>
-            <button class="btn btn-sm" data-route="/jadwal">Review (${dueReviews.length})</button>
+          <div class="np-ledger-item">
+            <span class="np-ledger-label">Antrean Review</span>
+            <strong class="np-ledger-val">${pendingMistakes.length} catatan</strong>
+            <span class="np-ledger-sub">${dueReviews.length} review jatuh tempo hari ini</span>
           </div>
         </div>
       </section>
 
-      <section class="stack">
-        <div class="row-between">
-          <h2 style="margin:0;">Langkah Berikutnya</h2>
-          <button class="btn btn-sm" data-route="/jadwal">Jadwal Review</button>
-        </div>
-        <div class="grid-3">
-          ${recommendations.map((rec) => `
-            <article class="card stack" style="gap:10px;">
-              <span class="badge badge-brand" style="width:fit-content;">${rec.type === 'review' ? 'Review' : rec.type === 'diagnostic' ? 'Diagnostik' : rec.type === 'lesson' ? 'Materi' : 'Latihan'}</span>
-              <h3 style="margin:0;">${esc(rec.title)}</h3>
-              <p class="small muted" style="margin:0;">${esc(rec.reason)}</p>
-              <div style="margin-top:auto;">
-                ${rec.route
-                  ? `<button class="btn btn-primary btn-sm" data-route="${esc(rec.route)}">${esc(rec.ctaLabel)}</button>`
-                  : `<button class="btn btn-primary btn-sm" data-action="${esc(rec.action)}" data-subtest="${esc(rec.subtestId)}">${esc(rec.ctaLabel)}</button>`}
-              </div>
-            </article>
-          `).join('')}
-        </div>
-      </section>
+      <div class="np-layout">
+        <div class="np-feed-col">
+          <div class="np-feed-header">
+            <h2 class="np-section-title">Alur Belajar</h2>
+            <span class="np-meta-right">Tanpa iklan &middot; Tersimpan lokal</span>
+          </div>
 
-      <section class="stack">
-        <div class="row-between">
-          <h2 style="margin:0;">7 Subtes UTBK-SNBT</h2>
-          <button class="btn btn-sm" data-route="/belajar">Semua Materi</button>
-        </div>
+          <div class="np-tabs" role="tablist" aria-label="Filter alur belajar">
+            ${[
+              ['all', 'Semua'],
+              ['rec', 'Rekomendasi'],
+              ['subtest', '7 Subtes'],
+              ['tryout', 'Tryout CBT'],
+              ['lesson', 'Materi Konsep']
+            ].map(([id, label]) => `
+              <button type="button" role="tab" aria-selected="${activeTab === id ? 'true' : 'false'}" class="np-tab ${activeTab === id ? 'is-active' : ''}" data-action="home-feed-tab" data-tab="${id}">${label}</button>
+            `).join('')}
+          </div>
 
-        <div class="grid-2">
-          ${subtests.map((st) => {
-            const stAnswers = answers.filter((a) => a.subtest_id === st.id);
-            const mastery = evaluateMastery(stAnswers);
-            const qCount = (catalog.question_counts_by_subtest[st.id] || 0) + Number(bank.drillBySub[st.id] || 0);
-            return `
-              <article class="card stack" style="gap:10px;">
-                <div class="row-between">
-                  <span class="badge badge-brand">${esc(st.section_short)} &bull; ${esc(st.code)}</span>
-                  <span class="${mastery.badgeClass}">${esc(mastery.status)}</span>
+          <div class="np-feed-list">
+            ${activeTryout ? `
+              <article class="np-feed-card is-pinned">
+                <div class="np-feed-meta">
+                  <span class="np-tag np-tag-accent">TRYOUT AKTIF</span>
+                  <span class="np-meta-right">Sisa waktu ${formatClock(computeRemainingSeconds(activeTryout))}</span>
                 </div>
-                <div>
-                  <h3 style="margin:0 0 4px;">${esc(st.title)}</h3>
-                  <span class="muted small">${fmtIdNum(qCount)} soal tersedia${st.official_question_count ? ` &bull; Ujian: ${st.official_question_count} soal / ${st.official_duration_minutes} mnt` : ''}</span>
-                </div>
-                <div class="row" style="margin-top:auto;">
-                  <button class="btn btn-sm btn-primary" data-action="quick-practice" data-subtest="${esc(st.id)}">Latihan</button>
-                  <button class="btn btn-sm" data-route="/belajar/${esc(st.id)}">Materi</button>
+                <h3 class="np-feed-title">${esc(activeTryout.tryout_title)}</h3>
+                <p class="np-feed-desc">Sesi simulasi CBT kamu masih tersimpan otomatis. Lanjutkan sebelum waktu habis.</p>
+                <div class="np-feed-actions">
+                  <button class="btn btn-sm np-btn-ink" data-route="/tryout/sesi/${esc(activeTryout.id)}">Lanjutkan Tryout &rarr;</button>
                 </div>
               </article>
-            `;
-          }).join('')}
-        </div>
-      </section>
+            ` : ''}
 
-      <p class="footnote">Gratis tanpa iklan, tersimpan lokal di perangkatmu. Referensi struktur: <a href="${esc(catalog.exam_config.source.url)}" target="_blank" rel="noopener">SNPMB</a>.</p>
+            ${activeSession ? `
+              <article class="np-feed-card is-pinned">
+                <div class="np-feed-meta">
+                  <span class="np-tag np-tag-forest">SESI TERAKHIR</span>
+                  <span class="np-meta-right">Soal ${activeSession.currentIndex + 1} / ${activeSession.questionIds.length}</span>
+                </div>
+                <h3 class="np-feed-title">${esc(activeSession.title)}</h3>
+                <div class="np-feed-actions">
+                  <button class="btn btn-sm np-btn-ink" data-route="/latihan/sesi/${esc(activeSession.id)}">Lanjutkan Latihan &rarr;</button>
+                </div>
+              </article>
+            ` : ''}
+
+            ${showTryout && featuredTryout ? `
+              <article class="np-feed-card is-featured">
+                <div class="np-feed-meta">
+                  <span class="np-tag np-tag-accent">SIMULASI CBT ASLI</span>
+                  <span class="np-meta-right">${getTryoutQuestionTotal(featuredTryout)} soal &middot; ${Math.round((featuredTryout.duration_seconds || 0) / 60)} menit</span>
+                </div>
+                <h3 class="np-feed-title">${esc(featuredTryout.title)}</h3>
+                <p class="np-feed-desc">Tampilan ujian CBT standar UTBK-SNBT dengan Blocking Time per subtes, navigasi nomor soal, dan analisis kecepatan.</p>
+                <div class="np-feed-actions">
+                  <button class="btn btn-sm np-btn-ink" data-route="/tryout/${esc(featuredTryout.id)}">Buka Simulasi</button>
+                  <button class="btn btn-sm np-btn-ghost" data-route="/tryout">Semua Paket Tryout</button>
+                </div>
+              </article>
+            ` : ''}
+
+            ${showRec ? recommendations.map((rec) => `
+              <article class="np-feed-card">
+                <div class="np-feed-meta">
+                  <span class="np-tag">${rec.type === 'review' ? 'REVIEW BERJEDA' : rec.type === 'diagnostic' ? 'DIAGNOSTIK' : rec.type === 'lesson' ? 'MATERI DISARANKAN' : 'LATIHAN TERARAH'}</span>
+                  <span class="np-meta-right">Langkah berikutnya</span>
+                </div>
+                <h3 class="np-feed-title">${esc(rec.title)}</h3>
+                <p class="np-feed-desc">${esc(rec.reason)}</p>
+                <div class="np-feed-actions">
+                  ${rec.route
+                    ? `<button class="btn btn-sm np-btn-outline" data-route="${esc(rec.route)}">${esc(rec.ctaLabel)} &rarr;</button>`
+                    : `<button class="btn btn-sm np-btn-outline" data-action="${esc(rec.action)}" data-subtest="${esc(rec.subtestId)}">${esc(rec.ctaLabel)} &rarr;</button>`}
+                </div>
+              </article>
+            `).join('') : ''}
+
+            ${showSubtests ? subtests.map((st) => {
+              const stAnswers = answers.filter((a) => a.subtest_id === st.id);
+              const mastery = evaluateMastery(stAnswers);
+              const curatedQ = catalog.question_counts_by_subtest[st.id] || 0;
+              const drillQ = Number(bank.drillBySub[st.id] || 0);
+              const totalQ = curatedQ + drillQ;
+              return `
+                <article class="np-feed-card">
+                  <div class="np-feed-meta">
+                    <span class="np-tag ${st.section_id === 'tps' ? '' : 'np-tag-forest'}">${esc(st.section_short)} &middot; ${esc(st.code)}</span>
+                    <span class="np-meta-right">${fmtIdNum(totalQ)} soal &middot; ${esc(mastery.status)}</span>
+                  </div>
+                  <h3 class="np-feed-title">${esc(st.title)}</h3>
+                  <p class="np-feed-desc">${curatedQ} soal kurasi${drillQ ? ` + ${fmtIdNum(drillQ)} soal drill` : ''}${st.official_question_count ? ` &middot; Ujian asli: ${st.official_question_count} soal / ${st.official_duration_minutes} menit` : ''}.</p>
+                  <div class="np-feed-actions">
+                    <button class="btn btn-sm np-btn-ink" data-action="quick-practice" data-subtest="${esc(st.id)}">Latihan ${esc(st.code)}</button>
+                    <button class="btn btn-sm np-btn-ghost" data-route="/belajar/${esc(st.id)}">Baca Materi</button>
+                  </div>
+                </article>
+              `;
+            }).join('') : ''}
+
+            ${showLessons ? `
+              ${recentLessons.map((ls) => {
+                const done = completedSet.has(ls.id);
+                return `
+                  <article class="np-feed-card">
+                    <div class="np-feed-meta">
+                      <span class="np-tag ${done ? 'np-tag-forest' : ''}">${esc((ls.subtest_id || '').toUpperCase())} &middot; ${done ? 'SELESAI' : 'MATERI'}</span>
+                      <span class="np-meta-right">${ls.estimated_minutes || 10} menit baca</span>
+                    </div>
+                    <h3 class="np-feed-title">${esc(ls.title)}</h3>
+                    <div class="np-feed-actions">
+                      <button class="btn btn-sm np-btn-outline" data-route="/materi/${esc(ls.slug)}">Baca Materi &rarr;</button>
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+              <div>
+                <button class="btn btn-sm np-btn-ghost" data-route="/belajar">Lihat Semua ${catalog.lessons.length} Materi &rarr;</button>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+
+        <aside class="np-sidebar" aria-label="Meja belajar dan indeks subtes">
+          <section class="np-desk-box">
+            <h2 class="np-desk-kicker">Meja Belajar</h2>
+            <div class="np-desk-list">
+              <button type="button" class="np-desk-row" data-route="/tryout">
+                <strong>Tryout Blocking Time</strong>
+                <small>160 soal &rarr;</small>
+              </button>
+              <button type="button" class="np-desk-row" data-route="/catatan">
+                <strong>Catatan Kesalahan</strong>
+                <small>${pendingMistakes.length} aktif &rarr;</small>
+              </button>
+              <button type="button" class="np-desk-row" data-route="/jadwal">
+                <strong>Jadwal Review</strong>
+                <small>${dueReviews.length} jatuh tempo &rarr;</small>
+              </button>
+              <button type="button" class="np-desk-row" data-route="/lab">
+                <strong>Lab Interaktif &amp; Flashcard</strong>
+                <small>Buka &rarr;</small>
+              </button>
+              <button type="button" class="np-desk-row" data-route="/ptn">
+                <strong>Rasionalisasi PTN</strong>
+                <small>Kalkulator &rarr;</small>
+              </button>
+              <button type="button" class="np-desk-row" data-route="/offline">
+                <strong>Mode Offline</strong>
+                <small>7 paket &rarr;</small>
+              </button>
+            </div>
+          </section>
+
+          <section class="np-desk-box">
+            <h2 class="np-desk-kicker">Peta 7 Subtes</h2>
+            <div>
+              ${subtests.map((st) => {
+                const stAnswers = answers.filter((a) => a.subtest_id === st.id);
+                const mastery = evaluateMastery(stAnswers);
+                const dotCls = mastery.code === 'mastered' ? 'is-mastered' : mastery.code === 'developing' ? 'is-developing' : mastery.code === 'needs_evidence' ? 'is-needs' : '';
+                return `
+                  <div class="np-subtest-mini">
+                    <span class="np-dot ${dotCls}" title="${esc(mastery.status)}"></span>
+                    <span class="np-subtest-code">${esc(st.code)}</span>
+                    <span class="np-subtest-name">${esc(st.title)}</span>
+                    <button type="button" class="btn btn-sm np-btn-ghost" style="min-height:30px;padding:3px 9px;font-size:0.76rem;" data-action="quick-practice" data-subtest="${esc(st.id)}">Latih</button>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <p class="footnote" style="text-align:left;padding:0 2px;">Gratis tanpa iklan, progres tersimpan lokal. Referensi: <a href="${esc(catalog.exam_config.source.url)}" target="_blank" rel="noopener">SNPMB</a>.</p>
+        </aside>
+      </div>
     </div>
   `;
 }
@@ -1537,13 +1644,13 @@ export function renderTryoutRunner(ctx, attempt) {
 
   return `
     <div class="stack-lg">
-      <div class="timer-bar stack" style="gap:8px;">
+      <div class="cbt-topbar stack" style="gap:10px;">
         <div class="row-between">
           <div>
-            <strong class="small">${esc(attempt.tryout_title)}</strong>
+            <strong style="font-size:0.96rem;">${esc(attempt.tryout_title)}</strong>
             <div class="small muted">
-              ${isBlocking && activeBlock ? `Blok ${attempt.currentBlockIndex + 1}/${attempt.blocks.length} (${esc(activeBlock.subtest_id.toUpperCase())}) &bull; ` : ''}
-              Terjawab ${counts.answered}/${counts.total} &bull; Ragu: ${counts.flagged} &bull; ✓ Autosave
+              ${isBlocking && activeBlock ? `Subtes ${attempt.currentBlockIndex + 1}/${attempt.blocks.length}: <strong>${esc(st ? `${st.code} — ${st.title}` : activeBlock.subtest_id.toUpperCase())}</strong> &bull; ` : ''}
+              Terjawab ${counts.answered}/${counts.total} &bull; Ragu: ${counts.flagged} &bull; Autosave
             </div>
           </div>
           <div class="row">
@@ -1551,8 +1658,8 @@ export function renderTryoutRunner(ctx, attempt) {
               &#9201; ${formatClock(rem)}
             </span>
             ${isBlocking && !isLastBlock
-              ? `<button class="btn btn-primary btn-sm" data-action="tryout-block-confirm-open" data-attempt-id="${esc(attempt.id)}">Kunci &amp; Lanjut Subtes &rarr;</button>`
-              : `<button class="btn btn-primary btn-sm" data-action="tryout-confirm-open" data-attempt-id="${esc(attempt.id)}">Kirim Jawaban</button>`}
+              ? `<button class="btn btn-accent btn-sm" data-action="tryout-block-confirm-open" data-attempt-id="${esc(attempt.id)}">Kunci Subtes &rarr;</button>`
+              : `<button class="btn btn-accent btn-sm" data-action="tryout-confirm-open" data-attempt-id="${esc(attempt.id)}">Selesai &amp; Kirim</button>`}
           </div>
         </div>
         ${isBlocking && Array.isArray(attempt.blocks) ? `
@@ -1603,58 +1710,66 @@ export function renderTryoutRunner(ctx, attempt) {
 
       ${getScratchpadMarkup(q.id, isPadOpen)}
 
-      <article class="card stack">
-        <div class="row-between">
-          <div class="row" style="gap:6px;">
-            <span class="badge badge-brand">Soal ${idx + 1}/${total} &bull; ${esc(st ? `${st.code} — ${st.title}` : q.subtest_id)}</span>
-            <span class="badge">${esc(getQuestionFormatBadge(q))}</span>
+      <div class="cbt-grid">
+        <article class="cbt-question-card stack">
+          <div class="row-between" style="padding-bottom:10px;border-bottom:1px solid var(--border);">
+            <div class="row" style="gap:6px;">
+              <span class="badge badge-brand">Soal No. ${idx + 1} / ${total}</span>
+              <span class="badge">${esc(st ? st.code : q.subtest_id.toUpperCase())}</span>
+              <span class="badge">${esc(getQuestionFormatBadge(q))}</span>
+            </div>
+            <div class="row" style="gap:6px;">
+              ${renderScratchpadToolbar(q.id, isPadOpen)}
+            </div>
           </div>
-          <div class="row" style="gap:6px;">
-            ${renderScratchpadToolbar(q.id, isPadOpen)}
-            <button class="btn btn-sm ${isFlagged ? 'btn-accent' : ''}" data-action="tryout-flag" data-attempt-id="${esc(attempt.id)}" data-qid="${esc(q.id)}">
-              ${isFlagged ? '★ Ragu-ragu' : '☆ Ragu-ragu'}
+
+          ${renderStimulusBox(q, { highlights: ui.highlights?.[q.id] || [], highlightMode: true })}
+          <h2 class="cbt-prompt">${renderRichText(q.prompt)}</h2>
+
+          ${renderQuestionInput(q, {
+            userAnswer,
+            checked: false,
+            mode: 'tryout',
+            attemptId: attempt.id,
+            crossedOptions: ui.crossed?.[q.id] || []
+          })}
+
+          <div class="cbt-nav-footer">
+            <button class="btn btn-sm" data-action="tryout-nav" data-attempt-id="${esc(attempt.id)}" data-dir="-1" ${idx === 0 ? 'disabled' : ''}>&larr; Sebelumnya</button>
+            <button class="btn btn-sm cbt-flag-btn ${isFlagged ? 'is-flagged' : ''}" data-action="tryout-flag" data-attempt-id="${esc(attempt.id)}" data-qid="${esc(q.id)}">
+              ${isFlagged ? '&#9745; Ragu-ragu' : '&#9744; Ragu-ragu'}
             </button>
+            ${idx < total - 1
+              ? `<button class="btn btn-sm btn-primary" data-action="tryout-nav" data-attempt-id="${esc(attempt.id)}" data-dir="1">Berikutnya &rarr;</button>`
+              : isBlocking && !isLastBlock
+                ? `<button class="btn btn-sm btn-primary" data-action="tryout-block-confirm-open" data-attempt-id="${esc(attempt.id)}">Lanjut Subtes &rarr;</button>`
+                : `<button class="btn btn-sm btn-primary" data-action="tryout-confirm-open" data-attempt-id="${esc(attempt.id)}">Selesai &amp; Kirim</button>`}
           </div>
-        </div>
+        </article>
 
-        ${renderStimulusBox(q, { highlights: ui.highlights?.[q.id] || [], highlightMode: true })}
-        <h2 style="margin:4px 0;">${renderRichText(q.prompt)}</h2>
-
-        ${renderQuestionInput(q, {
-          userAnswer,
-          checked: false,
-          mode: 'tryout',
-          attemptId: attempt.id,
-          crossedOptions: ui.crossed?.[q.id] || []
-        })}
-
-        <div class="row-between" style="padding-top:8px;border-top:1px solid var(--border);">
-          <button class="btn btn-sm" data-action="tryout-nav" data-attempt-id="${esc(attempt.id)}" data-dir="-1" ${idx === 0 ? 'disabled' : ''}>&larr; Sebelumnya</button>
-          ${idx < total - 1
-            ? `<button class="btn btn-sm btn-primary" data-action="tryout-nav" data-attempt-id="${esc(attempt.id)}" data-dir="1">Berikutnya &rarr;</button>`
-            : isBlocking && !isLastBlock
-              ? `<button class="btn btn-sm btn-primary" data-action="tryout-block-confirm-open" data-attempt-id="${esc(attempt.id)}">Lanjut Subtes Berikutnya &rarr;</button>`
-              : `<button class="btn btn-sm btn-primary" data-action="tryout-confirm-open" data-attempt-id="${esc(attempt.id)}">Selesai &amp; Kirim</button>`}
-        </div>
-      </article>
-
-      <section class="card stack">
-        <div class="row-between">
-          <h3 style="margin:0;">Navigasi Nomor Soal ${isBlocking && activeBlock ? `(Blok ${esc(activeBlock.subtest_id.toUpperCase())})` : ''}</h3>
-          <span class="small muted">Hijau = terjawab &bull; Kuning = ragu-ragu &bull; Putih = kosong</span>
-        </div>
-        <div class="q-grid">
-          ${accessibleIds.map((qid, i) => {
-            const ans = isAnswerProvided(qMap.get(qid), attempt.answers?.[qid]);
-            const flg = Boolean(attempt.flagged?.[qid]);
-            let cls = 'q-num-btn';
-            if (i === idx) cls += ' is-current';
-            if (flg) cls += ' is-flagged';
-            else if (ans) cls += ' is-answered';
-            return `<button type="button" class="${cls}" data-action="tryout-jump" data-attempt-id="${esc(attempt.id)}" data-index="${i}" aria-label="Soal ${i + 1}${ans ? ', terjawab' : ', belum dijawab'}${flg ? ', ragu-ragu' : ''}">${i + 1}</button>`;
-          }).join('')}
-        </div>
-      </section>
+        <aside class="card stack cbt-sidebar" style="gap:12px;">
+          <div class="row-between">
+            <h3 style="margin:0;font-size:0.95rem;">Navigasi Soal ${isBlocking && activeBlock ? `(${esc(activeBlock.subtest_id.toUpperCase())})` : ''}</h3>
+            <span class="small muted">${counts.answered}/${counts.total}</span>
+          </div>
+          <div class="cbt-q-grid">
+            ${accessibleIds.map((qid, i) => {
+              const ans = isAnswerProvided(qMap.get(qid), attempt.answers?.[qid]);
+              const flg = Boolean(attempt.flagged?.[qid]);
+              let cls = 'q-num-btn';
+              if (i === idx) cls += ' is-current';
+              if (flg) cls += ' is-flagged';
+              else if (ans) cls += ' is-answered';
+              return `<button type="button" class="${cls}" style="min-width:0;min-height:40px;" data-action="tryout-jump" data-attempt-id="${esc(attempt.id)}" data-index="${i}" aria-label="Soal ${i + 1}${ans ? ', terjawab' : ', belum dijawab'}${flg ? ', ragu-ragu' : ''}">${i + 1}</button>`;
+            }).join('')}
+          </div>
+          <div class="cbt-legend">
+            <span><i class="cbt-legend-dot is-answered"></i>Terjawab</span>
+            <span><i class="cbt-legend-dot is-flagged"></i>Ragu</span>
+            <span><i class="cbt-legend-dot"></i>Kosong</span>
+          </div>
+        </aside>
+      </div>
     </div>
   `;
 }

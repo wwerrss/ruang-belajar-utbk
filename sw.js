@@ -1,10 +1,14 @@
-const SHELL_CACHE = 'ruang-belajar-mvp-v14';
+const SHELL_CACHE = 'ruang-belajar-mvp-v15';
 const PACK_CACHE = 'ruang-belajar-packs-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './static/img/icon.svg',
+  './static/fonts/instrument-serif-400-normal.woff2',
+  './static/fonts/instrument-serif-400-italic.woff2',
+  './static/fonts/newsreader-normal.woff2',
+  './static/fonts/newsreader-400-italic.woff2',
   './static/css/tokens.css',
   './static/css/styles.css',
   './static/js/app/main.js',
@@ -126,8 +130,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Gambar soal dan ikon bersifat statis -> cache-first
-  if (url.pathname.includes('/static/assets/') || url.pathname.includes('/static/img/')) {
+  // Gambar soal, font, dan ikon bersifat statis -> cache-first
+  if (url.pathname.includes('/static/assets/') || url.pathname.includes('/static/img/') || url.pathname.includes('/static/fonts/')) {
     event.respondWith(
       caches.match(request).then((cached) => {
         if (cached) return cached;

@@ -21,8 +21,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
-Note on content licensing:
-This MIT License covers the application source code, UI, build scripts, and
-Cloudflare Worker implementation. Individual educational materials and questions
-carry their own `license` and `source` metadata (for example, original core
-items `q-*-0001`..`0010` are licensed under CC-BY-SA-4.0).
+Note on content and font licensing:
+- Application source code, UI, build scripts, and Cloudflare Worker/Pages Functions: MIT License.
+- Educational content (10,000 original UTBK-SNBT questions and 14 lessons): CC-BY-SA-4.0.
+- Self-hosted editorial web fonts (`static/fonts/instrument-serif-*.woff2` and `static/fonts/newsreader-*.woff2`): SIL Open Font License 1.1 (OFL-1.1).

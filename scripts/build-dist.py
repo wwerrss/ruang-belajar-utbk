@@ -28,6 +28,9 @@ HEADERS_TXT = """/*
 /static/img/*
   Cache-Control: public, max-age=604800, immutable
 
+/static/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
 /sw.js
   Cache-Control: no-cache
 """
@@ -45,8 +48,10 @@ def build_dist() -> None:
     for rel in ["index.html", "manifest.webmanifest", "sw.js"]:
         shutil.copy2(ROOT / rel, DIST / rel)
 
-    for sub in ["css", "img", "js"]:
-        shutil.copytree(ROOT / "static" / sub, DIST / "static" / sub)
+    for sub in ["css", "fonts", "img", "js"]:
+        src_sub = ROOT / "static" / sub
+        if src_sub.exists():
+            shutil.copytree(src_sub, DIST / "static" / sub)
 
     # Copy built JSON bundles & offline packs (skip raw per-question source files!)
     data_dst = DIST / "static" / "data"
