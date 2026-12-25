@@ -1,5 +1,13 @@
 # Ruang Belajar — Persiapan UTBK-SNBT Gratis & Offline-First
 
+
+
+**Live App:** https://ruang-belajar-utbk.pages.dev
+
+> **Overview (EN):** Free, offline-first Indonesian UTBK-SNBT learning & CBT exam PWA powered by Cloudflare Workers & D1, featuring 10,000 original Python-verified questions (CC-BY-SA-4.0) and a distraction-free editorial interface. Automated CI validation ensures dataset integrity and offline readiness.
+
+![Ruang Belajar UTBK-SNBT — Home Interface](docs/ruang-belajar-utbk-home.png)
+
 Platform belajar mandiri gratis (PWA Offline-First + Cloudflare Workers & D1) untuk persiapan **UTBK-SNBT** mengacu pada struktur referensi **SNPMB 2026** (7 subtes, 160 soal, 195 menit).
 
 ## Fitur Utama
